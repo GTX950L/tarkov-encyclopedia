@@ -26,7 +26,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _baseline import baseline_label  # noqa: E402  站点基线的唯一来源（citation.md）
+from _baseline import baseline_label, read_baseline  # noqa: E402  站点基线的唯一来源（citation.md）
 from _front import write_md  # noqa: E402  写盘时保留 description / title
 from _map_links import MAP_KEY_BY_CN, map_key_of_cn  # noqa: E402
 import gen_quests as gq  # noqa: E402  复用商人 slug → 显示名（唯一一份）
@@ -163,7 +163,7 @@ def page(key: str, data: dict, quests: list[dict]) -> str:
     out.append(f"# {cn} · 交互地图")
     out.append("")
     out.append(
-        f"> 版本基线：2026 年 10 月 ｜ {baseline_label()} ｜ "
+        f"> 版本基线：{read_baseline()[0]} ｜ {baseline_label()} ｜ "
         "底图来源：社区开源项目 the-hideout/tarkov-dev-svg-maps（作者 Shebuka，"
         "[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh)，与本站正文同许可）"
     )

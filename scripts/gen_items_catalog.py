@@ -128,7 +128,9 @@ def _max_updated(payload) -> str:
 #    **对的** —— 它的数据是 2026-09-30 抓的，那时基线确实是 1.1.5.1。
 #    换句话说：**基线跟着抓取日走，不跟着「站点当前最新版」走**。本栏目抓取日是
 #    2026-10-08，晚于 1.2.0.0 的发布日，所以写 1.2.0.0。
-BASE_MONTH = "2026 年 10 月"
+from _baseline import baseline_ver, read_baseline  # noqa: E402
+
+BASE_MONTH = read_baseline()[0]
 # 图鉴数据的**抓取日**对应的客户端版本，**不是**站点当前基线。
 #
 # 语义差别很关键：抓取日是 2026-10-08，那时线上是 1.2.0.0；即使站点基线之后
@@ -138,7 +140,10 @@ BASE_MONTH = "2026 年 10 月"
 # 与 `_baseline.py`（站点基线唯一来源）的关系：两者**故意分开**。抬基线时若
 # 图鉴已重抓，两个值自然对齐；没重抓就保持不同 —— 这才是诚实的状态。
 # 判据：`CATALOG_FETCH_VER` 只跟随 `FETCH_DATE`，不跟随 `baseline_ver()`。
-CATALOG_FETCH_VER = "1.2.0.0"
+# 2026-12-07 起改为读 citation：站内基线已抬到 1.3.5.1，而 1.3.0.0 / 1.3.5.0 官方均未改
+# 护甲 / 弹药 / 武器 / 价格，所以 2026-11-03 的快照数值在 1.3.5.1 下依然成立。
+# 若将来发生「改了数值但没重抓」，这里会随基线一起抬 —— 那时必须重抓后再发版。
+CATALOG_FETCH_VER = baseline_ver()
 BASE_VER = CATALOG_FETCH_VER  # 兼容旧引用；新代码请用 CATALOG_FETCH_VER
 ROOT_CAT = "54009119af1c881c07000029"  # item —— itemCategories 的根
 

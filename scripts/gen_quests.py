@@ -67,6 +67,22 @@ def data_file() -> Path:
 
 DATA_FILE = ROOT / "scripts" / "data" / "quests.json"
 
+# 上游 `tasks_zh` 偶尔会给「英文原文」而不是中文（新任务尤其常见）。站内原则是
+# **不把英文原文当正文印进中文页**，但目标描述又不能整条留空（读者会不知道要做什么）。
+# 折中：只对「上游值不含中文」的键，用这份**站内译**覆盖；其余一律用上游。
+# 每一条都是官方英文原文的直译，属于三级来源，已在页面上按三级标注。
+ZH_TEXT_FILE = ROOT / "scripts" / "data" / "quest_text_zh.json"
+_CJK_RE = re.compile(r"[\u4e00-\u9fff]")
+
+
+def _load_zh_text() -> dict[str, str]:
+    if not ZH_TEXT_FILE.exists():
+        return {}
+    return (json.loads(ZH_TEXT_FILE.read_text(encoding="utf-8")).get("texts") or {})
+
+
+ZH_TEXT_OVERRIDE = _load_zh_text()
+
 # 同名任务的**显示名**映射（{id: 显示名}），由 generate() 在读到数据后填充。
 # 为什么需要：9 组中文重名（「新起点」×4、「人靠衣装 - 1」Bear/USEC 等），
 # 而数据里的 ``name`` 是前置关系的关联键、不能改 —— 详见 scripts/_quest_names.py。
@@ -682,8 +698,14 @@ def fetch() -> dict:
         字典的键分四类：任务占位名（`<id> Name`）、目标描述（裸 `<id>`）、
         枚举半句（如 `Any` → 「任意目标：」，**带收尾冒号**）、技能／状态名。
         查不到就返回空串 —— 宁可少一句，也不把十六进制 id 当正文印出来。
+
+        例外（2026-12-07）：上游把**英文原文**填进了 `tasks_zh`（值存在但无中文），
+        这时改用 `scripts/data/quest_text_zh.json` 的站内译；没有对应条目才原样保留，
+        让读者至少能读懂要做什么。
         """
         v = tasks_zh.get(str(key))
+        if v and not _CJK_RE.search(v):
+            v = ZH_TEXT_OVERRIDE.get(str(key)) or v
         return quote_cn(one_line(v)).rstrip("：: 　") if v else ""
 
     def zh_keep(key):
@@ -1144,7 +1166,7 @@ FOOTER = [
     #    机械性改动（计数行、页眉基线、导航回链）不算 —— 判据见 CONTRIBUTING.md。
     #    本栏目所有页面都由本脚本生成，所以这里的月份要**随内容批次手动抬**，
     #    与 gen_items_catalog.py 用 BASE_MONTH / FETCH_DATE 是同一个道理。
-    "**最后更新**: 2026年10月<br>",
+    "**最后更新**: 2026年12月<br>",
     "**贡献者**: GTX950L<br>",
     "**License**: CC BY-NC-SA 4.0",
 ]
@@ -1734,7 +1756,7 @@ def quest_page_markdown(total: int, dlg_n: int) -> str:
     out.append("")
     # ⚠️ 本页页脚与其它 quests 页**格式不同**（单行式），是历史遗留；日期口径同 FOOTER
     #    —— 写该页内容的最后修改月，随内容批次手动抬。
-    out.append("**最后更新**: 2026 年 10 月 ｜ "
+    out.append("**最后更新**: 2026 年 12 月 ｜ "
                "**贡献者** [GTX950L](https://github.com/GTX950L) ｜ "
                "**License**: CC BY-NC-SA 4.0")
     out.append("")

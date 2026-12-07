@@ -7,7 +7,7 @@ tags:
 ---
 # 立交桥 · 交互地图
 
-> 版本基线：2026 年 10 月 ｜ 1.2.0.0（第一赛季 KORD BREACH） ｜ 底图来源：社区开源项目 the-hideout/tarkov-dev-svg-maps（作者 Shebuka，[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh)，与本站正文同许可）
+> 版本基线：2026 年 12 月 ｜ 1.3.5.1（第一赛季 KORD BREACH） ｜ 底图来源：社区开源项目 the-hideout/tarkov-dev-svg-maps（作者 Shebuka，[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh)，与本站正文同许可）
 
 <a id="top"></a>
 
@@ -39,7 +39,7 @@ tags:
 | [Lightkeeper](../quests/lightkeeper.md) | 挑衅 | 击杀／射击 | 6 | 在立交桥 ULTRA 商场内使用 ASh-12 突击步枪消灭任意目标 |
 | [Mechanic](../quests/mechanic.md) | 大海捞针 | 到访 | 2 | 在立交桥调查卡丁车场 |
 | [Ragman](../quests/ragman.md) | 大甩卖 | 到访 | 5 | 检查AVOKADO商店 |
-| [Ragman](../quests/ragman.md) | 微型客车 | 标记 | 3 | 在立交桥找到第一辆黄色微型客车，并使用MS2000指示器标记 |
+| [Ragman](../quests/ragman.md) | 微型客车 | 标记 | 3 | — |
 | [Ragman](../quests/ragman.md) | 探路者 | 到访 | 3 | 在立交桥查看铁路撤离点 |
 | [Ragman](../quests/ragman.md) | 火线速递 | 放置物品 | 3 | 在立交桥的指定位置藏匿 ComTac II 耳机 |
 | [Ragman](../quests/ragman.md) | 燃油危机 | 标记 | 4 | 在立交桥使用 MS2000 指示器标记发电站周边的任意一辆油罐车 |

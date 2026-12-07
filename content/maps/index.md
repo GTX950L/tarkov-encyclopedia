@@ -6,7 +6,7 @@ tags:
 ---
 # 交互地图
 
-> 版本基线：2026 年 10 月 ｜ 1.2.0.0（第一赛季 KORD BREACH）｜ 底图来源：社区开源项目 the-hideout/tarkov-dev-svg-maps（作者 Shebuka，[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh)，与本站正文同许可）
+> 版本基线：2026 年 12 月 ｜ 1.3.5.1（第一赛季 KORD BREACH）｜ 底图来源：社区开源项目 the-hideout/tarkov-dev-svg-maps（作者 Shebuka，[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh)，与本站正文同许可）
 
 <a id="top"></a>
 
@@ -352,7 +352,7 @@ tags:
 
 ## 🔗 相关条目
 
-- [任务图鉴](../quests/index.md) — 503 个任务逐条要求与奖励
+- [任务图鉴](../quests/index.md) — 506 个任务逐条要求与奖励
 - [我的进度](../quests/progress.md) — 地图筛选读的就是它
 - [物品图鉴](../catalog/index.md) — 上锁点位点进去就是这里
 

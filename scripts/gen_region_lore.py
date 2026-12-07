@@ -32,7 +32,14 @@ TRADER_ZH = {
     "lightkeeper": "Lightkeeper", "ref": "Ref", "btr-driver": "BTR 司机",
 }
 
-BASELINE = "版本基线：2026 年 10 月 ｜ 1.2.0.0（第一赛季 KORD BREACH）｜ 数据来源：任务台词（三级·玩家维基转录）、物品描述（二级·json.tarkov.dev）"
+from _baseline import baseline_label, read_baseline  # noqa: E402
+
+# 页眉基线**只从 citation.md 读**（站内单一来源）。此处曾硬编码 1.2.0.0 / 2026 年 10 月，
+# 2026-12 抬基线时被 check_gen_drift 抓出：重跑生成器会把 5 个战区页拉回旧值。
+BASELINE = (
+    f"版本基线：{read_baseline()[0]} ｜ {baseline_label()}｜ "
+    "数据来源：任务台词（三级·玩家维基转录）、物品描述（二级·json.tarkov.dev）"
+)
 
 # 四战区：页 → 图。新增一张图的叙事时，把它加进对应战区即可。
 THEATRES = [

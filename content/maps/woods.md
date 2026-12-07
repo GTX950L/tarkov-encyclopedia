@@ -7,7 +7,7 @@ tags:
 ---
 # 森林 · 交互地图
 
-> 版本基线：2026 年 10 月 ｜ 1.2.0.0（第一赛季 KORD BREACH） ｜ 底图来源：社区开源项目 the-hideout/tarkov-dev-svg-maps（作者 Shebuka，[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh)，与本站正文同许可）
+> 版本基线：2026 年 12 月 ｜ 1.3.5.1（第一赛季 KORD BREACH） ｜ 底图来源：社区开源项目 the-hideout/tarkov-dev-svg-maps（作者 Shebuka，[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh)，与本站正文同许可）
 
 <a id="top"></a>
 
@@ -83,7 +83,7 @@ tags:
 | [Jaeger](../quests/jaeger.md) | 快枪手 | 在森林不穿戴任何防弹护甲与头盔击杀任意目标 |
 | [Jaeger](../quests/jaeger.md) | 污秽遍地…… | 在立交桥、中心区、森林或海关消灭 Scav |
 | [Jaeger](../quests/jaeger.md) | 流浪狗 | 在同场战局中找到并消灭 Knight |
-| [Jaeger](../quests/jaeger.md) | 狩猎之旅 | 使用装有指定瞄具的M700狙击步枪从40米开外爆头击杀Shturman |
+| [Jaeger](../quests/jaeger.md) | 狩猎之旅 | 使用栓动式步枪消灭任意 Boss |
 | [Jaeger](../quests/jaeger.md) | 猎人之路 - 无情杀手 | 找到并消灭Shturman |
 | [Jaeger](../quests/jaeger.md) | 猎人之路 - 森林管理员 | 找到并消灭Shturman |
 | [Jaeger](../quests/jaeger.md) | 生存者之路 -  雕鸮 | 不使用任何夜视仪或热成像瞄具，在 21:00-04:00 期间消灭 Scav （工厂除外） |

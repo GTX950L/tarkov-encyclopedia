@@ -1,14 +1,14 @@
 {
- "fetched": "2026-10-19",
+ "fetched": "2026-12-07",
  "source": "json.tarkov.dev/regular/tasks（官方数据端点，二级）",
  "gameMode": "regular（持久 PvP）",
  "statusVocab": {
-  "complete": 208,
+  "complete": 209,
   "active": 22,
   "failed": 5
  },
- "edgeCount": 222,
- "objCount": 1416,
+ "edgeCount": 223,
+ "objCount": 1424,
  "edges": {
   "5a68663e86f774501078f78a": [
    [
@@ -21,6 +21,22 @@
   "5a68665c86f774255929b4c7": [
    [
     "5a68663e86f774501078f78a",
+    [
+     "complete"
+    ]
+   ]
+  ],
+  "6a763f35ce9a947b4d0918b6": [
+   [
+    "6a763df2161e4b45b1015663",
+    [
+     "complete"
+    ]
+   ]
+  ],
+  "6a764462e432ba0a190a7fe9": [
+   [
+    "6a763f35ce9a947b4d0918b6",
     [
      "complete"
     ]
@@ -1070,12 +1086,6 @@
     ]
    ],
    [
-    "596760e186f7741e11214d58",
-    [
-     "complete"
-    ]
-   ],
-   [
     "597a0e5786f77426d66c0636",
     [
      "complete"
@@ -1835,6 +1845,19 @@
   ],
   "669fa395c4c5c04798002497": [
    "669fb12eb01ceef19a5b4ebc"
+  ],
+  "6a763df2161e4b45b1015663": [
+   "6a763e19bd8de85aeadb9ae9"
+  ],
+  "6a763f35ce9a947b4d0918b6": [
+   "6a763f75f576e81b8e6b8f67",
+   "6a763f7f1ededcaf200ca692",
+   "6a763f8ad239ab959b01b406"
+  ],
+  "6a764462e432ba0a190a7fe9": [
+   "6a7644d7cd5859d2bae67b94",
+   "6a7644e7e4bd2d87892d3cfb",
+   "6a7644f49281c8eb4d773659"
   ],
   "596a204686f774576d4c95de": [
    "5ec1398886f7561e047757a5",
@@ -3248,7 +3271,8 @@
   "5b478d0f86f7744d190d91b5": [
    "5b478d8986f774563c7a4809",
    "5b478daf86f7744d1c35339b",
-   "5b478dca86f7744d190d91c2"
+   "5b478dca86f7744d190d91c2",
+   "6a60b0d2b5ca989d33e5b7e0"
   ],
   "5b478eca86f7744642012254": [
    "5b478f6886f774464201225a",

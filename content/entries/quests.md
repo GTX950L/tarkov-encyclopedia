@@ -9,7 +9,7 @@ tags:
 
 <div class="tk-ver" data-search-exclude markdown>
 
-> 版本基线：2026 年 10 月 ｜ 1.2.0.0（第一赛季 KORD BREACH）｜ 数据来源：官方补丁说明（一级）、英文 EFT Wiki 与 tarkov.dev（二级）  
+> 版本基线：2026 年 12 月 ｜ 1.3.5.1（第一赛季 KORD BREACH）｜ 数据来源：官方补丁说明（一级）、英文 EFT Wiki 与 tarkov.dev（二级）  
 > 本页数值随版本调整，引用时请附加「以当前版本为准」。
 
 </div>
@@ -236,7 +236,7 @@ tags:
 
 - [商人系统](traders.md) — 任务的直接受益方
 - [商人任务线图鉴](trader-questlines.md) — 八条任务线的特征与回报
-- [任务图鉴](../quests/index.md) — 503 个任务的**逐条要求与奖励**（本页的数值层）
+- [任务图鉴](../quests/index.md) — 506 个任务的**逐条要求与奖励**（本页的数值层）
 - [限时与活动任务补遗](../quests/event-quests.md) — 随版本挂载、到点即消失的那类任务，**在 504 条之外**
 - [藏身处](hideout.md) — 任务解锁的模块网络，以及 Scav 任务所需的情报中心
 

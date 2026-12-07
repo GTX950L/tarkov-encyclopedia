@@ -1,7 +1,7 @@
 {
- "fetched": "2026-10-17",
+ "fetched": "2026-12-07",
  "source": "json.tarkov.dev/regular（持久 PvP）",
- "count": 503,
+ "count": 506,
  "skippedUnlocalized": [],
  "tasks": [
   {
@@ -336,20 +336,20 @@
        "b": -2.7,
        "o": [
         [
-         65.6,
-         -29.3
-        ],
-        [
          67.6,
          -29.5
         ],
         [
-         67.7,
-         -28.5
+         65.6,
+         -29.3
         ],
         [
          65.7,
          -28.3
+        ],
+        [
+         67.7,
+         -28.5
         ]
        ],
        "i": "place_pacemaker_SCOUT_01"
@@ -365,20 +365,20 @@
        "b": -2.7,
        "o": [
         [
-         67.6,
-         -29.5
-        ],
-        [
          65.6,
          -29.3
         ],
         [
-         65.7,
-         -28.3
+         67.6,
+         -29.5
         ],
         [
          67.7,
          -28.5
+        ],
+        [
+         65.7,
+         -28.3
         ]
        ],
        "i": "place_pacemaker_SCOUT_01"
@@ -409,16 +409,16 @@
          57.2
         ],
         [
-         -52.1,
-         57.2
-        ],
-        [
-         -52.1,
-         59.2
-        ],
-        [
          -54.1,
          59.2
+        ],
+        [
+         -52.1,
+         59.2
+        ],
+        [
+         -52.1,
+         57.2
         ]
        ],
        "i": "place_pacemaker_SCOUT_02"
@@ -438,16 +438,16 @@
          57.2
         ],
         [
-         -54.1,
-         59.2
-        ],
-        [
-         -52.1,
-         59.2
-        ],
-        [
          -52.1,
          57.2
+        ],
+        [
+         -52.1,
+         59.2
+        ],
+        [
+         -54.1,
+         59.2
         ]
        ],
        "i": "place_pacemaker_SCOUT_02"
@@ -478,16 +478,16 @@
          55.0
         ],
         [
-         61.7,
-         55.0
-        ],
-        [
-         61.7,
-         59.0
-        ],
-        [
          57.7,
          59.0
+        ],
+        [
+         61.7,
+         59.0
+        ],
+        [
+         61.7,
+         55.0
         ]
        ],
        "i": "place_pacemaker_SCOUT_03"
@@ -507,16 +507,16 @@
          55.0
         ],
         [
-         57.7,
-         59.0
-        ],
-        [
-         61.7,
-         59.0
-        ],
-        [
          61.7,
          55.0
+        ],
+        [
+         61.7,
+         59.0
+        ],
+        [
+         57.7,
+         59.0
         ]
        ],
        "i": "place_pacemaker_SCOUT_03"
@@ -547,16 +547,16 @@
          -51.0
         ],
         [
-         -16.4,
-         -51.0
-        ],
-        [
-         -16.4,
-         -47.0
-        ],
-        [
          -20.4,
          -47.0
+        ],
+        [
+         -16.4,
+         -47.0
+        ],
+        [
+         -16.4,
+         -51.0
         ]
        ],
        "i": "place_pacemaker_SCOUT_04"
@@ -576,16 +576,16 @@
          -51.0
         ],
         [
-         -20.4,
-         -47.0
-        ],
-        [
-         -16.4,
-         -47.0
-        ],
-        [
          -16.4,
          -51.0
+        ],
+        [
+         -16.4,
+         -47.0
+        ],
+        [
+         -20.4,
+         -47.0
         ]
        ],
        "i": "place_pacemaker_SCOUT_04"
@@ -630,7 +630,7 @@
   {
    "id": "65733403eefc2c312a759ddb",
    "name": "公司福报",
-   "en": "Corporate Perks",
+   "en": "Corporate Perks Bear",
    "trader": "mechanic",
    "level": 0,
    "exp": 10000,
@@ -638,7 +638,7 @@
    "ms": [
     "streets-of-tarkov"
    ],
-   "faction": "",
+   "faction": "BEAR",
    "prestige": 0,
    "kappa": false,
    "lightkeeper": false,
@@ -972,39 +972,10 @@
       "精密工具盒"
      ],
      "maps": [
-      "夜间工厂",
-      "工厂"
+      "工厂",
+      "夜间工厂"
      ],
      "zones": [
-      {
-       "m": "factory",
-       "p": [
-        27.9,
-        1.1,
-        -32.9
-       ],
-       "t": 2.4,
-       "b": -0.1,
-       "o": [
-        [
-         25.5,
-         -36.1
-        ],
-        [
-         30.7,
-         -36.1
-        ],
-        [
-         30.7,
-         -32.6
-        ],
-        [
-         25.5,
-         -32.6
-        ]
-       ],
-       "i": "Place_accurate_tools"
-      },
       {
        "m": "factory",
        "p": [
@@ -1030,6 +1001,35 @@
         [
          30.7,
          -36.1
+        ]
+       ],
+       "i": "Place_accurate_tools"
+      },
+      {
+       "m": "factory",
+       "p": [
+        27.9,
+        1.1,
+        -32.9
+       ],
+       "t": 2.4,
+       "b": -0.1,
+       "o": [
+        [
+         25.5,
+         -36.1
+        ],
+        [
+         30.7,
+         -36.1
+        ],
+        [
+         30.7,
+         -32.6
+        ],
+        [
+         25.5,
+         -32.6
         ]
        ],
        "i": "Place_accurate_tools"
@@ -1586,7 +1586,7 @@
    "en": "Shooter Born in Heaven",
    "trader": "mechanic",
    "level": 0,
-   "exp": 55000,
+   "exp": 65000,
    "map": "",
    "ms": [
     "customs",
@@ -1759,11 +1759,11 @@
     ],
     "skills": [
      [
-      "智力",
+      "Intellect",
       4
      ],
      [
-      "栓动式步枪",
+      "Sniper",
       4
      ]
     ]
@@ -2430,16 +2430,45 @@
          -8.4
         ],
         [
-         68.7,
-         -8.4
+         67.7,
+         -6.4
         ],
         [
          68.7,
          -6.4
+        ],
+        [
+         68.7,
+         -8.4
+        ]
+       ],
+       "i": "place_SADOVOD_01_1"
+      },
+      {
+       "m": "factory",
+       "p": [
+        68.2,
+        1.1,
+        -7.4
+       ],
+       "t": 2.1,
+       "b": 0.1,
+       "o": [
+        [
+         67.7,
+         -8.4
         ],
         [
          67.7,
          -6.4
+        ],
+        [
+         68.7,
+         -6.4
+        ],
+        [
+         68.7,
+         -8.4
         ]
        ],
        "i": "place_SADOVOD_01_1"
@@ -2488,45 +2517,16 @@
          -8.4
         ],
         [
-         67.7,
-         -6.4
+         68.7,
+         -8.4
         ],
         [
          68.7,
          -6.4
-        ],
-        [
-         68.7,
-         -8.4
-        ]
-       ],
-       "i": "place_SADOVOD_01_1"
-      },
-      {
-       "m": "factory",
-       "p": [
-        68.2,
-        1.1,
-        -7.4
-       ],
-       "t": 2.1,
-       "b": 0.1,
-       "o": [
-        [
-         67.7,
-         -8.4
         ],
         [
          67.7,
          -6.4
-        ],
-        [
-         68.7,
-         -6.4
-        ],
-        [
-         68.7,
-         -8.4
         ]
        ],
        "i": "place_SADOVOD_01_1"
@@ -2561,16 +2561,45 @@
          -49.4
         ],
         [
-         60.6,
-         -49.4
+         59.6,
+         -47.4
         ],
         [
          60.6,
          -47.4
+        ],
+        [
+         60.6,
+         -49.4
+        ]
+       ],
+       "i": "place_SADOVOD_01_2"
+      },
+      {
+       "m": "factory",
+       "p": [
+        60.1,
+        1.1,
+        -48.4
+       ],
+       "t": 2.1,
+       "b": 0.1,
+       "o": [
+        [
+         59.6,
+         -49.4
         ],
         [
          59.6,
          -47.4
+        ],
+        [
+         60.6,
+         -47.4
+        ],
+        [
+         60.6,
+         -49.4
         ]
        ],
        "i": "place_SADOVOD_01_2"
@@ -2619,45 +2648,16 @@
          -49.4
         ],
         [
-         59.6,
-         -47.4
+         60.6,
+         -49.4
         ],
         [
          60.6,
          -47.4
-        ],
-        [
-         60.6,
-         -49.4
-        ]
-       ],
-       "i": "place_SADOVOD_01_2"
-      },
-      {
-       "m": "factory",
-       "p": [
-        60.1,
-        1.1,
-        -48.4
-       ],
-       "t": 2.1,
-       "b": 0.1,
-       "o": [
-        [
-         59.6,
-         -49.4
         ],
         [
          59.6,
          -47.4
-        ],
-        [
-         60.6,
-         -47.4
-        ],
-        [
-         60.6,
-         -49.4
         ]
        ],
        "i": "place_SADOVOD_01_2"
@@ -2875,7 +2875,7 @@
    "en": "Surveillance",
    "trader": "mechanic",
    "level": 0,
-   "exp": 12000,
+   "exp": 10000,
    "map": "塔科夫街区",
    "ms": [
     "streets-of-tarkov"
@@ -3110,13 +3110,13 @@
   {
    "id": "5ae327c886f7745c7b3f2f3f",
    "name": "枪匠 - AK-105",
-   "en": "Gunsmith Ak 105",
+   "en": "Gunsmith Ak 105 Bear",
    "trader": "mechanic",
    "level": 0,
    "exp": 28000,
    "map": "",
    "ms": [],
-   "faction": "",
+   "faction": "BEAR",
    "prestige": 0,
    "kappa": false,
    "lightkeeper": false,
@@ -3197,13 +3197,13 @@
   {
    "id": "5ae3277186f7745973054106",
    "name": "枪匠 - AKS-74N",
-   "en": "Gunsmith Aks 74n",
+   "en": "Gunsmith Aks 74n Bear",
    "trader": "mechanic",
    "level": 0,
    "exp": 28000,
    "map": "",
    "ms": [],
-   "faction": "",
+   "faction": "BEAR",
    "prestige": 0,
    "kappa": false,
    "lightkeeper": false,
@@ -3647,13 +3647,13 @@
   {
    "id": "5b47799d86f7746c5d6a5fd8",
    "name": "枪匠 - MPX",
-   "en": "Gunsmith Mpx",
+   "en": "Gunsmith Mpx Usec",
    "trader": "mechanic",
    "level": 0,
    "exp": 28000,
    "map": "",
    "ms": [],
-   "faction": "",
+   "faction": "USEC",
    "prestige": 0,
    "kappa": false,
    "lightkeeper": false,
@@ -3821,13 +3821,13 @@
   {
    "id": "639872fa9b4fb827b200d8e5",
    "name": "枪匠 - P226R",
-   "en": "Gunsmith P226r",
+   "en": "Gunsmith P226r Usec",
    "trader": "mechanic",
    "level": 0,
    "exp": 28000,
    "map": "",
    "ms": [],
-   "faction": "",
+   "faction": "USEC",
    "prestige": 0,
    "kappa": false,
    "lightkeeper": false,
@@ -3900,13 +3900,13 @@
   {
    "id": "639872fc93ae507d5858c3a6",
    "name": "枪匠 - Vector 9x19",
-   "en": "Gunsmith Vector 9x19",
+   "en": "Gunsmith Vector 9x19 Usec",
    "trader": "mechanic",
    "level": 0,
    "exp": 28000,
    "map": "",
    "ms": [],
-   "faction": "",
+   "faction": "USEC",
    "prestige": 0,
    "kappa": false,
    "lightkeeper": false,
@@ -4051,7 +4051,7 @@
     ],
     "skills": [
      [
-      "武器维护",
+      "WeaponTreatment",
       4
      ],
      [
@@ -4863,7 +4863,7 @@
   {
    "id": "6573382e557ff128bf3da536",
    "name": "高效秘诀",
-   "en": "The Secret to Productivity",
+   "en": "The Secret to Productivity Usec",
    "trader": "mechanic",
    "level": 0,
    "exp": 10000,
@@ -4871,7 +4871,7 @@
    "ms": [
     "streets-of-tarkov"
    ],
-   "faction": "",
+   "faction": "USEC",
    "prestige": 0,
    "kappa": false,
    "lightkeeper": false,
@@ -6254,16 +6254,16 @@
          34.1
         ],
         [
-         -13.6,
-         34.1
-        ],
-        [
-         -13.6,
-         35.6
-        ],
-        [
          -20.3,
          35.6
+        ],
+        [
+         -13.7,
+         35.6
+        ],
+        [
+         -13.7,
+         34.1
         ]
        ],
        "i": "nf2024_6_beacon_1"
@@ -6283,48 +6283,19 @@
          34.1
         ],
         [
+         -13.6,
+         34.1
+        ],
+        [
+         -13.6,
+         35.6
+        ],
+        [
          -20.3,
          35.6
-        ],
-        [
-         -13.7,
-         35.6
-        ],
-        [
-         -13.7,
-         34.1
         ]
        ],
        "i": "nf2024_6_beacon_1"
-      },
-      {
-       "m": "factory",
-       "p": [
-        34.4,
-        -1.5,
-        -4.4
-       ],
-       "t": -0.5,
-       "b": -2.5,
-       "o": [
-        [
-         33.7,
-         -7.8
-        ],
-        [
-         35.2,
-         -7.8
-        ],
-        [
-         35.2,
-         -1.1
-        ],
-        [
-         33.7,
-         -1.1
-        ]
-       ],
-       "i": "nf2024_6_beacon_2"
       },
       {
        "m": "factory",
@@ -6358,31 +6329,31 @@
       {
        "m": "factory",
        "p": [
-        45.6,
-        -1.6,
-        -36.1
+        34.4,
+        -1.5,
+        -4.4
        ],
-       "t": -0.6,
-       "b": -2.6,
+       "t": -0.5,
+       "b": -2.5,
        "o": [
         [
-         41.9,
-         -36.9
+         33.7,
+         -7.8
         ],
         [
-         49.4,
-         -36.9
+         35.2,
+         -7.8
         ],
         [
-         49.4,
-         -35.4
+         35.2,
+         -1.1
         ],
         [
-         41.9,
-         -35.4
+         33.7,
+         -1.1
         ]
        ],
-       "i": "nf2024_6_beacon_3"
+       "i": "nf2024_6_beacon_2"
       },
       {
        "m": "factory",
@@ -6409,6 +6380,35 @@
         [
          49.4,
          -36.9
+        ]
+       ],
+       "i": "nf2024_6_beacon_3"
+      },
+      {
+       "m": "factory",
+       "p": [
+        45.6,
+        -1.6,
+        -36.1
+       ],
+       "t": -0.6,
+       "b": -2.6,
+       "o": [
+        [
+         41.9,
+         -36.9
+        ],
+        [
+         49.4,
+         -36.9
+        ],
+        [
+         49.4,
+         -35.4
+        ],
+        [
+         41.9,
+         -35.4
         ]
        ],
        "i": "nf2024_6_beacon_3"
@@ -6665,7 +6665,7 @@
      "type": "skill",
      "id": "5ac5eb3286f7746e7a509a09",
      "text": "达到指定的专注技能等级",
-     "single": "专注",
+     "single": "Attention",
      "level": 8
     }
    ],
@@ -6835,13 +6835,13 @@
   {
    "id": "5ae3270f86f77445ba41d4dd",
    "name": "枪匠 - AKM",
-   "en": "Gunsmith Akm",
+   "en": "Gunsmith Akm Bear",
    "trader": "mechanic",
    "level": 26,
    "exp": 28000,
    "map": "",
    "ms": [],
-   "faction": "",
+   "faction": "BEAR",
    "prestige": 0,
    "kappa": false,
    "lightkeeper": false,
@@ -6910,13 +6910,13 @@
   {
    "id": "5ac244eb86f7741356335af1",
    "name": "枪匠 - M4A1",
-   "en": "Gunsmith M4a1",
+   "en": "Gunsmith M4a1 Usec",
    "trader": "mechanic",
    "level": 26,
    "exp": 28000,
    "map": "",
    "ms": [],
-   "faction": "",
+   "faction": "USEC",
    "prestige": 0,
    "kappa": false,
    "lightkeeper": false,
@@ -7269,13 +7269,13 @@
   {
    "id": "5ae3280386f7742a41359364",
    "name": "枪匠 - AS VAL",
-   "en": "Gunsmith As Val",
+   "en": "Gunsmith As Val Bear",
    "trader": "mechanic",
    "level": 29,
    "exp": 28000,
    "map": "",
    "ms": [],
-   "faction": "",
+   "faction": "BEAR",
    "prestige": 0,
    "kappa": false,
    "lightkeeper": false,
@@ -8522,7 +8522,7 @@
      "count": 15,
      "single": "击杀",
      "targets": [
-      "任意目标"
+      "任意地点"
      ],
      "weapons": [
       "Accuracy International AXMC .338 LM 栓动式狙击步枪",
@@ -8543,12 +8543,12 @@
     {
      "type": "extract",
      "id": "64b67fcd3e349c7dbd06bd16",
-     "text": "任务进行过程中不得死亡，或以其它状态离开战局（阵亡、擅离、失踪均会导致失败）",
+     "text": "",
      "count": 1,
      "exitStatus": [
-      "行动中阵亡(KIA)",
-      "行动中失踪 (MIA)",
-      "离开行动"
+      "ExpBonusKilled",
+      "ExpBonusMissingInAction",
+      "ExpBonusLeft"
      ]
     }
    ],
@@ -8578,7 +8578,7 @@
       4
      ],
      [
-      "栓动式步枪",
+      "Sniper",
       4
      ]
     ]
@@ -8655,11 +8655,11 @@
     ],
     "skills": [
      [
-      "武器维护",
+      "WeaponTreatment",
       4
      ],
      [
-      "智力",
+      "Intellect",
       2
      ]
     ]
@@ -8942,7 +8942,7 @@
     ],
     "skills": [
      [
-      "智力",
+      "Intellect",
       4
      ]
     ]
@@ -9314,7 +9314,7 @@
      ],
      [
       ".50 BMG M33",
-      18
+      50
      ]
     ],
     "offerUnlock": [
@@ -9603,7 +9603,7 @@
    "en": "District Patrol",
    "trader": "prapor",
    "level": 0,
-   "exp": 8300,
+   "exp": 10000,
    "map": "塔科夫街区",
    "ms": [
     "streets-of-tarkov"
@@ -9624,7 +9624,7 @@
      "count": 20,
      "single": "击杀",
      "targets": [
-      "任意目标"
+      "任意地点"
      ],
      "weapons": [
       "ADAR 2-15 .223 卡宾枪",
@@ -10374,39 +10374,10 @@
       "0022号保险文件夹"
      ],
      "maps": [
-      "夜间工厂",
-      "工厂"
+      "工厂",
+      "夜间工厂"
      ],
      "zones": [
-      {
-       "m": "factory",
-       "p": [
-        41.7,
-        5.4,
-        40.8
-       ],
-       "t": 6.4,
-       "b": 4.5,
-       "o": [
-        [
-         38.5,
-         39.5
-        ],
-        [
-         45.0,
-         39.5
-        ],
-        [
-         45.0,
-         42.1
-        ],
-        [
-         38.5,
-         42.1
-        ]
-       ],
-       "i": "case_extraction"
-      },
       {
        "m": "factory",
        "p": [
@@ -10435,6 +10406,35 @@
         ]
        ],
        "i": "case_extraction"
+      },
+      {
+       "m": "factory",
+       "p": [
+        41.7,
+        5.4,
+        40.8
+       ],
+       "t": 6.4,
+       "b": 4.5,
+       "o": [
+        [
+         38.5,
+         39.5
+        ],
+        [
+         45.0,
+         39.5
+        ],
+        [
+         45.0,
+         42.1
+        ],
+        [
+         38.5,
+         42.1
+        ]
+       ],
+       "i": "case_extraction"
       }
      ]
     }
@@ -10456,9 +10456,6 @@
       "Prapor",
       0.25
      ]
-    ],
-    "customization": [
-     "英式人字纹"
     ]
    },
    "startRewards": {},
@@ -10518,17 +10515,17 @@
       "头部"
      ],
      "maps": [
-      "破冰船",
-      "森林",
-      "夜间工厂",
-      "灯塔",
+      "工厂",
+      "立交桥",
+      "储备站",
       "海关",
       "Ground Zero 教程",
-      "工厂",
-      "塔科夫街区",
-      "立交桥",
+      "破冰船",
+      "夜间工厂",
       "海岸线",
-      "储备站"
+      "灯塔",
+      "森林",
+      "塔科夫街区"
      ]
     }
    ],
@@ -10555,11 +10552,11 @@
     ],
     "skills": [
      [
-      "弹匣训练",
+      "MagDrills",
       2
      ],
      [
-      "冲锋枪",
+      "SMG",
       4
      ]
     ]
@@ -10815,40 +10812,11 @@
       "任意PMC干员"
      ],
      "maps": [
-      "森林",
       "海关",
-      "海岸线"
+      "海岸线",
+      "森林"
      ],
      "zones": [
-      {
-       "m": "woods",
-       "p": [
-        -198.8,
-        5.1,
-        222
-       ],
-       "t": 30.1,
-       "b": -19.9,
-       "o": [
-        [
-         -299.7,
-         80.3
-        ],
-        [
-         -329.6,
-         336.6
-        ],
-        [
-         -97.9,
-         363.7
-        ],
-        [
-         -68.0,
-         107.3
-        ]
-       ],
-       "i": "prapor_outposts"
-      },
       {
        "m": "customs",
        "p": [
@@ -10935,6 +10903,35 @@
         ]
        ],
        "i": "prapor_outposts"
+      },
+      {
+       "m": "woods",
+       "p": [
+        -198.8,
+        5.1,
+        222
+       ],
+       "t": 30.1,
+       "b": -19.9,
+       "o": [
+        [
+         -299.7,
+         80.3
+        ],
+        [
+         -329.6,
+         336.6
+        ],
+        [
+         -97.9,
+         363.7
+        ],
+        [
+         -68.0,
+         107.3
+        ]
+       ],
+       "i": "prapor_outposts"
       }
      ]
     }
@@ -10962,7 +10959,7 @@
   {
    "id": "5967725e86f774601a446662",
    "name": "探囊取物",
-   "en": "Shaking Up the Teller",
+   "en": "Shaking Up the Teller Usec",
    "trader": "prapor",
    "level": 0,
    "exp": 3000,
@@ -10970,7 +10967,7 @@
    "ms": [
     "customs"
    ],
-   "faction": "",
+   "faction": "USEC",
    "prestige": 0,
    "kappa": false,
    "lightkeeper": false,
@@ -11293,7 +11290,7 @@
      "count": 30,
      "single": "击杀",
      "targets": [
-      "任意目标"
+      "任意地点"
      ],
      "weapons": [
       "AK-74 5.45x39 突击步枪",
@@ -11339,7 +11336,7 @@
     ],
     "skills": [
      [
-      "弹匣训练",
+      "MagDrills",
       4
      ]
     ]
@@ -11380,7 +11377,7 @@
      "count": 30,
      "single": "击杀",
      "targets": [
-      "任意目标"
+      "任意地点"
      ]
     }
    ],
@@ -11477,9 +11474,6 @@
       "Prapor",
       0.1
      ]
-    ],
-    "customization": [
-     "鸭子靶纸"
     ]
    },
    "startRewards": {
@@ -11532,7 +11526,7 @@
      "count": 30,
      "single": "击杀",
      "targets": [
-      "任意目标"
+      "任意地点"
      ],
      "weapons": [
       "SR-2M 石楠 9x21 冲锋枪"
@@ -11634,7 +11628,7 @@
   {
    "id": "59c124d686f774189b3c843f",
    "name": "油料快车",
-   "en": "Oil Run",
+   "en": "Oil Run Bear",
    "trader": "prapor",
    "level": 0,
    "exp": 3000,
@@ -11642,7 +11636,7 @@
    "ms": [
     "customs"
    ],
-   "faction": "",
+   "faction": "BEAR",
    "prestige": 0,
    "kappa": false,
    "lightkeeper": false,
@@ -12045,7 +12039,7 @@
     ],
     "skills": [
      [
-      "魅力",
+      "Charisma",
       2
      ]
     ]
@@ -12092,7 +12086,7 @@
      "count": 15,
      "single": "击杀",
      "targets": [
-      "任意目标"
+      "任意地点"
      ],
      "maps": [
       "森林",
@@ -12428,8 +12422,8 @@
      "text": "设法进入工厂办公区三楼的上锁房间",
      "optional": true,
      "maps": [
-      "夜间工厂",
-      "工厂"
+      "工厂",
+      "夜间工厂"
      ],
      "zones": [
       {
@@ -12444,19 +12438,19 @@
        "o": [
         [
          28.5,
-         37.1
-        ],
-        [
-         31.8,
-         37.1
+         40.7
         ],
         [
          31.7,
          40.7
         ],
         [
+         31.8,
+         37.1
+        ],
+        [
          28.5,
-         40.7
+         37.1
         ]
        ],
        "i": "locked_office"
@@ -12473,19 +12467,19 @@
        "o": [
         [
          28.5,
-         40.7
-        ],
-        [
-         31.7,
-         40.7
+         37.1
         ],
         [
          31.8,
          37.1
         ],
         [
+         31.7,
+         40.7
+        ],
+        [
          28.5,
-         37.1
+         40.7
         ]
        ],
        "i": "locked_office"
@@ -12657,7 +12651,7 @@
    "en": "Properties All Around",
    "trader": "prapor",
    "level": 0,
-   "exp": 6600,
+   "exp": 10000,
    "map": "塔科夫街区",
    "ms": [
     "streets-of-tarkov"
@@ -12850,7 +12844,7 @@
    "en": "Reconnaissance",
    "trader": "prapor",
    "level": 0,
-   "exp": 7500,
+   "exp": 28000,
    "map": "灯塔",
    "ms": [
     "lighthouse"
@@ -12964,7 +12958,7 @@
    ],
    "faction": "",
    "prestige": 0,
-   "kappa": true,
+   "kappa": false,
    "lightkeeper": false,
    "restartable": false,
    "prereqs": [],
@@ -13108,7 +13102,7 @@
      "count": 10,
      "single": "击杀",
      "targets": [
-      "任意目标"
+      "任意地点"
      ],
      "weapons": [
       "GP-25“篝火”40 毫米下挂式榴弹发射器"
@@ -13552,7 +13546,7 @@
      "count": 5,
      "single": "击杀",
      "targets": [
-      "任意目标"
+      "任意地点"
      ],
      "maps": [
       "中心区",
@@ -13612,7 +13606,7 @@
      "count": 5,
      "single": "击杀",
      "targets": [
-      "任意目标"
+      "任意地点"
      ],
      "weapons": [
       "RDG-2B烟雾弹",
@@ -14185,7 +14179,7 @@
    "en": "Hell on Earth Part 1",
    "trader": "prapor",
    "level": 12,
-   "exp": 2300,
+   "exp": 3000,
    "map": "",
    "ms": [],
    "faction": "",
@@ -14373,7 +14367,7 @@
      "count": 10,
      "single": "击杀",
      "targets": [
-      "任意目标"
+      "任意地点"
      ],
      "weapons": [
       "托卡列夫 TT-33 7.62x25 黄金手枪"
@@ -14694,7 +14688,7 @@
    "en": "Hell on Earth Part 2",
    "trader": "prapor",
    "level": 21,
-   "exp": 16000,
+   "exp": 28000,
    "map": "",
    "ms": [
     "customs",
@@ -14740,11 +14734,11 @@
       "MP-43 12铅径截短双管霰弹枪"
      ],
      "maps": [
-      "森林",
-      "夜间工厂",
-      "海关",
       "中心区 21+",
-      "海岸线"
+      "海关",
+      "夜间工厂",
+      "海岸线",
+      "森林"
      ]
     }
    ],
@@ -15582,7 +15576,7 @@
      "count": 10,
      "single": "击杀",
      "targets": [
-      "任意目标"
+      "任意地点"
      ],
      "maps": [
       "灯塔"
@@ -15673,7 +15667,7 @@
      "count": 10,
      "single": "击杀",
      "targets": [
-      "任意目标"
+      "任意地点"
      ],
      "maps": [
       "灯塔"
@@ -15727,9 +15721,6 @@
     ],
     "offerUnlock": [
      "Molot Arms 7.62x39 AK 75发弹鼓（Prapor LL3）"
-    ],
-    "customization": [
-     "脏天花板"
     ]
    },
    "startRewards": {},
@@ -15847,7 +15838,7 @@
    "en": "Job for a Patriot",
    "trader": "prapor",
    "level": 25,
-   "exp": 18000,
+   "exp": 10000,
    "map": "",
    "ms": [
     "customs",
@@ -15936,7 +15927,7 @@
    "en": "Unique Experience",
    "trader": "prapor",
    "level": 35,
-   "exp": 32000,
+   "exp": 65000,
    "map": "",
    "ms": [
     "lighthouse",
@@ -15965,7 +15956,7 @@
      "count": 30,
      "single": "击杀",
      "targets": [
-      "任意目标"
+      "任意地点"
      ],
      "weapons": [
       "Aklys Defense 迅猛龙 .300 Blackout 突击步枪"
@@ -16009,11 +16000,11 @@
     ],
     "skills": [
      [
-      "轻机枪",
+      "LMG",
       4
      ],
      [
-      "重机枪",
+      "HMG",
       4
      ]
     ]
@@ -16167,7 +16158,7 @@
      "count": 15,
      "single": "击杀",
      "targets": [
-      "任意目标"
+      "任意地点"
      ],
      "weapons": [
       "伯莱塔 M9A3 9x19 手枪",
@@ -16304,7 +16295,7 @@
      "count": 25,
      "single": "击杀",
      "targets": [
-      "任意目标"
+      "任意地点"
      ],
      "weapons": [
       "B&T MP9 9x19 冲锋枪",
@@ -16661,17 +16652,17 @@
       "RPDN 7.62x39 轻机枪"
      ],
      "maps": [
-      "破冰船",
-      "森林",
-      "夜间工厂",
-      "灯塔",
+      "工厂",
+      "立交桥",
+      "储备站",
       "海关",
       "Ground Zero 教程",
-      "工厂",
-      "塔科夫街区",
-      "立交桥",
+      "破冰船",
+      "夜间工厂",
       "海岸线",
-      "储备站"
+      "灯塔",
+      "森林",
+      "塔科夫街区"
      ]
     }
    ],
@@ -16810,18 +16801,19 @@
       "Birdeye",
       "黑色军团 保镖",
       "保镖",
-      "感染者"
+      "Infected Tagilla"
      ],
      "maps": [
       "塔科夫街区",
       "海关",
       "破冰船",
-      "灯塔",
+      "储备站",
       "立交桥",
-      "森林",
       "海岸线",
-      "夜间工厂",
+      "灯塔",
+      "森林",
       "工厂",
+      "夜间工厂",
       "实验室 (Dark)"
      ]
     },
@@ -17000,7 +16992,7 @@
     ],
     "skills": [
      [
-      "魅力",
+      "Charisma",
       2
      ]
     ]
@@ -17090,11 +17082,11 @@
     ],
     "skills": [
      [
-      "榴弹发射器",
+      "Launcher",
       4
      ],
      [
-      "下挂发射器",
+      "AttachedLauncher",
       4
      ]
     ]
@@ -17140,7 +17132,7 @@
      "count": 40,
      "single": "击杀",
      "targets": [
-      "任意目标"
+      "任意地点"
      ],
      "weapons": [
       "RPDN 7.62x39 轻机枪"
@@ -17186,11 +17178,11 @@
     ],
     "skills": [
      [
-      "轻机枪",
+      "LMG",
       4
      ],
      [
-      "重机枪",
+      "HMG",
       4
      ]
     ]
@@ -17213,7 +17205,7 @@
    "en": "Escort",
    "trader": "prapor",
    "level": 46,
-   "exp": 155000,
+   "exp": 65000,
    "map": "",
    "ms": [
     "customs",
@@ -17351,12 +17343,12 @@
     {
      "type": "extract",
      "id": "60ec2b04bc9a8b34cd453b81",
-     "text": "任务进行过程中不得死亡，或以其它状态离开战局（阵亡、擅离、失踪、匆匆逃离均会导致失败）",
+     "text": "",
      "count": 2,
      "exitStatus": [
-      "行动中阵亡(KIA)",
-      "离开行动",
-      "行动中失踪 (MIA)"
+      "ExpBonusKilled",
+      "ExpBonusLeft",
+      "ExpBonusMissingInAction"
      ]
     }
    ],
@@ -17393,15 +17385,15 @@
     ],
     "skills": [
      [
-      "近战",
+      "Melee",
       5
      ],
      [
-      "手枪",
+      "Pistol",
       5
      ],
      [
-      "力量",
+      "Strength",
       5
      ]
     ]
@@ -17692,7 +17684,7 @@
   {
    "id": "5b478ff486f7744d184ecbbf",
    "name": "供货",
-   "en": "Supplements",
+   "en": "Supplements Usec",
    "trader": "skier",
    "level": 0,
    "exp": 10000,
@@ -17700,7 +17692,7 @@
    "ms": [
     "customs"
    ],
-   "faction": "",
+   "faction": "USEC",
    "prestige": 0,
    "kappa": false,
    "lightkeeper": false,
@@ -22173,11 +22165,11 @@
     ],
     "skills": [
      [
-      "专注",
+      "Attention",
       4
      ],
      [
-      "隐蔽行动",
+      "CovertMovement",
       4
      ]
     ]
@@ -22193,7 +22185,7 @@
    "en": "Pyramid Scheme",
    "trader": "skier",
    "level": 0,
-   "exp": 12400,
+   "exp": 28000,
    "map": "塔科夫街区",
    "ms": [
     "streets-of-tarkov"
@@ -23098,11 +23090,11 @@
       "邪教徒战士"
      ],
      "maps": [
-      "森林",
-      "夜间工厂",
-      "海关",
       "中心区 21+",
-      "海岸线"
+      "海关",
+      "夜间工厂",
+      "海岸线",
+      "森林"
      ]
     }
    ],
@@ -23134,11 +23126,11 @@
     ],
     "skills": [
      [
-      "搜索",
+      "Search",
       4
      ],
      [
-      "抗压",
+      "StressResistance",
       4
      ]
     ]
@@ -23326,7 +23318,7 @@
      "count": 5,
      "single": "击杀",
      "targets": [
-      "任意目标"
+      "任意地点"
      ],
      "maps": [
       "储备站"
@@ -23798,7 +23790,7 @@
     {
      "type": "taskStatus",
      "id": "596a117386f7741ddf17dbf1",
-     "text": "供给计划 - 成功",
+     "text": "",
      "single": "供给计划",
      "status": [
       "完成"
@@ -23830,7 +23822,7 @@
    "en": "No Swiping",
    "trader": "skier",
    "level": 0,
-   "exp": 12000,
+   "exp": 3000,
    "map": "海岸线",
    "ms": [
     "interchange",
@@ -23859,7 +23851,7 @@
      "count": 10,
      "single": "击杀",
      "targets": [
-      "任意目标"
+      "任意地点"
      ],
      "maps": [
       "海岸线",
@@ -23957,7 +23949,7 @@
    "en": "Private Club",
    "trader": "skier",
    "level": 0,
-   "exp": 11000,
+   "exp": 3000,
    "map": "海关",
    "ms": [
     "customs"
@@ -24156,7 +24148,7 @@
   {
    "id": "5b478eca86f7744642012254",
    "name": "维他命",
-   "en": "Vitamins",
+   "en": "Vitamins Bear",
    "trader": "skier",
    "level": 0,
    "exp": 10000,
@@ -24165,7 +24157,7 @@
     "factory",
     "shoreline"
    ],
-   "faction": "",
+   "faction": "BEAR",
    "prestige": 0,
    "kappa": false,
    "lightkeeper": false,
@@ -24305,15 +24297,15 @@
   {
    "id": "639dbaf17c898a131e1cffff",
    "name": "老赖",
-   "en": "Debtor",
+   "en": "Debtor Bear",
    "trader": "skier",
    "level": 0,
-   "exp": 13200,
+   "exp": 10000,
    "map": "塔科夫街区",
    "ms": [
     "streets-of-tarkov"
    ],
-   "faction": "",
+   "faction": "BEAR",
    "prestige": 0,
    "kappa": false,
    "lightkeeper": false,
@@ -24740,7 +24732,7 @@
      ],
      [
       "6.8x51毫米 SIG FMJ",
-      51
+      80
      ],
      [
       "Lancer L7AWM 7.62x51 AR-10 20发弹匣",
@@ -25102,7 +25094,7 @@
   {
    "id": "639135c3744e452011470807",
    "name": "软禁",
-   "en": "House Arrest",
+   "en": "House Arrest Usec",
    "trader": "skier",
    "level": 0,
    "exp": 10000,
@@ -25110,7 +25102,7 @@
    "ms": [
     "streets-of-tarkov"
    ],
-   "faction": "",
+   "faction": "USEC",
    "prestige": 0,
    "kappa": false,
    "lightkeeper": false,
@@ -25415,45 +25407,16 @@
      "type": "shoot",
      "id": "6193dabd5f6468204470571f",
      "text": "消灭灯塔或海岸线海边与主路上的 Scav",
-     "count": 4,
+     "count": 7,
      "single": "击杀",
      "targets": [
-      "任意目标"
+      "任意地点"
      ],
      "maps": [
-      "灯塔",
-      "海岸线"
+      "海岸线",
+      "灯塔"
      ],
      "zones": [
-      {
-       "m": "lighthouse",
-       "p": [
-        19.0,
-        7.8,
-        104.0
-       ],
-       "t": 17.8,
-       "b": -2.2,
-       "o": [
-        [
-         -54.8,
-         -296.2
-        ],
-        [
-         -57.1,
-         503.8
-        ],
-        [
-         92.9,
-         504.2
-        ],
-        [
-         95.2,
-         -295.8
-        ]
-       ],
-       "i": "long_road_kills"
-      },
       {
        "m": "shoreline",
        "p": [
@@ -25479,6 +25442,35 @@
         [
          600.9,
          230.8
+        ]
+       ],
+       "i": "long_road_kills"
+      },
+      {
+       "m": "lighthouse",
+       "p": [
+        19.0,
+        7.8,
+        104.0
+       ],
+       "t": 17.8,
+       "b": -2.2,
+       "o": [
+        [
+         -54.8,
+         -296.2
+        ],
+        [
+         -57.1,
+         503.8
+        ],
+        [
+         92.9,
+         504.2
+        ],
+        [
+         95.2,
+         -295.8
         ]
        ],
        "i": "long_road_kills"
@@ -25560,19 +25552,19 @@
        "b": 5.2,
        "o": [
         [
+         64.9,
+         34.4
+        ],
+        [
          62.4,
          34.4
         ],
         [
-         64.9,
-         34.4
-        ],
-        [
-         64.9,
+         62.4,
          35.9
         ],
         [
-         62.4,
+         64.9,
          35.9
         ]
        ],
@@ -25589,19 +25581,19 @@
        "b": 5.2,
        "o": [
         [
+         62.4,
+         34.4
+        ],
+        [
          64.9,
          34.4
         ],
         [
-         62.4,
-         34.4
-        ],
-        [
-         62.4,
+         64.9,
          35.9
         ],
         [
-         64.9,
+         62.4,
          35.9
         ]
        ],
@@ -25637,16 +25629,16 @@
          -33.7
         ],
         [
-         -4.7,
-         -33.7
-        ],
-        [
-         -4.7,
-         -31.2
-        ],
-        [
          -6.2,
          -31.2
+        ],
+        [
+         -4.7,
+         -31.2
+        ],
+        [
+         -4.7,
+         -33.7
         ]
        ],
        "i": "nf2024_7_2"
@@ -25666,16 +25658,16 @@
          -33.7
         ],
         [
-         -6.2,
-         -31.2
-        ],
-        [
-         -4.7,
-         -31.2
-        ],
-        [
          -4.7,
          -33.7
+        ],
+        [
+         -4.7,
+         -31.2
+        ],
+        [
+         -6.2,
+         -31.2
         ]
        ],
        "i": "nf2024_7_2"
@@ -25702,35 +25694,6 @@
         6.2,
         60.4
        ],
-       "t": 7.4,
-       "b": 4.9,
-       "o": [
-        [
-         -25.2,
-         59.2
-        ],
-        [
-         -23.7,
-         59.2
-        ],
-        [
-         -23.7,
-         61.7
-        ],
-        [
-         -25.2,
-         61.7
-        ]
-       ],
-       "i": "nf2024_7_3"
-      },
-      {
-       "m": "factory",
-       "p": [
-        -24.4,
-        6.2,
-        60.4
-       ],
        "t": 7.5,
        "b": 5.0,
        "o": [
@@ -25749,6 +25712,35 @@
         [
          -23.7,
          59.2
+        ]
+       ],
+       "i": "nf2024_7_3"
+      },
+      {
+       "m": "factory",
+       "p": [
+        -24.4,
+        6.2,
+        60.4
+       ],
+       "t": 7.4,
+       "b": 4.9,
+       "o": [
+        [
+         -25.2,
+         59.2
+        ],
+        [
+         -23.7,
+         59.2
+        ],
+        [
+         -23.7,
+         61.7
+        ],
+        [
+         -25.2,
+         61.7
         ]
        ],
        "i": "nf2024_7_3"
@@ -25824,7 +25816,7 @@
      "count": 10,
      "single": "击杀",
      "targets": [
-      "任意目标"
+      "任意地点"
      ],
      "weapons": [
       "伯莱塔 M9A3 9x19 手枪",
@@ -26006,6 +25998,95 @@
      [
       "Skier",
       0.25
+     ]
+    ]
+   },
+   "startRewards": {},
+   "fail": {},
+   "keys": [],
+   "delay": 0
+  },
+  {
+   "id": "6a763f35ce9a947b4d0918b6",
+   "name": "圈地行动",
+   "en": "Scope the Clearing",
+   "trader": "skier",
+   "level": 7,
+   "exp": 15000,
+   "map": "灯塔",
+   "ms": [
+    "lighthouse"
+   ],
+   "faction": "",
+   "prestige": 0,
+   "kappa": false,
+   "lightkeeper": false,
+   "restartable": false,
+   "prereqs": [
+    {
+     "name": "熟悉的面孔……",
+     "trader": "Skier",
+     "status": ""
+    }
+   ],
+   "traderReqs": [],
+   "otherReqs": [],
+   "objectives": [
+    {
+     "type": "plantItem",
+     "id": "6a763f75f576e81b8e6b8f67",
+     "text": "在灯塔的走私列车平台放置第一台 Wi-Fi 摄像头",
+     "count": 1,
+     "items": [
+      "WIFI摄像头"
+     ],
+     "maps": [
+      "灯塔"
+     ]
+    },
+    {
+     "type": "plantItem",
+     "id": "6a763f7f1ededcaf200ca692",
+     "text": "在灯塔的走私列车平台放置第二台 Wi-Fi 摄像头",
+     "count": 1,
+     "items": [
+      "WIFI摄像头"
+     ],
+     "maps": [
+      "灯塔"
+     ]
+    },
+    {
+     "type": "plantItem",
+     "id": "6a763f8ad239ab959b01b406",
+     "text": "在灯塔的森林中转点放置第三台 Wi-Fi 摄像头",
+     "count": 1,
+     "items": [
+      "WIFI摄像头"
+     ],
+     "maps": [
+      "灯塔"
+     ]
+    }
+   ],
+   "failConditions": [],
+   "rewards": {
+    "items": [
+     [
+      "欧元",
+      1800
+     ],
+     [
+      "NL545 (GP) 5.45x39 突击步枪",
+      1
+     ],
+     [
+      "Magpul PMAG 30 GEN M3 5.45x39 30发 AK 弹匣 (FDE)",
+      3
+     ],
+     [
+      "5.45x39mm 7N40 弹药包（120发装）",
+      1
      ]
     ]
    },
@@ -26253,6 +26334,66 @@
      ]
     ]
    },
+   "fail": {},
+   "keys": [],
+   "delay": 0
+  },
+  {
+   "id": "6a763df2161e4b45b1015663",
+   "name": "熟悉的面孔……",
+   "en": "A Familiar Face",
+   "trader": "skier",
+   "level": 7,
+   "exp": 15000,
+   "map": "灯塔",
+   "ms": [
+    "lighthouse"
+   ],
+   "faction": "",
+   "prestige": 0,
+   "kappa": false,
+   "lightkeeper": false,
+   "restartable": false,
+   "prereqs": [],
+   "traderReqs": [
+    {
+     "kind": "level",
+     "trader": "Skier",
+     "cmp": ">=",
+     "value": 2
+    }
+   ],
+   "otherReqs": [],
+   "objectives": [
+    {
+     "type": "extract",
+     "id": "6a763e19bd8de85aeadb9ae9",
+     "text": "穿着 Kirasa-N 或 NFM THOR CRV 防弹衣，从灯塔经装甲列车撤离",
+     "count": 1,
+     "single": "装甲列车",
+     "exitStatus": [
+      "幸存",
+      "匆匆逃离"
+     ],
+     "maps": [
+      "灯塔"
+     ]
+    }
+   ],
+   "failConditions": [],
+   "rewards": {
+    "items": [
+     [
+      "欧元",
+      1800
+     ],
+     [
+      "CENS ProFlex DX5 战术耳塞",
+      2
+     ]
+    ]
+   },
+   "startRewards": {},
    "fail": {},
    "keys": [],
    "delay": 0
@@ -27742,9 +27883,6 @@
       "SIG Sauer SRD762Ti 7.62x51 消音器",
       2
      ]
-    ],
-    "customization": [
-     "脏天花板"
     ]
    },
    "startRewards": {},
@@ -28303,7 +28441,7 @@
      "type": "skill",
      "id": "5c0bdbb586f774166e38eed5",
      "text": "达到指定的抗压技能等级",
-     "single": "抗压",
+     "single": "StressResistance",
      "level": 5
     }
    ],
@@ -28411,7 +28549,7 @@
     {
      "type": "globalVariable",
      "id": "6a82cd4e1b6419afe449763a",
-     "text": "You must not kill Rogues or The Goons on Lighthouse while the task is active",
+     "text": "任务进行期间不得击杀灯塔的 Rogue 或 The Goons",
      "optional": true,
      "count": 1,
      "value": 1,
@@ -28463,7 +28601,7 @@
     {
      "type": "globalVariable",
      "id": "6a8467a29862ad5aa577d78a",
-     "text": "You must not kill Rogues or The Goons on Lighthouse while the task is active",
+     "text": "任务进行期间不得击杀灯塔的 Rogue 或 The Goons",
      "optional": true,
      "count": 1,
      "value": 1,
@@ -28515,7 +28653,7 @@
     {
      "type": "globalVariable",
      "id": "6a8467953e97ee5e84f9d7fe",
-     "text": "You must not kill Rogues or The Goons on Lighthouse while the task is active",
+     "text": "任务进行期间不得击杀灯塔的 Rogue 或 The Goons",
      "optional": true,
      "count": 1,
      "value": 1,
@@ -28526,7 +28664,7 @@
     {
      "type": "shoot",
      "id": "5c1233ac86f77406fa13baea",
-     "text": "任务进行期间不得击杀海关的 Scav",
+     "text": "",
      "count": 1,
      "single": "击杀",
      "targets": [
@@ -28566,11 +28704,11 @@
     ],
     "skills": [
      [
-      "抗压",
+      "StressResistance",
       4
      ],
      [
-      "搜索",
+      "Search",
       4
      ]
     ]
@@ -28617,7 +28755,7 @@
      "count": 30,
      "single": "击杀",
      "targets": [
-      "任意目标"
+      "任意地点"
      ],
      "weapons": [
       "Saiga-12K ver.10 12铅径半自动霰弹枪",
@@ -28671,11 +28809,11 @@
     ],
     "skills": [
      [
-      "霰弹枪",
+      "Shotgun",
       4
      ],
      [
-      "专注",
+      "Attention",
       4
      ]
     ]
@@ -28723,7 +28861,7 @@
      "count": 20,
      "single": "击杀",
      "targets": [
-      "任意目标"
+      "任意地点"
      ],
      "weapons": [
       "MPS Auto Assault-12 Gen 1 12铅径自动霰弹枪",
@@ -28963,7 +29101,7 @@
      "count": 100,
      "single": "击杀",
      "targets": [
-      "任意目标"
+      "任意地点"
      ],
      "maps": [
       "实验室",
@@ -28975,15 +29113,15 @@
    "rewards": {
     "skills": [
      [
-      "瞄准训练",
+      "AimDrills",
       1
      ],
      [
-      "突击步枪",
+      "Assault",
       1
      ],
      [
-      "武器维护",
+      "WeaponTreatment",
       1
      ],
      [
@@ -28991,47 +29129,47 @@
       1
      ],
      [
-      "精确射手步枪",
+      "DMR",
       1
      ],
      [
-      "重机枪",
+      "HMG",
       1
      ],
      [
-      "轻机枪",
+      "LMG",
       1
      ],
      [
-      "近战",
+      "Melee",
       1
      ],
      [
-      "手枪",
+      "Pistol",
       1
      ],
      [
-      "左轮手枪",
+      "Revolver",
       1
      ],
      [
-      "榴弹发射器",
+      "Launcher",
       1
      ],
      [
-      "霰弹枪",
+      "Shotgun",
       1
      ],
      [
-      "冲锋枪",
+      "SMG",
       1
      ],
      [
-      "投掷物",
+      "Throwing",
       1
      ],
      [
-      "下挂发射器",
+      "AttachedLauncher",
       1
      ]
     ]
@@ -29097,35 +29235,35 @@
    "rewards": {
     "skills": [
      [
-      "耐力",
+      "Endurance",
       1
      ],
      [
-      "力量",
+      "Strength",
       1
      ],
      [
-      "代谢",
+      "Metabolism",
       1
      ],
      [
-      "魅力",
+      "Charisma",
       1
      ],
      [
-      "智力",
+      "Intellect",
       1
      ],
      [
-      "藏身处管理",
+      "HideoutManagement",
       1
      ],
      [
-      "工艺",
+      "Crafting",
       1
      ],
      [
-      "弹匣训练",
+      "MagDrills",
       1
      ],
      [
@@ -29186,43 +29324,43 @@
    "rewards": {
     "skills": [
      [
-      "工艺",
+      "Crafting",
       1
      ],
      [
-      "藏身处管理",
+      "HideoutManagement",
       1
      ],
      [
-      "感知",
+      "Perception",
       1
      ],
      [
-      "专注",
+      "Attention",
       1
      ],
      [
-      "搜索",
+      "Search",
       1
      ],
      [
-      "免疫",
+      "Immunity",
       1
      ],
      [
-      "健康",
+      "Health",
       1
      ],
      [
-      "手术",
+      "Surgery",
       1
      ],
      [
-      "活力",
+      "Vitality",
       1
      ],
      [
-      "抗压",
+      "StressResistance",
       1
      ]
     ]
@@ -29292,35 +29430,35 @@
       1
      ],
      [
-      "弹匣训练",
+      "MagDrills",
       1
      ],
      [
-      "工艺",
+      "Crafting",
       1
      ],
      [
-      "藏身处管理",
+      "HideoutManagement",
       1
      ],
      [
-      "耐力",
+      "Endurance",
       1
      ],
      [
-      "力量",
+      "Strength",
       1
      ],
      [
-      "代谢",
+      "Metabolism",
       1
      ],
      [
-      "魅力",
+      "Charisma",
       1
      ],
      [
-      "智力",
+      "Intellect",
       1
      ]
     ]
@@ -29387,15 +29525,15 @@
    "rewards": {
     "skills": [
      [
-      "轻型护甲",
+      "LightVests",
       1
      ],
      [
-      "重型护甲",
+      "HeavyVests",
       1
      ],
      [
-      "武器维护",
+      "WeaponTreatment",
       1
      ],
      [
@@ -29403,23 +29541,23 @@
       1
      ],
      [
-      "隐蔽行动",
+      "CovertMovement",
       1
      ],
      [
-      "瞄准训练",
+      "AimDrills",
       1
      ],
      [
-      "专注",
+      "Attention",
       1
      ],
      [
-      "感知",
+      "Perception",
       1
      ],
      [
-      "抗压",
+      "StressResistance",
       1
      ]
     ]
@@ -29468,35 +29606,35 @@
    "rewards": {
     "skills": [
      [
-      "抗压",
+      "StressResistance",
       1
      ],
      [
-      "感知",
+      "Perception",
       1
      ],
      [
-      "专注",
+      "Attention",
       1
      ],
      [
-      "瞄准训练",
+      "AimDrills",
       1
      ],
      [
-      "隐蔽行动",
+      "CovertMovement",
       1
      ],
      [
-      "轻型护甲",
+      "LightVests",
       1
      ],
      [
-      "重型护甲",
+      "HeavyVests",
       1
      ],
      [
-      "武器维护",
+      "WeaponTreatment",
       1
      ],
      [
@@ -29611,43 +29749,43 @@
    "rewards": {
     "skills": [
      [
-      "抗压",
+      "StressResistance",
       1
      ],
      [
-      "活力",
+      "Vitality",
       1
      ],
      [
-      "手术",
+      "Surgery",
       1
      ],
      [
-      "健康",
+      "Health",
       1
      ],
      [
-      "免疫",
+      "Immunity",
       1
      ],
      [
-      "工艺",
+      "Crafting",
       1
      ],
      [
-      "藏身处管理",
+      "HideoutManagement",
       1
      ],
      [
-      "感知",
+      "Perception",
       1
      ],
      [
-      "专注",
+      "Attention",
       1
      ],
      [
-      "搜索",
+      "Search",
       1
      ]
     ]
@@ -29694,6 +29832,35 @@
       "迷宫"
      ],
      "zones": [
+      {
+       "m": "the-labyrinth",
+       "p": [
+        19.4,
+        1.1,
+        0.5
+       ],
+       "t": 2.6,
+       "b": -0.4,
+       "o": [
+        [
+         18,
+         -1.1
+        ],
+        [
+         17.9,
+         1.9
+        ],
+        [
+         20.9,
+         2.0
+        ],
+        [
+         21,
+         -0.9
+        ]
+       ],
+       "i": "exit777"
+      },
       {
        "m": "customs",
        "p": [
@@ -29777,35 +29944,6 @@
         [
          467.0,
          -115.5
-        ]
-       ],
-       "i": "exit777"
-      },
-      {
-       "m": "the-labyrinth",
-       "p": [
-        19.4,
-        1.1,
-        0.5
-       ],
-       "t": 2.6,
-       "b": -0.4,
-       "o": [
-        [
-         18,
-         -1.1
-        ],
-        [
-         17.9,
-         1.9
-        ],
-        [
-         20.9,
-         2.0
-        ],
-        [
-         21,
-         -0.9
         ]
        ],
        "i": "exit777"
@@ -30155,16 +30293,16 @@
      ],
      "maps": [
       "塔科夫街区",
-      "破冰船",
-      "森林",
-      "夜间工厂",
-      "灯塔",
-      "海关",
-      "Ground Zero 教程",
       "工厂",
       "立交桥",
+      "储备站",
+      "海关",
+      "Ground Zero 教程",
+      "破冰船",
+      "夜间工厂",
       "海岸线",
-      "储备站"
+      "灯塔",
+      "森林"
      ]
     }
    ],
@@ -30412,129 +30550,13 @@
      "count": 5,
      "single": "击杀",
      "targets": [
-      "任意目标"
+      "任意地点"
      ],
      "maps": [
       "工厂",
       "夜间工厂"
      ],
      "zones": [
-      {
-       "m": "factory",
-       "p": [
-        19.8,
-        -2.6,
-        46.8
-       ],
-       "t": -0.1,
-       "b": -5.1,
-       "o": [
-        [
-         -55.2,
-         21.8
-        ],
-        [
-         94.8,
-         21.8
-        ],
-        [
-         94.8,
-         71.8
-        ],
-        [
-         -55.2,
-         71.8
-        ]
-       ],
-       "i": "nf2024_4_zone_kill1"
-      },
-      {
-       "m": "factory",
-       "p": [
-        -51.1,
-        -3.0,
-        13.6
-       ],
-       "t": -0.5,
-       "b": -5.5,
-       "o": [
-        [
-         -91.1,
-         -26.4
-        ],
-        [
-         -11.1,
-         -26.4
-        ],
-        [
-         -11.1,
-         53.6
-        ],
-        [
-         -91.1,
-         53.6
-        ]
-       ],
-       "i": "nf2024_4_zone_kill1"
-      },
-      {
-       "m": "factory",
-       "p": [
-        19.8,
-        -3.0,
-        -28.6
-       ],
-       "t": -0.5,
-       "b": -5.5,
-       "o": [
-        [
-         -55.2,
-         -68.6
-        ],
-        [
-         94.8,
-         -68.6
-        ],
-        [
-         94.8,
-         11.4
-        ],
-        [
-         -55.2,
-         11.4
-        ]
-       ],
-       "i": "nf2024_4_zone_kill1"
-      },
-      {
-       "m": "factory",
-       "p": [
-        65.0,
-        -3.0,
-        13.6
-       ],
-       "t": -0.5,
-       "b": -5.5,
-       "o": [
-        [
-         25.0,
-         -26.4
-        ],
-        [
-         105.0,
-         -26.4
-        ],
-        [
-         105.0,
-         53.6
-        ],
-        [
-         25.0,
-         53.6
-        ]
-       ],
-       "i": "nf2024_4_zone_kill1"
-      },
       {
        "m": "factory",
        "p": [
@@ -30679,6 +30701,122 @@
         ]
        ],
        "i": "nf2024_4_zone_kill1"
+      },
+      {
+       "m": "factory",
+       "p": [
+        19.8,
+        -2.6,
+        46.8
+       ],
+       "t": -0.1,
+       "b": -5.1,
+       "o": [
+        [
+         -55.2,
+         21.8
+        ],
+        [
+         94.8,
+         21.8
+        ],
+        [
+         94.8,
+         71.8
+        ],
+        [
+         -55.2,
+         71.8
+        ]
+       ],
+       "i": "nf2024_4_zone_kill1"
+      },
+      {
+       "m": "factory",
+       "p": [
+        -51.1,
+        -3.0,
+        13.6
+       ],
+       "t": -0.5,
+       "b": -5.5,
+       "o": [
+        [
+         -91.1,
+         -26.4
+        ],
+        [
+         -11.1,
+         -26.4
+        ],
+        [
+         -11.1,
+         53.6
+        ],
+        [
+         -91.1,
+         53.6
+        ]
+       ],
+       "i": "nf2024_4_zone_kill1"
+      },
+      {
+       "m": "factory",
+       "p": [
+        19.8,
+        -3.0,
+        -28.6
+       ],
+       "t": -0.5,
+       "b": -5.5,
+       "o": [
+        [
+         -55.2,
+         -68.6
+        ],
+        [
+         94.8,
+         -68.6
+        ],
+        [
+         94.8,
+         11.4
+        ],
+        [
+         -55.2,
+         11.4
+        ]
+       ],
+       "i": "nf2024_4_zone_kill1"
+      },
+      {
+       "m": "factory",
+       "p": [
+        65.0,
+        -3.0,
+        13.6
+       ],
+       "t": -0.5,
+       "b": -5.5,
+       "o": [
+        [
+         25.0,
+         -26.4
+        ],
+        [
+         105.0,
+         -26.4
+        ],
+        [
+         105.0,
+         53.6
+        ],
+        [
+         25.0,
+         53.6
+        ]
+       ],
+       "i": "nf2024_4_zone_kill1"
       }
      ]
     }
@@ -30741,7 +30879,7 @@
      "count": 10,
      "single": "击杀",
      "targets": [
-      "任意目标"
+      "任意地点"
      ],
      "notWearing": [
       "6B43 屏障-Sh 防弹衣（数码丛林迷彩）",
@@ -31334,7 +31472,7 @@
     {
      "type": "shoot",
      "id": "5fd8aa3206fb3a6b8154a2c3",
-     "text": "使用装有指定瞄具的M700狙击步枪从40米开外爆头击杀Shturman",
+     "text": "使用栓动式步枪消灭任意 Boss",
      "count": 20,
      "single": "击杀",
      "targets": [
@@ -31355,10 +31493,6 @@
       "Zryachiy",
       "The Wedge (Labs)"
      ],
-     "dist": [
-      ">=",
-      40
-     ],
      "weapons": [
       "SV-98 7.62x54R 栓动式狙击步枪",
       "Sako TRG M10 .338 LM 栓动狙击步枪",
@@ -31372,7 +31506,7 @@
       "莫辛-纳甘 7.62x54R 栓动式步枪（狙击型）"
      ],
      "mods": [
-      "Burris FullField TAC30 1-4x24 30 毫米 步枪瞄准镜"
+      ""
      ],
      "maps": [
       "森林"
@@ -31398,7 +31532,7 @@
     ],
     "skills": [
      [
-      "栓动式步枪",
+      "Sniper",
       4
      ]
     ]
@@ -31778,7 +31912,7 @@
   {
    "id": "5d25e2c386f77443e7549029",
    "name": "猎人之路 - 战利品",
-   "en": "The Huntsman Path Trophy",
+   "en": "The Huntsman Path Trophy Usec",
    "trader": "jaeger",
    "level": 0,
    "exp": 3000,
@@ -31786,7 +31920,7 @@
    "ms": [
     "customs"
    ],
-   "faction": "",
+   "faction": "USEC",
    "prestige": 0,
    "kappa": false,
    "lightkeeper": false,
@@ -32006,7 +32140,7 @@
   {
    "id": "5d25e43786f7740a212217fa",
    "name": "猎人之路 - 正义",
-   "en": "The Huntsman Path Justice",
+   "en": "The Huntsman Path Justice Bear",
    "trader": "jaeger",
    "level": 0,
    "exp": 3000,
@@ -32014,7 +32148,7 @@
    "ms": [
     "customs"
    ],
-   "faction": "",
+   "faction": "BEAR",
    "prestige": 0,
    "kappa": false,
    "lightkeeper": false,
@@ -32421,7 +32555,7 @@
     ],
     "skills": [
      [
-      "隐蔽行动",
+      "CovertMovement",
       4
      ]
     ]
@@ -32469,9 +32603,9 @@
       "掠夺者"
      ],
      "maps": [
+      "实验室",
       "储备站",
-      "实验室 (Dark)",
-      "实验室"
+      "实验室 (Dark)"
      ]
     }
    ],
@@ -33234,7 +33368,7 @@
      "count": 3,
      "single": "命中",
      "targets": [
-      "任意目标"
+      "任意地点"
      ],
      "bodyParts": [
       "左腿",
@@ -33265,7 +33399,7 @@
      "count": 2,
      "single": "命中",
      "targets": [
-      "任意目标"
+      "任意地点"
      ],
      "bodyParts": [
       "头部"
@@ -33384,9 +33518,6 @@
     ],
     "craftUnlock": [
      ".366 AP ×60（工作站 Lv1）"
-    ],
-    "customization": [
-     "彩色靶纸"
     ]
    },
    "startRewards": {},
@@ -33554,39 +33685,10 @@
      "id": "66b38e144f2ab7cc530c3fe8",
      "text": "在工厂需要破门的位置找到合适的绊线布设点位",
      "maps": [
-      "夜间工厂",
-      "工厂"
+      "工厂",
+      "夜间工厂"
      ],
      "zones": [
-      {
-       "m": "factory",
-       "p": [
-        25.4,
-        8.8,
-        39.2
-       ],
-       "t": 10.3,
-       "b": 8.4,
-       "o": [
-        [
-         22.7,
-         36.8
-        ],
-        [
-         26.2,
-         36.8
-        ],
-        [
-         26.2,
-         40.7
-        ],
-        [
-         22.7,
-         40.7
-        ]
-       ],
-       "i": "Check_mine_zone_factory"
-      },
       {
        "m": "factory",
        "p": [
@@ -33612,6 +33714,35 @@
         [
          22.7,
          36.8
+        ]
+       ],
+       "i": "Check_mine_zone_factory"
+      },
+      {
+       "m": "factory",
+       "p": [
+        25.4,
+        8.8,
+        39.2
+       ],
+       "t": 10.3,
+       "b": 8.4,
+       "o": [
+        [
+         22.7,
+         36.8
+        ],
+        [
+         26.2,
+         36.8
+        ],
+        [
+         26.2,
+         40.7
+        ],
+        [
+         22.7,
+         40.7
         ]
        ],
        "i": "Check_mine_zone_factory"
@@ -33972,17 +34103,17 @@
       "狙击手"
      ],
      "maps": [
-      "破冰船",
-      "森林",
-      "夜间工厂",
-      "灯塔",
+      "工厂",
+      "立交桥",
+      "储备站",
       "海关",
       "Ground Zero 教程",
-      "工厂",
-      "塔科夫街区",
-      "立交桥",
+      "破冰船",
+      "夜间工厂",
       "海岸线",
-      "储备站"
+      "灯塔",
+      "森林",
+      "塔科夫街区"
      ]
     }
    ],
@@ -34000,9 +34131,6 @@
     ],
     "offerUnlock": [
      "Benelli M3 Super 90 12铅径双模式霰弹枪 默认（Jaeger LL2）"
-    ],
-    "customization": [
-     "熊靶纸"
     ]
    },
    "startRewards": {},
@@ -34276,7 +34404,7 @@
     {
      "type": "useItem",
      "id": "5d25d0d186f7740a22515975",
-     "text": "任务进行期间不得使用任何医疗用品",
+     "text": "",
      "count": 1,
      "items": [
       "车载急救包",
@@ -34485,7 +34613,7 @@
      "count": 15,
      "single": "击杀",
      "targets": [
-      "任意目标"
+      "任意地点"
      ],
      "weapons": [
       "Accuracy International AXMC .338 LM 栓动式狙击步枪",
@@ -34768,7 +34896,7 @@
   {
    "id": "639136df4b15ca31f76bc31f",
    "name": "猎人之路 - 管理者",
-   "en": "The Huntsman Path Administrator",
+   "en": "The Huntsman Path Administrator Bear",
    "trader": "jaeger",
    "level": 17,
    "exp": 28000,
@@ -34776,7 +34904,7 @@
    "ms": [
     "reserve"
    ],
-   "faction": "",
+   "faction": "BEAR",
    "prestige": 0,
    "kappa": false,
    "lightkeeper": false,
@@ -34843,7 +34971,7 @@
      "count": 6,
      "single": "击杀",
      "targets": [
-      "任意目标"
+      "任意地点"
      ],
      "maps": [
       "储备站"
@@ -34904,7 +35032,7 @@
   {
    "id": "6a45208043b8d7604d00b8d5",
    "name": "猎人之路 - 管理者",
-   "en": "The Huntsman Path Administrator 2",
+   "en": "The Huntsman Path Administrator Usec",
    "trader": "jaeger",
    "level": 17,
    "exp": 28000,
@@ -34912,7 +35040,7 @@
    "ms": [
     "lighthouse"
    ],
-   "faction": "",
+   "faction": "USEC",
    "prestige": 0,
    "kappa": false,
    "lightkeeper": false,
@@ -34979,7 +35107,7 @@
      "count": 6,
      "single": "击杀",
      "targets": [
-      "任意目标"
+      "任意地点"
      ],
      "maps": [
       "灯塔"
@@ -35230,7 +35358,7 @@
      "type": "skill",
      "id": "5d2605ef86f77469ef0f7622",
      "text": "达到指定的活力技能等级",
-     "single": "活力",
+     "single": "Vitality",
      "level": 5
     }
    ],
@@ -35250,7 +35378,7 @@
     ],
     "skills": [
      [
-      "手术",
+      "Surgery",
       2
      ]
     ]
@@ -35514,11 +35642,11 @@
       "邪教徒祭司"
      ],
      "maps": [
-      "森林",
-      "夜间工厂",
-      "海关",
       "中心区 21+",
-      "海岸线"
+      "海关",
+      "夜间工厂",
+      "海岸线",
+      "森林"
      ]
     },
     {
@@ -36059,12 +36187,12 @@
     {
      "type": "extract",
      "id": "64b6a5a525251516d7685428",
-     "text": "在完成任务之前，你不能阵亡或是离开战局（状态：阵亡、匆匆逃离、失踪）",
+     "text": "",
      "count": 1,
      "exitStatus": [
-      "行动中阵亡(KIA)",
-      "行动中失踪 (MIA)",
-      "离开行动"
+      "ExpBonusKilled",
+      "ExpBonusMissingInAction",
+      "ExpBonusLeft"
      ]
     }
    ],
@@ -36379,11 +36507,11 @@
     ],
     "skills": [
      [
-      "霰弹枪",
+      "Shotgun",
       2
      ],
      [
-      "近战",
+      "Melee",
       4
      ]
     ]
@@ -36434,11 +36562,11 @@
       "Knight"
      ],
      "maps": [
-      "破冰船",
-      "森林",
-      "灯塔",
       "海关",
-      "海岸线"
+      "破冰船",
+      "海岸线",
+      "灯塔",
+      "森林"
      ]
     },
     {
@@ -36451,10 +36579,10 @@
       "Big Pipe"
      ],
      "maps": [
-      "森林",
-      "灯塔",
       "海关",
-      "海岸线"
+      "海岸线",
+      "灯塔",
+      "森林"
      ]
     },
     {
@@ -36467,10 +36595,10 @@
       "Birdeye"
      ],
      "maps": [
-      "森林",
-      "灯塔",
       "海关",
-      "海岸线"
+      "海岸线",
+      "灯塔",
+      "森林"
      ]
     }
    ],
@@ -36494,7 +36622,7 @@
     ],
     "skills": [
      [
-      "隐蔽行动",
+      "CovertMovement",
       4
      ]
     ]
@@ -36538,7 +36666,7 @@
      "count": 10,
      "single": "击杀",
      "targets": [
-      "任意目标"
+      "任意地点"
      ],
      "maps": [
       "实验室"
@@ -36564,7 +36692,7 @@
     ],
     "skills": [
      [
-      "投掷物",
+      "Throwing",
       4
      ]
     ]
@@ -36666,7 +36794,7 @@
     "customs",
     "factory",
     "interchange",
-    "lighthouse",
+    "reserve",
     "shoreline",
     "woods"
    ],
@@ -36694,12 +36822,12 @@
      "single": "击杀",
      "targets": [
       "Tagilla",
-      "感染者"
+      "Infected Tagilla"
      ],
      "maps": [
-      "夜间工厂",
       "工厂",
-      "立交桥"
+      "立交桥",
+      "夜间工厂"
      ]
     },
     {
@@ -36751,7 +36879,7 @@
       "Glukhar"
      ],
      "maps": [
-      "灯塔"
+      "储备站"
      ]
     },
     {
@@ -36772,12 +36900,12 @@
     {
      "type": "extract",
      "id": "60e7249bd1a062318d3d2244",
-     "text": "任务进行过程中不得死亡，或以其它状态离开战局（阵亡、擅离、失踪、匆匆逃离均会导致失败）",
+     "text": "",
      "count": 1,
      "exitStatus": [
-      "行动中阵亡(KIA)",
-      "离开行动",
-      "行动中失踪 (MIA)"
+      "ExpBonusKilled",
+      "ExpBonusLeft",
+      "ExpBonusMissingInAction"
      ]
     }
    ],
@@ -36805,16 +36933,13 @@
     "offerUnlock": [
      "Armasight Zeus-Pro 640 2-8x50 30Hz热成像瞄准镜（Jaeger LL4）"
     ],
-    "customization": [
-     "野猪靶纸"
-    ],
     "skills": [
      [
-      "霰弹枪",
+      "Shotgun",
       4
      ],
      [
-      "投掷物",
+      "Throwing",
       4
      ]
     ]
@@ -36858,7 +36983,7 @@
      "count": 10,
      "single": "击杀",
      "targets": [
-      "任意目标"
+      "任意地点"
      ],
      "maps": [
       "立交桥"
@@ -37647,7 +37772,7 @@
      "count": 3,
      "single": "击杀",
      "targets": [
-      "任意目标"
+      "任意地点"
      ],
      "bodyParts": [
       "胸部",
@@ -37679,7 +37804,7 @@
      "count": 3,
      "single": "击杀",
      "targets": [
-      "任意目标"
+      "任意地点"
      ],
      "bodyParts": [
       "胸部",
@@ -37749,7 +37874,7 @@
    "en": "Scavenger",
    "trader": "ragman",
    "level": 0,
-   "exp": 10000,
+   "exp": 28000,
    "map": "",
    "ms": [],
    "faction": "",
@@ -38692,7 +38817,7 @@
   {
    "id": "5ae4493486f7744efa289417",
    "name": "库存清单",
-   "en": "Inventory Files",
+   "en": "Inventory Files Bear",
    "trader": "ragman",
    "level": 0,
    "exp": 3000,
@@ -38700,7 +38825,7 @@
    "ms": [
     "interchange"
    ],
-   "faction": "",
+   "faction": "BEAR",
    "prestige": 0,
    "kappa": false,
    "lightkeeper": false,
@@ -38991,6 +39116,36 @@
        "i": "place_merch_21_3"
       }
      ]
+    },
+    {
+     "type": "giveItem",
+     "id": "6a60b0d2b5ca989d33e5b7e0",
+     "text": "上交战局中找到的物品：任意工具",
+     "count": 10,
+     "items": [
+      "Fierce Blow重击锤",
+      "管道扳手",
+      "缝纫锥",
+      "Bulbex剪线器",
+      "「Master」锉刀套装",
+      "手摇钻",
+      "金属切割剪刀",
+      "剪线钳",
+      "Elite钳子",
+      "圆嘴钳",
+      "Inseq燃气管扳手",
+      "平头螺丝刀",
+      "长平头螺丝刀",
+      "针线盒",
+      "钳子",
+      "施工用测量卷尺",
+      "螺丝刀",
+      "一套工具",
+      "扳手",
+      "棘轮扳手",
+      "古董火镰"
+     ],
+     "fir": true
     }
    ],
    "failConditions": [],
@@ -39445,7 +39600,7 @@
   {
    "id": "5ae4493d86f7744b8e15aa8f",
    "name": "损失惨重",
-   "en": "A Big Loss",
+   "en": "A Big Loss Usec",
    "trader": "ragman",
    "level": 0,
    "exp": 3000,
@@ -39453,7 +39608,7 @@
    "ms": [
     "interchange"
    ],
-   "faction": "",
+   "faction": "USEC",
    "prestige": 0,
    "kappa": false,
    "lightkeeper": false,
@@ -40989,7 +41144,7 @@
      "type": "skill",
      "id": "5ae9c29386f77427153c7fb0",
      "text": "达到指定的魅力技能等级",
-     "single": "魅力",
+     "single": "Charisma",
      "level": 10
     }
    ],
@@ -41591,7 +41746,7 @@
    "en": "Dandies",
    "trader": "ragman",
    "level": 12,
-   "exp": 11000,
+   "exp": 10000,
    "map": "塔科夫街区",
    "ms": [
     "streets-of-tarkov"
@@ -41619,7 +41774,7 @@
      "count": 15,
      "single": "击杀",
      "targets": [
-      "任意目标"
+      "任意地点"
      ],
      "wearing": [
       "Bomber 无檐小便帽",
@@ -41912,17 +42067,17 @@
       "狙击手"
      ],
      "maps": [
-      "破冰船",
-      "森林",
-      "夜间工厂",
-      "灯塔",
+      "工厂",
+      "立交桥",
+      "储备站",
       "海关",
       "Ground Zero 教程",
-      "工厂",
-      "塔科夫街区",
-      "立交桥",
+      "破冰船",
+      "夜间工厂",
       "海岸线",
-      "储备站"
+      "灯塔",
+      "森林",
+      "塔科夫街区"
      ]
     },
     {
@@ -42191,7 +42346,7 @@
      "count": 36,
      "single": "击杀",
      "targets": [
-      "任意目标"
+      "任意地点"
      ],
      "maps": [
       "迷宫"
@@ -42261,9 +42416,9 @@
       "掠夺者"
      ],
      "maps": [
+      "实验室",
       "储备站",
-      "实验室 (Dark)",
-      "实验室"
+      "实验室 (Dark)"
      ]
     },
     {
@@ -42338,9 +42493,9 @@
       "掠夺者"
      ],
      "maps": [
+      "实验室",
       "储备站",
-      "实验室 (Dark)",
-      "实验室"
+      "实验室 (Dark)"
      ]
     },
     {
@@ -42412,7 +42567,7 @@
      "count": 5,
      "single": "击杀",
      "targets": [
-      "任意目标"
+      "任意地点"
      ],
      "maps": [
       "塔科夫街区"
@@ -42438,7 +42593,7 @@
      "count": 5,
      "single": "击杀",
      "targets": [
-      "任意目标"
+      "任意地点"
      ],
      "maps": [
       "立交桥"
@@ -43386,9 +43541,9 @@
      "maps": [
       "破冰船",
       "灯塔",
-      "森林",
       "海关",
-      "海岸线"
+      "海岸线",
+      "森林"
      ]
     },
     {
@@ -43602,13 +43757,9 @@
     "offerUnlock": [
      "Granit Br4防弹插板（Ragman LL4）"
     ],
-    "customization": [
-     "砖墙",
-     "白色天花板"
-    ],
     "skills": [
      [
-      "魅力",
+      "Charisma",
       4
      ]
     ]
@@ -43631,6 +43782,7 @@
     "factory",
     "interchange",
     "lighthouse",
+    "reserve",
     "shoreline",
     "streets-of-tarkov",
     "woods"
@@ -43668,7 +43820,7 @@
       "Zryachiy",
       "Vengeful Killa",
       "Shadow of Tagilla",
-      "感染者",
+      "Infected Tagilla",
       "Labyrinth Guard"
      ],
      "wearing": [
@@ -43679,12 +43831,13 @@
      "maps": [
       "塔科夫街区",
       "海关",
-      "灯塔",
+      "储备站",
       "立交桥",
       "森林",
       "海岸线",
+      "工厂",
       "夜间工厂",
-      "工厂"
+      "灯塔"
      ]
     }
    ],
@@ -43699,9 +43852,6 @@
       "NPP KlASS Bagariy 防弹胸挂（数码丛林迷彩） 默认",
       3
      ]
-    ],
-    "customization": [
-     "层压地板"
     ]
    },
    "startRewards": {
@@ -43936,7 +44086,7 @@
      "count": 15,
      "single": "击杀",
      "targets": [
-      "任意目标"
+      "任意地点"
      ]
     }
    ],
@@ -44690,7 +44840,7 @@
     {
      "type": "taskStatus",
      "id": "596a113d86f7741ddd6c104d",
-     "text": "暗中破坏 - 成功",
+     "text": "",
      "single": "暗中破坏",
      "status": [
       "完成"
@@ -48043,7 +48193,7 @@
    "en": "A Difficult Choice",
    "trader": "therapist",
    "level": 0,
-   "exp": 27500,
+   "exp": 65000,
    "map": "",
    "ms": [],
    "faction": "",
@@ -48499,7 +48649,7 @@
    "ms": [],
    "faction": "",
    "prestige": 0,
-   "kappa": true,
+   "kappa": false,
    "lightkeeper": false,
    "restartable": false,
    "prereqs": [
@@ -49710,7 +49860,7 @@
     "items": [
      [
       "2A2-(b-TG) 兴奋剂注射器",
-      12
+      6
      ],
      [
       "注射器收纳盒",
@@ -49929,7 +50079,7 @@
    "rewards": {
     "skills": [
      [
-      "健康",
+      "Health",
       2
      ]
     ]
@@ -50060,16 +50210,45 @@
          37.1
         ],
         [
-         26.6,
-         37.1
+         22.6,
+         41.1
         ],
         [
          26.6,
          41.1
+        ],
+        [
+         26.6,
+         37.1
+        ]
+       ],
+       "i": "ter_017_area_1"
+      },
+      {
+       "m": "factory",
+       "p": [
+        24.6,
+        9.2,
+        39.1
+       ],
+       "t": 10.2,
+       "b": 8.2,
+       "o": [
+        [
+         22.6,
+         37.1
         ],
         [
          22.6,
          41.1
+        ],
+        [
+         26.6,
+         41.1
+        ],
+        [
+         26.6,
+         37.1
         ]
        ],
        "i": "ter_017_area_1"
@@ -50118,45 +50297,16 @@
          37.1
         ],
         [
-         22.6,
-         41.1
+         26.6,
+         37.1
         ],
         [
          26.6,
          41.1
-        ],
-        [
-         26.6,
-         37.1
-        ]
-       ],
-       "i": "ter_017_area_1"
-      },
-      {
-       "m": "factory",
-       "p": [
-        24.6,
-        9.2,
-        39.1
-       ],
-       "t": 10.2,
-       "b": 8.2,
-       "o": [
-        [
-         22.6,
-         37.1
         ],
         [
          22.6,
          41.1
-        ],
-        [
-         26.6,
-         41.1
-        ],
-        [
-         26.6,
-         37.1
         ]
        ],
        "i": "ter_017_area_1"
@@ -50193,16 +50343,45 @@
          37.1
         ],
         [
-         26.6,
-         37.1
+         22.6,
+         41.1
         ],
         [
          26.6,
          41.1
+        ],
+        [
+         26.6,
+         37.1
+        ]
+       ],
+       "i": "ter_017_area_1"
+      },
+      {
+       "m": "factory",
+       "p": [
+        24.6,
+        9.2,
+        39.1
+       ],
+       "t": 10.2,
+       "b": 8.2,
+       "o": [
+        [
+         22.6,
+         37.1
         ],
         [
          22.6,
          41.1
+        ],
+        [
+         26.6,
+         41.1
+        ],
+        [
+         26.6,
+         37.1
         ]
        ],
        "i": "ter_017_area_1"
@@ -50251,45 +50430,16 @@
          37.1
         ],
         [
-         22.6,
-         41.1
+         26.6,
+         37.1
         ],
         [
          26.6,
          41.1
-        ],
-        [
-         26.6,
-         37.1
-        ]
-       ],
-       "i": "ter_017_area_1"
-      },
-      {
-       "m": "factory",
-       "p": [
-        24.6,
-        9.2,
-        39.1
-       ],
-       "t": 10.2,
-       "b": 8.2,
-       "o": [
-        [
-         22.6,
-         37.1
         ],
         [
          22.6,
          41.1
-        ],
-        [
-         26.6,
-         41.1
-        ],
-        [
-         26.6,
-         37.1
         ]
        ],
        "i": "ter_017_area_1"
@@ -50836,7 +50986,7 @@
      "type": "skill",
      "id": "5c0d0dfd86f7747f482a89a5",
      "text": "达到指定的健康技能等级",
-     "single": "健康",
+     "single": "Health",
      "level": 10
     }
    ],
@@ -51161,7 +51311,7 @@
    "en": "Decontamination Service",
    "trader": "therapist",
    "level": 37,
-   "exp": 12500,
+   "exp": 65000,
    "map": "实验室",
    "ms": [
     "the-lab"
@@ -51189,7 +51339,7 @@
      "count": 40,
      "single": "击杀",
      "targets": [
-      "任意目标"
+      "任意地点"
      ],
      "dist": [
       "<=",
@@ -51226,11 +51376,11 @@
     ],
     "skills": [
      [
-      "活力",
+      "Vitality",
       2
      ],
      [
-      "免疫",
+      "Immunity",
       4
      ]
     ]
@@ -51246,7 +51396,7 @@
    "en": "Beneath the Streets",
    "trader": "therapist",
    "level": 37,
-   "exp": 24000,
+   "exp": 65000,
    "map": "",
    "ms": [
     "streets-of-tarkov",
@@ -51463,11 +51613,11 @@
     ],
     "skills": [
      [
-      "健康",
+      "Health",
       2
      ],
      [
-      "手术",
+      "Surgery",
       4
      ]
     ]
@@ -51490,7 +51640,7 @@
    "en": "Crisis",
    "trader": "therapist",
    "level": 38,
-   "exp": 34000,
+   "exp": 65000,
    "map": "",
    "ms": [],
    "faction": "",
@@ -51624,16 +51774,13 @@
       1.5
      ]
     ],
-    "customization": [
-     "红漆"
-    ],
     "skills": [
      [
-      "手术",
+      "Surgery",
       4
      ],
      [
-      "免疫",
+      "Immunity",
       4
      ]
     ]
@@ -51793,11 +51940,11 @@
     ],
     "skills": [
      [
-      "冲锋枪",
+      "SMG",
       4
      ],
      [
-      "抗压",
+      "StressResistance",
       2
      ]
     ]
@@ -51931,7 +52078,7 @@
      "count": 10,
      "single": "击杀",
      "targets": [
-      "任意目标"
+      "任意地点"
      ],
      "maps": [
       "灯塔"
@@ -52899,11 +53046,11 @@
     ],
     "skills": [
      [
-      "瞄准训练",
+      "AimDrills",
       2
      ],
      [
-      "冲锋枪",
+      "SMG",
       4
      ]
     ]
@@ -53047,7 +53194,7 @@
      "count": 40,
      "single": "击杀",
      "targets": [
-      "任意目标"
+      "任意地点"
      ],
      "bodyParts": [
       "头部",
@@ -53101,11 +53248,11 @@
     ],
     "skills": [
      [
-      "瞄准训练",
+      "AimDrills",
       2
      ],
      [
-      "冲锋枪",
+      "SMG",
       4
      ]
     ]
@@ -53505,11 +53652,11 @@
     ],
     "skills": [
      [
-      "手枪",
+      "Pistol",
       4
      ],
      [
-      "左轮手枪",
+      "Revolver",
       4
      ]
     ]
@@ -53973,7 +54120,7 @@
      "count": 10,
      "single": "击杀",
      "targets": [
-      "任意目标"
+      "任意地点"
      ],
      "weapons": [
       "M203 40毫米下挂式榴弹发射器"
@@ -54683,11 +54830,11 @@
     ],
     "skills": [
      [
-      "手枪",
+      "Pistol",
       4
      ],
      [
-      "左轮手枪",
+      "Revolver",
       4
      ]
     ]
@@ -55231,7 +55378,7 @@
      "count": 15,
      "single": "击杀",
      "targets": [
-      "任意目标"
+      "任意地点"
      ],
      "bodyParts": [
       "头部"
@@ -55576,7 +55723,7 @@
     ],
     "skills": [
      [
-      "瞄准训练",
+      "AimDrills",
       2
      ]
     ]
@@ -55912,6 +56059,98 @@
    "delay": 0
   },
   {
+   "id": "6a764462e432ba0a190a7fe9",
+   "name": "顺利搬迁",
+   "en": "Ease the Move",
+   "trader": "peacekeeper",
+   "level": 7,
+   "exp": 20000,
+   "map": "灯塔",
+   "ms": [
+    "lighthouse"
+   ],
+   "faction": "",
+   "prestige": 0,
+   "kappa": false,
+   "lightkeeper": false,
+   "restartable": false,
+   "prereqs": [
+    {
+     "name": "圈地行动",
+     "trader": "Skier",
+     "status": ""
+    }
+   ],
+   "traderReqs": [],
+   "otherReqs": [],
+   "objectives": [
+    {
+     "type": "mark",
+     "id": "6a7644d7cd5859d2bae67b94",
+     "text": "在废弃岛屿村落用 MS2000 指示器标记第一处 Rogue 藏匿点",
+     "count": 1,
+     "items": [
+      "MS2000指示器",
+      "MS2000指示器"
+     ],
+     "maps": [
+      "灯塔"
+     ]
+    },
+    {
+     "type": "mark",
+     "id": "6a7644e7e4bd2d87892d3cfb",
+     "text": "在废弃岛屿村落用 MS2000 指示器标记第二处 Rogue 藏匿点",
+     "count": 1,
+     "items": [
+      "MS2000指示器",
+      "MS2000指示器"
+     ],
+     "maps": [
+      "灯塔"
+     ]
+    },
+    {
+     "type": "mark",
+     "id": "6a7644f49281c8eb4d773659",
+     "text": "在灯塔的岩洞用 MS2000 指示器标记 Rogue 藏匿点",
+     "count": 1,
+     "items": [
+      "MS2000指示器",
+      "MS2000指示器"
+     ],
+     "maps": [
+      "灯塔"
+     ]
+    }
+   ],
+   "failConditions": [],
+   "rewards": {
+    "items": [
+     [
+      "美元",
+      2000
+     ],
+     [
+      "SIG MCX SPEAR 6.8x51突击步枪",
+      1
+     ],
+     [
+      "Lancer L7AWM 7.62x51 AR-10 20发弹匣",
+      3
+     ],
+     [
+      "6.8x51mm SIG FMJ 弹药包（20发装）",
+      3
+     ]
+    ]
+   },
+   "startRewards": {},
+   "fail": {},
+   "keys": [],
+   "delay": 0
+  },
+  {
    "id": "5a03153686f77442d90e2171",
    "name": "单程票",
    "en": "One Way Ticket",
@@ -55945,7 +56184,7 @@
      "count": 15,
      "single": "击杀",
      "targets": [
-      "任意目标"
+      "任意地点"
      ],
      "bodyParts": [
       "头部"
@@ -57903,7 +58142,7 @@
      "count": 15,
      "single": "击杀",
      "targets": [
-      "任意目标"
+      "任意地点"
      ],
      "bodyParts": [
       "头部"
@@ -58310,7 +58549,7 @@
      "count": 15,
      "single": "击杀",
      "targets": [
-      "任意目标"
+      "任意地点"
      ]
     },
     {
@@ -58333,12 +58572,12 @@
     {
      "type": "extract",
      "id": "5c0d4f46d09282029f539216",
-     "text": "任务进行过程中不得死亡，或以其它状态离开战局（阵亡、擅离、失踪、匆匆逃离均会导致失败）",
+     "text": "",
      "count": 1,
      "exitStatus": [
-      "行动中阵亡(KIA)",
-      "离开行动",
-      "行动中失踪 (MIA)"
+      "ExpBonusKilled",
+      "ExpBonusLeft",
+      "ExpBonusMissingInAction"
      ],
      "maps": [
       "海岸线",
@@ -58383,11 +58622,11 @@
     ],
     "skills": [
      [
-      "抗压",
+      "StressResistance",
       2
      ],
      [
-      "精确射手步枪",
+      "DMR",
       4
      ]
     ]
@@ -58435,7 +58674,7 @@
    "rewards": {
     "skills": [
      [
-      "栓动式步枪",
+      "Sniper",
       3
      ]
     ]
@@ -58482,7 +58721,7 @@
      "count": 30,
      "single": "击杀",
      "targets": [
-      "任意目标"
+      "任意地点"
      ],
      "dist": [
       ">=",
@@ -58533,11 +58772,11 @@
     ],
     "skills": [
      [
-      "精确射手步枪",
+      "DMR",
       4
      ],
      [
-      "瞄准训练",
+      "AimDrills",
       2
      ]
     ]
@@ -58872,7 +59111,7 @@
      "count": 15,
      "single": "击杀",
      "targets": [
-      "任意目标"
+      "任意地点"
      ],
      "dist": [
       ">=",
@@ -59518,7 +59757,7 @@
    "map": "",
    "ms": [
     "customs",
-    "lighthouse",
+    "reserve",
     "shoreline",
     "streets-of-tarkov",
     "woods"
@@ -59561,7 +59800,7 @@
      ],
      "maps": [
       "塔科夫街区",
-      "灯塔",
+      "储备站",
       "海关",
       "森林",
       "海岸线"
@@ -59593,13 +59832,14 @@
      "maps": [
       "塔科夫街区",
       "海关",
-      "灯塔",
+      "储备站",
       "立交桥",
       "破冰船",
-      "森林",
       "海岸线",
-      "夜间工厂",
-      "工厂"
+      "灯塔",
+      "森林",
+      "工厂",
+      "夜间工厂"
      ]
     }
    ],
@@ -60036,17 +60276,17 @@
       "狙击手"
      ],
      "maps": [
-      "破冰船",
-      "森林",
-      "夜间工厂",
-      "灯塔",
+      "工厂",
+      "立交桥",
+      "储备站",
       "海关",
       "Ground Zero 教程",
-      "工厂",
-      "塔科夫街区",
-      "立交桥",
+      "破冰船",
+      "夜间工厂",
       "海岸线",
-      "储备站"
+      "灯塔",
+      "森林",
+      "塔科夫街区"
      ]
     }
    ],
@@ -60205,7 +60445,7 @@
     {
      "type": "taskStatus",
      "id": "660da184e629b7a4c6dc7f9a",
-     "text": "该任务线与“两难抉择”冲突",
+     "text": "",
      "single": "两难抉择（PVP）",
      "status": [
       "完成"
@@ -60214,7 +60454,7 @@
     {
      "type": "taskStatus",
      "id": "67ebc3ccc9b79ca75e58ade9",
-     "text": "该任务线与“天降大礼”冲突",
+     "text": "",
      "single": "天降大礼 [PVP ZONE]",
      "status": [
       "完成"
@@ -60237,9 +60477,6 @@
       "Fence",
       0.2
      ]
-    ],
-    "customization": [
-     "拼花地板"
     ]
    },
    "startRewards": {},
@@ -61345,39 +61582,10 @@
       "WIFI摄像头"
      ],
      "maps": [
-      "夜间工厂",
-      "工厂"
+      "工厂",
+      "夜间工厂"
      ],
      "zones": [
-      {
-       "m": "factory",
-       "p": [
-        17.4,
-        1.8,
-        43.0
-       ],
-       "t": 2.8,
-       "b": 0.8,
-       "o": [
-        [
-         14.9,
-         41.5
-        ],
-        [
-         17.8,
-         41.5
-        ],
-        [
-         17.8,
-         44.1
-        ],
-        [
-         14.9,
-         44.1
-        ]
-       ],
-       "i": "zone_451"
-      },
       {
        "m": "factory",
        "p": [
@@ -61406,6 +61614,35 @@
         ]
        ],
        "i": "zone_451"
+      },
+      {
+       "m": "factory",
+       "p": [
+        17.4,
+        1.8,
+        43.0
+       ],
+       "t": 2.8,
+       "b": 0.8,
+       "o": [
+        [
+         14.9,
+         41.5
+        ],
+        [
+         17.8,
+         41.5
+        ],
+        [
+         17.8,
+         44.1
+        ],
+        [
+         14.9,
+         44.1
+        ]
+       ],
+       "i": "zone_451"
       }
      ]
     },
@@ -61418,39 +61655,10 @@
       "WIFI摄像头"
      ],
      "maps": [
-      "夜间工厂",
-      "工厂"
+      "工厂",
+      "夜间工厂"
      ],
      "zones": [
-      {
-       "m": "factory",
-       "p": [
-        21.4,
-        -1.9,
-        11.7
-       ],
-       "t": -1.0,
-       "b": -2.2,
-       "o": [
-        [
-         20.0,
-         11.5
-        ],
-        [
-         22.0,
-         11.5
-        ],
-        [
-         22.0,
-         12.6
-        ],
-        [
-         20.0,
-         12.6
-        ]
-       ],
-       "i": "zone_half-life"
-      },
       {
        "m": "factory",
        "p": [
@@ -61479,6 +61687,35 @@
         ]
        ],
        "i": "zone_half-life"
+      },
+      {
+       "m": "factory",
+       "p": [
+        21.4,
+        -1.9,
+        11.7
+       ],
+       "t": -1.0,
+       "b": -2.2,
+       "o": [
+        [
+         20.0,
+         11.5
+        ],
+        [
+         22.0,
+         11.5
+        ],
+        [
+         22.0,
+         12.6
+        ],
+        [
+         20.0,
+         12.6
+        ]
+       ],
+       "i": "zone_half-life"
       }
      ]
     },
@@ -61491,39 +61728,10 @@
       "WIFI摄像头"
      ],
      "maps": [
-      "夜间工厂",
-      "工厂"
+      "工厂",
+      "夜间工厂"
      ],
      "zones": [
-      {
-       "m": "factory",
-       "p": [
-        -49.6,
-        2.3,
-        60.4
-       ],
-       "t": 3.2,
-       "b": 2.2,
-       "o": [
-        [
-         -49.7,
-         60.0
-        ],
-        [
-         -49.1,
-         60.0
-        ],
-        [
-         -49.1,
-         60.9
-        ],
-        [
-         -49.7,
-         60.9
-        ]
-       ],
-       "i": "zone_terminator"
-      },
       {
        "m": "factory",
        "p": [
@@ -61552,6 +61760,35 @@
         ]
        ],
        "i": "zone_terminator"
+      },
+      {
+       "m": "factory",
+       "p": [
+        -49.6,
+        2.3,
+        60.4
+       ],
+       "t": 3.2,
+       "b": 2.2,
+       "o": [
+        [
+         -49.7,
+         60.0
+        ],
+        [
+         -49.1,
+         60.0
+        ],
+        [
+         -49.1,
+         60.9
+        ],
+        [
+         -49.7,
+         60.9
+        ]
+       ],
+       "i": "zone_terminator"
       }
      ]
     },
@@ -61567,39 +61804,10 @@
       "工厂紧急出口钥匙"
      ],
      "maps": [
-      "夜间工厂",
-      "工厂"
+      "工厂",
+      "夜间工厂"
      ],
      "zones": [
-      {
-       "m": "factory",
-       "p": [
-        27.4,
-        9.2,
-        38.4
-       ],
-       "t": 10.3,
-       "b": 8.6,
-       "o": [
-        [
-         27.2,
-         36.7
-        ],
-        [
-         28.0,
-         36.7
-        ],
-        [
-         28.0,
-         40.6
-        ],
-        [
-         27.2,
-         40.6
-        ]
-       ],
-       "i": "zone_Always_sunny"
-      },
       {
        "m": "factory",
        "p": [
@@ -61628,6 +61836,35 @@
         ]
        ],
        "i": "zone_Always_sunny"
+      },
+      {
+       "m": "factory",
+       "p": [
+        27.4,
+        9.2,
+        38.4
+       ],
+       "t": 10.3,
+       "b": 8.6,
+       "o": [
+        [
+         27.2,
+         36.7
+        ],
+        [
+         28.0,
+         36.7
+        ],
+        [
+         28.0,
+         40.6
+        ],
+        [
+         27.2,
+         40.6
+        ]
+       ],
+       "i": "zone_Always_sunny"
       }
      ]
     },
@@ -61640,39 +61877,10 @@
       "WIFI摄像头"
      ],
      "maps": [
-      "夜间工厂",
-      "工厂"
+      "工厂",
+      "夜间工厂"
      ],
      "zones": [
-      {
-       "m": "factory",
-       "p": [
-        52.4,
-        1.9,
-        -17.5
-       ],
-       "t": 2.2,
-       "b": 0.7,
-       "o": [
-        [
-         52.0,
-         -17.9
-        ],
-        [
-         53.4,
-         -17.9
-        ],
-        [
-         53.4,
-         -16.6
-        ],
-        [
-         52.0,
-         -16.6
-        ]
-       ],
-       "i": "zone_harry_potter"
-      },
       {
        "m": "factory",
        "p": [
@@ -61701,6 +61909,35 @@
         ]
        ],
        "i": "zone_harry_potter"
+      },
+      {
+       "m": "factory",
+       "p": [
+        52.4,
+        1.9,
+        -17.5
+       ],
+       "t": 2.2,
+       "b": 0.7,
+       "o": [
+        [
+         52.0,
+         -17.9
+        ],
+        [
+         53.4,
+         -17.9
+        ],
+        [
+         53.4,
+         -16.6
+        ],
+        [
+         52.0,
+         -16.6
+        ]
+       ],
+       "i": "zone_harry_potter"
       }
      ]
     },
@@ -61713,39 +61950,10 @@
       "WIFI摄像头"
      ],
      "maps": [
-      "夜间工厂",
-      "工厂"
+      "工厂",
+      "夜间工厂"
      ],
      "zones": [
-      {
-       "m": "factory",
-       "p": [
-        30.7,
-        4.3,
-        -31.1
-       ],
-       "t": 5.2,
-       "b": 3.8,
-       "o": [
-        [
-         29.9,
-         -31.7
-        ],
-        [
-         30.9,
-         -31.7
-        ],
-        [
-         30.9,
-         -30.3
-        ],
-        [
-         29.9,
-         -30.3
-        ]
-       ],
-       "i": "zone_sapper"
-      },
       {
        "m": "factory",
        "p": [
@@ -61774,6 +61982,35 @@
         ]
        ],
        "i": "zone_sapper"
+      },
+      {
+       "m": "factory",
+       "p": [
+        30.7,
+        4.3,
+        -31.1
+       ],
+       "t": 5.2,
+       "b": 3.8,
+       "o": [
+        [
+         29.9,
+         -31.7
+        ],
+        [
+         30.9,
+         -31.7
+        ],
+        [
+         30.9,
+         -30.3
+        ],
+        [
+         29.9,
+         -30.3
+        ]
+       ],
+       "i": "zone_sapper"
       }
      ]
     },
@@ -61786,39 +62023,10 @@
       "WIFI摄像头"
      ],
      "maps": [
-      "夜间工厂",
-      "工厂"
+      "工厂",
+      "夜间工厂"
      ],
      "zones": [
-      {
-       "m": "factory",
-       "p": [
-        59.6,
-        0.7,
-        50.5
-       ],
-       "t": 1.9,
-       "b": 0.5,
-       "o": [
-        [
-         59.0,
-         49.9
-        ],
-        [
-         60.6,
-         49.9
-        ],
-        [
-         60.6,
-         50.7
-        ],
-        [
-         59.0,
-         50.7
-        ]
-       ],
-       "i": "zone_stairway"
-      },
       {
        "m": "factory",
        "p": [
@@ -61844,6 +62052,35 @@
         [
          60.6,
          49.9
+        ]
+       ],
+       "i": "zone_stairway"
+      },
+      {
+       "m": "factory",
+       "p": [
+        59.6,
+        0.7,
+        50.5
+       ],
+       "t": 1.9,
+       "b": 0.5,
+       "o": [
+        [
+         59.0,
+         49.9
+        ],
+        [
+         60.6,
+         49.9
+        ],
+        [
+         60.6,
+         50.7
+        ],
+        [
+         59.0,
+         50.7
         ]
        ],
        "i": "zone_stairway"
@@ -62023,11 +62260,6 @@
     {
      "name": "临行密密缝 - 2",
      "trader": "Ragman",
-     "status": ""
-    },
-    {
-     "name": "邮递员派特 - 2",
-     "trader": "Therapist",
      "status": ""
     },
     {
@@ -62602,7 +62834,7 @@
     ],
     "skills": [
      [
-      "藏身处管理",
+      "HideoutManagement",
       2
      ]
     ]
@@ -62788,7 +63020,7 @@
     {
      "type": "taskStatus",
      "id": "660da15a747708e25add9653",
-     "text": "该任务线与“两害相权”冲突",
+     "text": "",
      "single": "两害相权（PVP）",
      "status": [
       "完成"
@@ -62797,7 +63029,7 @@
     {
      "type": "taskStatus",
      "id": "67ebc1fd1a8f807fa94834cc",
-     "text": "该任务线与“天降大礼”冲突",
+     "text": "",
      "single": "天降大礼 [PVP ZONE]",
      "status": [
       "完成"
@@ -62826,11 +63058,7 @@
      ]
     ]
    },
-   "startRewards": {
-    "customization": [
-     "拼花地板"
-    ]
-   },
+   "startRewards": {},
    "fail": {},
    "keys": [
     "公寓管理员钥匙"
@@ -63093,7 +63321,7 @@
     {
      "type": "visit",
      "id": "662bb24b3d34cd5e19206e63",
-     "text": "失败条件：在 5 场比赛中落败"
+     "text": ""
     }
    ],
    "rewards": {
@@ -63407,7 +63635,7 @@
     {
      "type": "shoot",
      "id": "660d5f95f9b871558e7515b5",
-     "text": "任务进行期间不得杀死Kaban或Kollontay",
+     "text": "",
      "count": 1,
      "single": "命中",
      "targets": [
@@ -63501,17 +63729,17 @@
       "Steyr AUG A3 5.56x45 突击步枪（黑色）"
      ],
      "maps": [
-      "破冰船",
-      "森林",
-      "夜间工厂",
-      "灯塔",
+      "工厂",
+      "立交桥",
+      "储备站",
       "海关",
       "Ground Zero 教程",
-      "工厂",
-      "塔科夫街区",
-      "立交桥",
+      "破冰船",
+      "夜间工厂",
       "海岸线",
-      "储备站"
+      "灯塔",
+      "森林",
+      "塔科夫街区"
      ]
     }
    ],
@@ -63932,7 +64160,7 @@
      "count": 15,
      "single": "击杀",
      "targets": [
-      "任意目标"
+      "任意地点"
      ],
      "maps": [
       "海关"
@@ -64066,7 +64294,7 @@
     "items": [
      [
       "GP币",
-      102
+      250
      ],
      [
       "传奇奖章",
@@ -64122,7 +64350,7 @@
      "count": 100,
      "single": "击杀",
      "targets": [
-      "任意目标"
+      "任意地点"
      ]
     }
    ],
@@ -64521,10 +64749,10 @@
       "Knight"
      ],
      "maps": [
-      "森林",
-      "灯塔",
       "海关",
       "海岸线",
+      "灯塔",
+      "森林",
       "破冰船"
      ]
     }
@@ -75629,7 +75857,7 @@
      "count": 3,
      "single": "击杀",
      "targets": [
-      "任意目标"
+      "任意地点"
      ],
      "maps": [
       "森林"
@@ -75746,17 +75974,17 @@
       "狙击手"
      ],
      "maps": [
-      "破冰船",
-      "森林",
-      "夜间工厂",
-      "灯塔",
+      "工厂",
+      "立交桥",
+      "储备站",
       "海关",
       "Ground Zero 教程",
-      "工厂",
-      "塔科夫街区",
-      "立交桥",
+      "破冰船",
+      "夜间工厂",
       "海岸线",
-      "储备站"
+      "灯塔",
+      "森林",
+      "塔科夫街区"
      ]
     },
     {
@@ -75969,7 +76197,7 @@
      "count": 3,
      "single": "击杀",
      "targets": [
-      "任意目标"
+      "任意地点"
      ],
      "maps": [
       "森林"
@@ -76086,17 +76314,17 @@
       "狙击手"
      ],
      "maps": [
-      "破冰船",
-      "森林",
-      "夜间工厂",
-      "灯塔",
+      "工厂",
+      "立交桥",
+      "储备站",
       "海关",
       "Ground Zero 教程",
-      "工厂",
-      "塔科夫街区",
-      "立交桥",
+      "破冰船",
+      "夜间工厂",
       "海岸线",
-      "储备站"
+      "灯塔",
+      "森林",
+      "塔科夫街区"
      ]
     },
     {
@@ -76334,7 +76562,7 @@
     {
      "type": "findItem",
      "id": "683db86c1090d855fb0f2c23",
-     "text": "Find the item: 6-STEN-140-M military battery",
+     "text": "找到物品：6-STEN-140-M 军用电池",
      "count": 1,
      "items": [
       "6-STEN-140-M军用电池"
@@ -78433,7 +78661,7 @@
    "exp": 0,
    "map": "",
    "ms": [
-    "lighthouse",
+    "reserve",
     "streets-of-tarkov",
     "woods"
    ],
@@ -78472,7 +78700,7 @@
      "maps": [
       "塔科夫街区",
       "森林",
-      "灯塔"
+      "储备站"
      ]
     }
    ],
@@ -79398,7 +79626,7 @@
      "count": 20,
      "single": "击杀",
      "targets": [
-      "任意目标"
+      "任意地点"
      ],
      "maps": [
       "实验室 (Dark)",
@@ -79670,7 +79898,7 @@
      "count": 20,
      "single": "击杀",
      "targets": [
-      "任意目标"
+      "任意地点"
      ],
      "weapons": [
       "ASh-12 12.7x55 突击步枪"
@@ -80823,7 +81051,7 @@
     {
      "type": "taskStatus",
      "id": "67e993b1ac26bf29380a3214",
-     "text": "该任务线与“两难抉择”冲突",
+     "text": "",
      "single": "两难抉择（PVP）",
      "status": [
       "完成"
@@ -80832,7 +81060,7 @@
     {
      "type": "taskStatus",
      "id": "67e99f6afe35834e657c0f02",
-     "text": "该任务线与“两害相权”冲突",
+     "text": "",
      "single": "两害相权（PVP）",
      "status": [
       "完成"

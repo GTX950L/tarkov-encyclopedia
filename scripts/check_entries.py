@@ -682,7 +682,7 @@ def main() -> int:
 
         # 子集口径：文件 → 允许出现的「个任务」/「条目标」数字（每个都在正文里有出处）
         SUBSET_TASKS = {
-            "quests/index.md": {255},            # 「按条件筛」里某一档的命中数
+            "quests/index.md": {258},            # 「按条件筛」里某一档的命中数（2026-12-07 数据）
             "entries/trader-profiles.md": {464},  # 带商人台词的任务数
             "entries/customs.md": {116},         # 本图任务目标区域涉及的条目数
             # B15（台词来源与降级）：464 是「台词库 ∩ 任务库」的交集。
@@ -690,7 +690,7 @@ def main() -> int:
             "docs/citation.md": {464},
         }
         SUBSET_OBJECTIVES = {
-            "quests/index.md": {349},            # 含「必须战局内找到」的目标数
+            "quests/index.md": {350},            # 含「必须战局内找到」的目标数（2026-12-07 数据）
         }
         for md in md_files:
             if md.name.startswith("CHANGELOG"):
