@@ -1,5 +1,5 @@
 {
- "fetched": "2026-10-17",
+ "fetched": "2026-12-07",
  "baseline": "持久 PvP",
  "bringTypes": {
   "plantItem": "放置",
@@ -8,9 +8,9 @@
   "useItem": "使用"
  },
  "stats": {
-  "tasksTotal": 503,
-  "tasksWithCarrier": 137,
-  "withPack": 83,
+  "tasksTotal": 506,
+  "tasksWithCarrier": 139,
+  "withPack": 85,
   "withKeys": 56
  },
  "carriers": [
@@ -45,8 +45,8 @@
      "act": "放置任务物品",
      "givenInRaid": true,
      "maps": [
-      "夜间工厂",
-      "工厂"
+      "工厂",
+      "夜间工厂"
      ]
     }
    ],
@@ -449,8 +449,8 @@
      "act": "放置任务物品",
      "givenInRaid": true,
      "maps": [
-      "夜间工厂",
-      "工厂"
+      "工厂",
+      "夜间工厂"
      ]
     }
    ],
@@ -1354,6 +1354,32 @@
      "maps": [
       "工厂",
       "夜间工厂"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "6a763f35ce9a947b4d0918b6",
+   "name": "圈地行动",
+   "trader": "Skier",
+   "keys": [],
+   "bring": [
+    {
+     "item": "WIFI摄像头",
+     "act": "放置",
+     "givenInRaid": false,
+     "maps": [
+      "灯塔"
+     ]
+    }
+   ],
+   "pack": [
+    {
+     "item": "WIFI摄像头",
+     "act": "放置",
+     "givenInRaid": false,
+     "maps": [
+      "灯塔"
      ]
     }
    ]
@@ -2937,6 +2963,32 @@
    ]
   },
   {
+   "id": "6a764462e432ba0a190a7fe9",
+   "name": "顺利搬迁",
+   "trader": "Peacekeeper",
+   "keys": [],
+   "bring": [
+    {
+     "item": "MS2000指示器",
+     "act": "放置（标记）",
+     "givenInRaid": false,
+     "maps": [
+      "灯塔"
+     ]
+    }
+   ],
+   "pack": [
+    {
+     "item": "MS2000指示器",
+     "act": "放置（标记）",
+     "givenInRaid": false,
+     "maps": [
+      "灯塔"
+     ]
+    }
+   ]
+  },
+  {
    "id": "5a27b75b86f7742e97191958",
    "name": "渔具",
    "trader": "Peacekeeper",
@@ -3283,8 +3335,8 @@
       "灯塔",
       "储备站",
       "海关",
-      "夜间工厂",
       "工厂",
+      "夜间工厂",
       "森林",
       "海岸线"
      ]
@@ -3302,8 +3354,8 @@
       "灯塔",
       "储备站",
       "海关",
-      "夜间工厂",
       "工厂",
+      "夜间工厂",
       "森林",
       "海岸线"
      ]
