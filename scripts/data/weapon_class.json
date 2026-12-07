@@ -1,5 +1,5 @@
 {
- "fetched": "2026-11-03",
+ "fetched": "2026-12-07",
  "source": "items_full.json（tarkov.dev 快照）",
  "baseline": "1.2.0.0",
  "note": "裸枪属性；人机/后坐不含任何配件。同名跨口径按 id 区分，不合并。",
@@ -962,45 +962,6 @@
    "tier": "scav"
   },
   {
-   "id": "60339954d62c9b14ed777c06",
-   "name": "STM-9",
-   "full": "联盟-TM STM-9 Gen.2 9x19 卡宾枪",
-   "slug": "soyuz-tm-stm-9-gen2-9x19-carbine",
-   "cls": "冲锋枪",
-   "clsEn": "smg",
-   "cal": "Caliber9x19PARA",
-   "calZh": "9x19",
-   "weight": 0.35,
-   "ergo": 50,
-   "rv": 45,
-   "rh": 226,
-   "rate": 800,
-   "modes": [
-    "单发"
-   ],
-   "dist": 500,
-   "dur": 100,
-   "sight": 100,
-   "coi": 0.01,
-   "ammo": [
-    "5efb0da7a29a85116f6ea05f",
-    "5c3df7d588a4501f290594e5",
-    "58864a4f2459770fcc257101",
-    "56d59d3ad2720bdb418b4577",
-    "5c925fa22e221601da359b7b",
-    "5a3c16fe86f77452b62de32a",
-    "5efb0e16aeb21837e749c7ff",
-    "5c0d56a986f774449d5de529",
-    "64b7bbb74b75259c590fa897"
-   ],
-   "supply": {
-    "buy": [],
-    "barter": [],
-    "craft": []
-   },
-   "tier": "scav"
-  },
-  {
    "id": "59984ab886f7743e98271174",
    "name": "PP-19-01",
    "full": "PP-19-01 勇士 9x19 冲锋枪",
@@ -1022,45 +983,6 @@
    "dur": 100,
    "sight": 100,
    "coi": 0.13,
-   "ammo": [
-    "5efb0da7a29a85116f6ea05f",
-    "5c3df7d588a4501f290594e5",
-    "58864a4f2459770fcc257101",
-    "56d59d3ad2720bdb418b4577",
-    "5c925fa22e221601da359b7b",
-    "5a3c16fe86f77452b62de32a",
-    "5efb0e16aeb21837e749c7ff",
-    "5c0d56a986f774449d5de529",
-    "64b7bbb74b75259c590fa897"
-   ],
-   "supply": {
-    "buy": [],
-    "barter": [],
-    "craft": []
-   },
-   "tier": "scav"
-  },
-  {
-   "id": "59f9cabd86f7743a10721f46",
-   "name": "Saiga-9",
-   "full": "Saiga-9 9x19卡宾枪",
-   "slug": "saiga-9-9x19-carbine",
-   "cls": "冲锋枪",
-   "clsEn": "smg",
-   "cal": "Caliber9x19PARA",
-   "calZh": "9x19",
-   "weight": 1.962,
-   "ergo": 32,
-   "rv": 42,
-   "rh": 246,
-   "rate": 650,
-   "modes": [
-    "单发"
-   ],
-   "dist": 300,
-   "dur": 100,
-   "sight": 100,
-   "coi": 0.07,
    "ammo": [
     "5efb0da7a29a85116f6ea05f",
     "5c3df7d588a4501f290594e5",
@@ -3187,6 +3109,45 @@
    "tier": "scav"
   },
   {
+   "id": "61f7c9e189e6fb1a5e3ea78d",
+   "name": "MP-18",
+   "full": "MP-18 7.62x54R单发步枪",
+   "slug": "mp-18-762x54r-single-shot-rifle",
+   "cls": "狙击步枪",
+   "clsEn": "sniper-rifle",
+   "cal": "Caliber762x54R",
+   "calZh": "7.62x54R",
+   "weight": 0.76,
+   "ergo": 44,
+   "rv": 295,
+   "rh": 753,
+   "rate": 10,
+   "modes": [
+    "单发"
+   ],
+   "dist": 100,
+   "dur": 100,
+   "sight": 100,
+   "coi": 0.01,
+   "ammo": [
+    "5e023d34e8a400319a28ed44",
+    "5e023d48186a883be655e551",
+    "5e023cf8186a883be655e54f",
+    "59e77a2386f7742ee578960a",
+    "5887431f2459777e1612938f",
+    "560d61e84bdc2da74d8b4571",
+    "64b8f7c241772715af0f9c3d",
+    "64b8f7968532cf95ee0a0dbf",
+    "64b8f7b5389d7ffd620ccba2"
+   ],
+   "supply": {
+    "buy": [],
+    "barter": [],
+    "craft": []
+   },
+   "tier": "scav"
+  },
+  {
    "id": "67c6de3ce39861860909e8e5",
    "name": "MXLR",
    "full": "马林 MXLR .308 ME 杠杆步枪",
@@ -3210,6 +3171,261 @@
    "ammo": [
     "67c540c3d0538d12ec036c08",
     "67c540cfb032bbdb530201b8"
+   ],
+   "supply": {
+    "buy": [],
+    "barter": [],
+    "craft": []
+   },
+   "tier": "scav"
+  },
+  {
+   "id": "59e6687d86f77411d949b251",
+   "name": "VPO-209",
+   "full": "VPO-209 .366TKM 卡宾枪",
+   "slug": "molot-arms-vpo-209-366-tkm-carbine",
+   "cls": "突击卡宾枪",
+   "clsEn": "assault-carbine",
+   "cal": "Caliber366TKM",
+   "calZh": ".366 TKM",
+   "weight": 2.092,
+   "ergo": 30,
+   "rv": 154,
+   "rh": 386,
+   "rate": 600,
+   "modes": [
+    "单发"
+   ],
+   "dist": 300,
+   "dur": 100,
+   "sight": 100,
+   "coi": 0.065,
+   "ammo": [
+    "59e655cb86f77411dc52a77b",
+    "59e6542b86f77411dc52a77a",
+    "59e6658b86f77411d949b250",
+    "5f0596629e22f464da6bbdd9"
+   ],
+   "supply": {
+    "buy": [
+     {
+      "t": "Mechanic",
+      "lv": 2,
+      "p": 26982,
+      "task": false
+     }
+    ],
+    "barter": [],
+    "craft": []
+   },
+   "tier": "buy"
+  },
+  {
+   "id": "628b5638ad252a16da6dd245",
+   "name": "AK-545",
+   "full": "SAG AK-545 5.45x39卡宾枪",
+   "slug": "sag-ak-545-545x39-carbine",
+   "cls": "突击卡宾枪",
+   "clsEn": "assault-carbine",
+   "cal": "Caliber545x39",
+   "calZh": "5.45x39",
+   "weight": 2.392,
+   "ergo": 50,
+   "rv": 91,
+   "rh": 263,
+   "rate": 650,
+   "modes": [
+    "单发"
+   ],
+   "dist": 650,
+   "dur": 100,
+   "sight": 100,
+   "coi": 0.033,
+   "ammo": [
+    "5c0d5e4486f77478390952fe",
+    "61962b617c6c7b169525f168",
+    "56dfef82d2720bbd668b4567",
+    "56dff026d2720bb8668b4567",
+    "56dff061d2720bb5668b4567",
+    "56dff0bed2720bb0668b4567",
+    "56dff216d2720bbd668b4568",
+    "56dff2ced2720bb4668b4567",
+    "56dff338d2720bbd668b4569",
+    "56dff3afd2720bba668b4567",
+    "56dff421d2720b5f5a8b4567",
+    "56dff4a2d2720bbd668b456a",
+    "56dff4ecd2720b5f5a8b4568"
+   ],
+   "supply": {
+    "buy": [],
+    "barter": [],
+    "craft": []
+   },
+   "tier": "scav"
+  },
+  {
+   "id": "628b9c37a733087d0d7fe84b",
+   "name": "AK-545短",
+   "full": "SAG AK-545 5.45x39截短卡宾枪",
+   "slug": "sag-ak-545-short-545x39-carbine",
+   "cls": "突击卡宾枪",
+   "clsEn": "assault-carbine",
+   "cal": "Caliber545x39",
+   "calZh": "5.45x39",
+   "weight": 2.192,
+   "ergo": 53,
+   "rv": 93,
+   "rh": 270,
+   "rate": 650,
+   "modes": [
+    "单发"
+   ],
+   "dist": 650,
+   "dur": 100,
+   "sight": 100,
+   "coi": 0.048,
+   "ammo": [
+    "5c0d5e4486f77478390952fe",
+    "61962b617c6c7b169525f168",
+    "56dfef82d2720bbd668b4567",
+    "56dff026d2720bb8668b4567",
+    "56dff061d2720bb5668b4567",
+    "56dff0bed2720bb0668b4567",
+    "56dff216d2720bbd668b4568",
+    "56dff2ced2720bb4668b4567",
+    "56dff338d2720bbd668b4569",
+    "56dff3afd2720bba668b4567",
+    "56dff421d2720b5f5a8b4567",
+    "56dff4a2d2720bbd668b456a",
+    "56dff4ecd2720b5f5a8b4568"
+   ],
+   "supply": {
+    "buy": [],
+    "barter": [],
+    "craft": []
+   },
+   "tier": "scav"
+  },
+  {
+   "id": "5c07c60e0db834002330051f",
+   "name": "ADAR 2-15",
+   "full": "ADAR 2-15 .223 卡宾枪",
+   "slug": "adar-2-15-556x45-carbine",
+   "cls": "突击卡宾枪",
+   "clsEn": "assault-carbine",
+   "cal": "Caliber556x45NATO",
+   "calZh": "5.56x45",
+   "weight": 0.76,
+   "ergo": 48,
+   "rv": 120,
+   "rh": 344,
+   "rate": 800,
+   "modes": [
+    "单发"
+   ],
+   "dist": 500,
+   "dur": 100,
+   "sight": 100,
+   "coi": 0.01,
+   "ammo": [
+    "59e6920f86f77411d82aa167",
+    "59e6927d86f77411da468256",
+    "54527a984bdc2d4e668b4567",
+    "54527ac44bdc2d36668b4567",
+    "59e68f6f86f7746c9f75e846",
+    "59e6906286f7746c9f75e847",
+    "59e690b686f7746c9f75e848",
+    "59e6918f86f7746c9f75e849",
+    "60194943740c5d77f6705eea",
+    "601949593ae8f707c4608daa",
+    "5c0d5ae286f7741e46554302"
+   ],
+   "supply": {
+    "buy": [
+     {
+      "t": "Skier",
+      "lv": 1,
+      "p": 18144,
+      "task": false
+     }
+    ],
+    "barter": [],
+    "craft": []
+   },
+   "tier": "buy"
+  },
+  {
+   "id": "5d43021ca4b9362eab4b5e25",
+   "name": "TX-15 DML",
+   "full": "Lone Star TX-15 DML 5.56x45 半自动卡宾枪",
+   "slug": "lone-star-tx-15-dml-556x45-carbine",
+   "cls": "突击卡宾枪",
+   "clsEn": "assault-carbine",
+   "cal": "Caliber556x45NATO",
+   "calZh": "5.56x45",
+   "weight": 0.69,
+   "ergo": 50,
+   "rv": 101,
+   "rh": 289,
+   "rate": 800,
+   "modes": [
+    "单发"
+   ],
+   "dist": 500,
+   "dur": 100,
+   "sight": 100,
+   "coi": 0.01,
+   "ammo": [
+    "59e6920f86f77411d82aa167",
+    "59e6927d86f77411da468256",
+    "54527a984bdc2d4e668b4567",
+    "54527ac44bdc2d36668b4567",
+    "59e68f6f86f7746c9f75e846",
+    "59e6906286f7746c9f75e847",
+    "59e690b686f7746c9f75e848",
+    "59e6918f86f7746c9f75e849",
+    "60194943740c5d77f6705eea",
+    "601949593ae8f707c4608daa",
+    "5c0d5ae286f7741e46554302"
+   ],
+   "supply": {
+    "buy": [],
+    "barter": [],
+    "craft": []
+   },
+   "tier": "scav"
+  },
+  {
+   "id": "59e6152586f77473dc057aa1",
+   "name": "VPO-136 野猪-KM",
+   "full": "VPO-136 野猪-KM 7.62x39 卡宾枪",
+   "slug": "molot-arms-vpo-136-vepr-km-762x39-carbine",
+   "cls": "突击卡宾枪",
+   "clsEn": "assault-carbine",
+   "cal": "Caliber762x39",
+   "calZh": "7.62x39",
+   "weight": 2.092,
+   "ergo": 30,
+   "rv": 149,
+   "rh": 378,
+   "rate": 600,
+   "modes": [
+    "单发"
+   ],
+   "dist": 400,
+   "dur": 100,
+   "sight": 100,
+   "coi": 0.069,
+   "ammo": [
+    "59e0d99486f7744a32234762",
+    "59e4d3d286f774176a36250a",
+    "5656d7c34bdc2d9d198b4587",
+    "59e4cf5286f7741778269d8a",
+    "59e4d24686f7741776641ac7",
+    "601aa3d2b2bcb34913271e6d",
+    "64b7af5a8532cf95ee0a0dbd",
+    "64b7af434b75259c590fa893",
+    "64b7af734b75259c590fa895"
    ],
    "supply": {
     "buy": [],
@@ -3335,46 +3551,6 @@
    "tier": "scav"
   },
   {
-   "id": "6410733d5dd49d77bd07847e",
-   "name": "AVT-40",
-   "full": "托卡列夫 AVT-40 7.62x54R 自动步枪",
-   "slug": "tokarev-avt-40-762x54r-automatic-rifle",
-   "cls": "突击卡宾枪",
-   "clsEn": "assault-carbine",
-   "cal": "Caliber762x54R",
-   "calZh": "7.62x54R",
-   "weight": 1.069,
-   "ergo": 20,
-   "rv": 175,
-   "rh": 675,
-   "rate": 750,
-   "modes": [
-    "单发",
-    "全自动"
-   ],
-   "dist": 400,
-   "dur": 100,
-   "sight": 100,
-   "coi": 0,
-   "ammo": [
-    "5e023d34e8a400319a28ed44",
-    "5e023d48186a883be655e551",
-    "5e023cf8186a883be655e54f",
-    "59e77a2386f7742ee578960a",
-    "5887431f2459777e1612938f",
-    "560d61e84bdc2da74d8b4571",
-    "64b8f7b5389d7ffd620ccba2",
-    "64b8f7968532cf95ee0a0dbf",
-    "64b8f7c241772715af0f9c3d"
-   ],
-   "supply": {
-    "buy": [],
-    "barter": [],
-    "craft": []
-   },
-   "tier": "scav"
-  },
-  {
    "id": "643ea5b23db6f9f57107d9fd",
    "name": "SVT-40",
    "full": "托卡列夫 SVT-40 7.62x54R 步枪",
@@ -3414,145 +3590,36 @@
    "tier": "scav"
   },
   {
-   "id": "57c44b372459772d2b39b8ce",
-   "name": "AS VAL",
-   "full": "AS VAL\"巨浪\" 9x39 特种突击步枪",
-   "slug": "as-val-9x39-special-assault-rifle",
+   "id": "60339954d62c9b14ed777c06",
+   "name": "STM-9",
+   "full": "联盟-TM STM-9 Gen.2 9x19 卡宾枪",
+   "slug": "soyuz-tm-stm-9-gen2-9x19-carbine",
    "cls": "突击卡宾枪",
    "clsEn": "assault-carbine",
-   "cal": "Caliber9x39",
-   "calZh": "9x39",
-   "weight": 1.092,
-   "ergo": 43,
-   "rv": 80,
-   "rh": 270,
-   "rate": 900,
-   "modes": [
-    "单发",
-    "全自动"
-   ],
-   "dist": 400,
-   "dur": 100,
-   "sight": 100,
-   "coi": 0.1,
-   "ammo": [
-    "5c0d688c86f77413ae3407b2",
-    "61962d879bb3d20b0946d385",
-    "57a0dfb82459774d3078b56c",
-    "57a0e5022459774d1673f889",
-    "5c0d668f86f7747ccb7f13b2",
-    "6576f96220d53a5b8f3e395e"
-   ],
-   "supply": {
-    "buy": [],
-    "barter": [],
-    "craft": []
-   },
-   "tier": "scav"
-  },
-  {
-   "id": "6871284e9a353bb50606f3ed",
-   "name": "AS VAL MOD.4",
-   "full": "AS\"巨浪\"MOD.4 9x39 特种突击步枪",
-   "slug": "as-val-mod4-9x39-special-assault-rifle",
-   "cls": "突击卡宾枪",
-   "clsEn": "assault-carbine",
-   "cal": "Caliber9x39",
-   "calZh": "9x39",
-   "weight": 1.205,
-   "ergo": 46,
-   "rv": 70,
-   "rh": 260,
-   "rate": 900,
-   "modes": [
-    "单发",
-    "全自动"
-   ],
-   "dist": 400,
-   "dur": 100,
-   "sight": 100,
-   "coi": 0.119,
-   "ammo": [
-    "5c0d688c86f77413ae3407b2",
-    "61962d879bb3d20b0946d385",
-    "57a0dfb82459774d3078b56c",
-    "57a0e5022459774d1673f889",
-    "5c0d668f86f7747ccb7f13b2",
-    "6576f96220d53a5b8f3e395e"
-   ],
-   "supply": {
-    "buy": [],
-    "barter": [],
-    "craft": []
-   },
-   "tier": "scav"
-  },
-  {
-   "id": "651450ce0e00edc794068371",
-   "name": "SR-3M",
-   "full": "SR-3M 9x39紧凑型突击步枪",
-   "slug": "sr-3m-9x39-compact-assault-rifle",
-   "cls": "突击卡宾枪",
-   "clsEn": "assault-carbine",
-   "cal": "Caliber9x39",
-   "calZh": "9x39",
-   "weight": 1.41,
-   "ergo": 45,
-   "rv": 74,
-   "rh": 255,
-   "rate": 900,
-   "modes": [
-    "单发",
-    "全自动"
-   ],
-   "dist": 400,
-   "dur": 100,
-   "sight": 100,
-   "coi": 0.146,
-   "ammo": [
-    "5c0d688c86f77413ae3407b2",
-    "61962d879bb3d20b0946d385",
-    "57a0dfb82459774d3078b56c",
-    "57a0e5022459774d1673f889",
-    "5c0d668f86f7747ccb7f13b2",
-    "6576f96220d53a5b8f3e395e"
-   ],
-   "supply": {
-    "buy": [],
-    "barter": [],
-    "craft": []
-   },
-   "tier": "scav"
-  },
-  {
-   "id": "644674a13d52156624001fbc",
-   "name": "9A-91",
-   "full": "KBP 9A-91 9x39紧凑型突击步枪",
-   "slug": "kbp-9a-91-9x39-compact-assault-rifle",
-   "cls": "突击卡宾枪",
-   "clsEn": "assault-carbine",
-   "cal": "Caliber9x39",
-   "calZh": "9x39",
-   "weight": 0.92,
+   "cal": "Caliber9x19PARA",
+   "calZh": "9x19",
+   "weight": 0.35,
    "ergo": 50,
-   "rv": 110,
-   "rh": 280,
-   "rate": 700,
+   "rv": 45,
+   "rh": 226,
+   "rate": 800,
    "modes": [
-    "单发",
-    "全自动"
+    "单发"
    ],
-   "dist": 400,
+   "dist": 500,
    "dur": 100,
    "sight": 100,
-   "coi": 0.1,
+   "coi": 0.01,
    "ammo": [
-    "5c0d688c86f77413ae3407b2",
-    "61962d879bb3d20b0946d385",
-    "57a0dfb82459774d3078b56c",
-    "57a0e5022459774d1673f889",
-    "5c0d668f86f7747ccb7f13b2",
-    "6576f96220d53a5b8f3e395e"
+    "5efb0da7a29a85116f6ea05f",
+    "5c3df7d588a4501f290594e5",
+    "58864a4f2459770fcc257101",
+    "56d59d3ad2720bdb418b4577",
+    "5c925fa22e221601da359b7b",
+    "5a3c16fe86f77452b62de32a",
+    "5efb0e16aeb21837e749c7ff",
+    "5c0d56a986f774449d5de529",
+    "64b7bbb74b75259c590fa897"
    ],
    "supply": {
     "buy": [],
@@ -3562,34 +3629,36 @@
    "tier": "scav"
   },
   {
-   "id": "645e0c6b3b381ede770e1cc9",
-   "name": "VSK-94",
-   "full": "KBP VSK-94 9x39步枪",
-   "slug": "kbp-vsk-94-9x39-rifle",
+   "id": "59f9cabd86f7743a10721f46",
+   "name": "Saiga-9",
+   "full": "Saiga-9 9x19卡宾枪",
+   "slug": "saiga-9-9x19-carbine",
    "cls": "突击卡宾枪",
    "clsEn": "assault-carbine",
-   "cal": "Caliber9x39",
-   "calZh": "9x39",
-   "weight": 0.92,
-   "ergo": 50,
-   "rv": 110,
-   "rh": 280,
-   "rate": 700,
+   "cal": "Caliber9x19PARA",
+   "calZh": "9x19",
+   "weight": 1.962,
+   "ergo": 32,
+   "rv": 42,
+   "rh": 246,
+   "rate": 650,
    "modes": [
-    "单发",
-    "全自动"
+    "单发"
    ],
-   "dist": 400,
+   "dist": 300,
    "dur": 100,
    "sight": 100,
-   "coi": 0.1,
+   "coi": 0.07,
    "ammo": [
-    "5c0d688c86f77413ae3407b2",
-    "61962d879bb3d20b0946d385",
-    "57a0dfb82459774d3078b56c",
-    "57a0e5022459774d1673f889",
-    "5c0d668f86f7747ccb7f13b2",
-    "6576f96220d53a5b8f3e395e"
+    "5efb0da7a29a85116f6ea05f",
+    "5c3df7d588a4501f290594e5",
+    "58864a4f2459770fcc257101",
+    "56d59d3ad2720bdb418b4577",
+    "5c925fa22e221601da359b7b",
+    "5a3c16fe86f77452b62de32a",
+    "5efb0e16aeb21837e749c7ff",
+    "5c0d56a986f774449d5de529",
+    "64b7bbb74b75259c590fa897"
    ],
    "supply": {
     "buy": [],
@@ -3678,47 +3747,6 @@
     "craft": []
    },
    "tier": "scav"
-  },
-  {
-   "id": "59e6687d86f77411d949b251",
-   "name": "VPO-209",
-   "full": "VPO-209 .366TKM 卡宾枪",
-   "slug": "molot-arms-vpo-209-366-tkm-carbine",
-   "cls": "突击步枪",
-   "clsEn": "assault-rifle",
-   "cal": "Caliber366TKM",
-   "calZh": ".366 TKM",
-   "weight": 2.092,
-   "ergo": 30,
-   "rv": 154,
-   "rh": 386,
-   "rate": 600,
-   "modes": [
-    "单发"
-   ],
-   "dist": 300,
-   "dur": 100,
-   "sight": 100,
-   "coi": 0.065,
-   "ammo": [
-    "59e655cb86f77411dc52a77b",
-    "59e6542b86f77411dc52a77a",
-    "59e6658b86f77411d949b250",
-    "5f0596629e22f464da6bbdd9"
-   ],
-   "supply": {
-    "buy": [
-     {
-      "t": "Mechanic",
-      "lv": 2,
-      "p": 26982,
-      "task": false
-     }
-    ],
-    "barter": [],
-    "craft": []
-   },
-   "tier": "buy"
   },
   {
    "id": "5cadfbf7ae92152ac412eeef",
@@ -3865,92 +3893,6 @@
    "dur": 100,
    "sight": 100,
    "coi": 0.046,
-   "ammo": [
-    "5c0d5e4486f77478390952fe",
-    "61962b617c6c7b169525f168",
-    "56dfef82d2720bbd668b4567",
-    "56dff026d2720bb8668b4567",
-    "56dff061d2720bb5668b4567",
-    "56dff0bed2720bb0668b4567",
-    "56dff216d2720bbd668b4568",
-    "56dff2ced2720bb4668b4567",
-    "56dff338d2720bbd668b4569",
-    "56dff3afd2720bba668b4567",
-    "56dff421d2720b5f5a8b4567",
-    "56dff4a2d2720bbd668b456a",
-    "56dff4ecd2720b5f5a8b4568"
-   ],
-   "supply": {
-    "buy": [],
-    "barter": [],
-    "craft": []
-   },
-   "tier": "scav"
-  },
-  {
-   "id": "628b5638ad252a16da6dd245",
-   "name": "AK-545",
-   "full": "SAG AK-545 5.45x39卡宾枪",
-   "slug": "sag-ak-545-545x39-carbine",
-   "cls": "突击步枪",
-   "clsEn": "assault-rifle",
-   "cal": "Caliber545x39",
-   "calZh": "5.45x39",
-   "weight": 2.392,
-   "ergo": 50,
-   "rv": 91,
-   "rh": 263,
-   "rate": 650,
-   "modes": [
-    "单发"
-   ],
-   "dist": 650,
-   "dur": 100,
-   "sight": 100,
-   "coi": 0.033,
-   "ammo": [
-    "5c0d5e4486f77478390952fe",
-    "61962b617c6c7b169525f168",
-    "56dfef82d2720bbd668b4567",
-    "56dff026d2720bb8668b4567",
-    "56dff061d2720bb5668b4567",
-    "56dff0bed2720bb0668b4567",
-    "56dff216d2720bbd668b4568",
-    "56dff2ced2720bb4668b4567",
-    "56dff338d2720bbd668b4569",
-    "56dff3afd2720bba668b4567",
-    "56dff421d2720b5f5a8b4567",
-    "56dff4a2d2720bbd668b456a",
-    "56dff4ecd2720b5f5a8b4568"
-   ],
-   "supply": {
-    "buy": [],
-    "barter": [],
-    "craft": []
-   },
-   "tier": "scav"
-  },
-  {
-   "id": "628b9c37a733087d0d7fe84b",
-   "name": "AK-545短",
-   "full": "SAG AK-545 5.45x39截短卡宾枪",
-   "slug": "sag-ak-545-short-545x39-carbine",
-   "cls": "突击步枪",
-   "clsEn": "assault-rifle",
-   "cal": "Caliber545x39",
-   "calZh": "5.45x39",
-   "weight": 2.192,
-   "ergo": 53,
-   "rv": 93,
-   "rh": 270,
-   "rate": 650,
-   "modes": [
-    "单发"
-   ],
-   "dist": 650,
-   "dur": 100,
-   "sight": 100,
-   "coi": 0.048,
    "ammo": [
     "5c0d5e4486f77478390952fe",
     "61962b617c6c7b169525f168",
@@ -4482,54 +4424,6 @@
    "tier": "scav"
   },
   {
-   "id": "5c07c60e0db834002330051f",
-   "name": "ADAR 2-15",
-   "full": "ADAR 2-15 .223 卡宾枪",
-   "slug": "adar-2-15-556x45-carbine",
-   "cls": "突击步枪",
-   "clsEn": "assault-rifle",
-   "cal": "Caliber556x45NATO",
-   "calZh": "5.56x45",
-   "weight": 0.76,
-   "ergo": 48,
-   "rv": 120,
-   "rh": 344,
-   "rate": 800,
-   "modes": [
-    "单发"
-   ],
-   "dist": 500,
-   "dur": 100,
-   "sight": 100,
-   "coi": 0.01,
-   "ammo": [
-    "59e6920f86f77411d82aa167",
-    "59e6927d86f77411da468256",
-    "54527a984bdc2d4e668b4567",
-    "54527ac44bdc2d36668b4567",
-    "59e68f6f86f7746c9f75e846",
-    "59e6906286f7746c9f75e847",
-    "59e690b686f7746c9f75e848",
-    "59e6918f86f7746c9f75e849",
-    "60194943740c5d77f6705eea",
-    "601949593ae8f707c4608daa",
-    "5c0d5ae286f7741e46554302"
-   ],
-   "supply": {
-    "buy": [
-     {
-      "t": "Skier",
-      "lv": 1,
-      "p": 18144,
-      "task": false
-     }
-    ],
-    "barter": [],
-    "craft": []
-   },
-   "tier": "buy"
-  },
-  {
    "id": "68a639748e1fe612970728e9",
    "name": "M16A1",
    "full": "柯尔特 M16A1 5.56x45 突击步枪",
@@ -4679,47 +4573,6 @@
    "modes": [
     "单发",
     "全自动"
-   ],
-   "dist": 500,
-   "dur": 100,
-   "sight": 100,
-   "coi": 0.01,
-   "ammo": [
-    "59e6920f86f77411d82aa167",
-    "59e6927d86f77411da468256",
-    "54527a984bdc2d4e668b4567",
-    "54527ac44bdc2d36668b4567",
-    "59e68f6f86f7746c9f75e846",
-    "59e6906286f7746c9f75e847",
-    "59e690b686f7746c9f75e848",
-    "59e6918f86f7746c9f75e849",
-    "60194943740c5d77f6705eea",
-    "601949593ae8f707c4608daa",
-    "5c0d5ae286f7741e46554302"
-   ],
-   "supply": {
-    "buy": [],
-    "barter": [],
-    "craft": []
-   },
-   "tier": "scav"
-  },
-  {
-   "id": "5d43021ca4b9362eab4b5e25",
-   "name": "TX-15 DML",
-   "full": "Lone Star TX-15 DML 5.56x45 半自动卡宾枪",
-   "slug": "lone-star-tx-15-dml-556x45-carbine",
-   "cls": "突击步枪",
-   "clsEn": "assault-rifle",
-   "cal": "Caliber556x45NATO",
-   "calZh": "5.56x45",
-   "weight": 0.69,
-   "ergo": 50,
-   "rv": 101,
-   "rh": 289,
-   "rate": 800,
-   "modes": [
-    "单发"
    ],
    "dist": 500,
    "dur": 100,
@@ -5569,45 +5422,6 @@
    "tier": "scav"
   },
   {
-   "id": "59e6152586f77473dc057aa1",
-   "name": "VPO-136 野猪-KM",
-   "full": "VPO-136 野猪-KM 7.62x39 卡宾枪",
-   "slug": "molot-arms-vpo-136-vepr-km-762x39-carbine",
-   "cls": "突击步枪",
-   "clsEn": "assault-rifle",
-   "cal": "Caliber762x39",
-   "calZh": "7.62x39",
-   "weight": 2.092,
-   "ergo": 30,
-   "rv": 149,
-   "rh": 378,
-   "rate": 600,
-   "modes": [
-    "单发"
-   ],
-   "dist": 400,
-   "dur": 100,
-   "sight": 100,
-   "coi": 0.069,
-   "ammo": [
-    "59e0d99486f7744a32234762",
-    "59e4d3d286f774176a36250a",
-    "5656d7c34bdc2d9d198b4587",
-    "59e4cf5286f7741778269d8a",
-    "59e4d24686f7741776641ac7",
-    "601aa3d2b2bcb34913271e6d",
-    "64b7af5a8532cf95ee0a0dbd",
-    "64b7af434b75259c590fa893",
-    "64b7af734b75259c590fa895"
-   ],
-   "supply": {
-    "buy": [],
-    "barter": [],
-    "craft": []
-   },
-   "tier": "scav"
-  },
-  {
    "id": "689166b6c2d6fa42e7044756",
    "name": "AK-308",
    "full": "AK-308 7.62x51 突击步枪",
@@ -5854,6 +5668,194 @@
     "craft": []
    },
    "tier": "buy"
+  },
+  {
+   "id": "6410733d5dd49d77bd07847e",
+   "name": "AVT-40",
+   "full": "托卡列夫 AVT-40 7.62x54R 自动步枪",
+   "slug": "tokarev-avt-40-762x54r-automatic-rifle",
+   "cls": "突击步枪",
+   "clsEn": "assault-rifle",
+   "cal": "Caliber762x54R",
+   "calZh": "7.62x54R",
+   "weight": 1.069,
+   "ergo": 20,
+   "rv": 175,
+   "rh": 675,
+   "rate": 750,
+   "modes": [
+    "单发",
+    "全自动"
+   ],
+   "dist": 400,
+   "dur": 100,
+   "sight": 100,
+   "coi": 0,
+   "ammo": [
+    "5e023d34e8a400319a28ed44",
+    "5e023d48186a883be655e551",
+    "5e023cf8186a883be655e54f",
+    "59e77a2386f7742ee578960a",
+    "5887431f2459777e1612938f",
+    "560d61e84bdc2da74d8b4571",
+    "64b8f7b5389d7ffd620ccba2",
+    "64b8f7968532cf95ee0a0dbf",
+    "64b8f7c241772715af0f9c3d"
+   ],
+   "supply": {
+    "buy": [],
+    "barter": [],
+    "craft": []
+   },
+   "tier": "scav"
+  },
+  {
+   "id": "57c44b372459772d2b39b8ce",
+   "name": "AS VAL",
+   "full": "AS VAL\"巨浪\" 9x39 特种突击步枪",
+   "slug": "as-val-9x39-special-assault-rifle",
+   "cls": "突击步枪",
+   "clsEn": "assault-rifle",
+   "cal": "Caliber9x39",
+   "calZh": "9x39",
+   "weight": 1.092,
+   "ergo": 43,
+   "rv": 80,
+   "rh": 270,
+   "rate": 900,
+   "modes": [
+    "单发",
+    "全自动"
+   ],
+   "dist": 400,
+   "dur": 100,
+   "sight": 100,
+   "coi": 0.1,
+   "ammo": [
+    "5c0d688c86f77413ae3407b2",
+    "61962d879bb3d20b0946d385",
+    "57a0dfb82459774d3078b56c",
+    "57a0e5022459774d1673f889",
+    "5c0d668f86f7747ccb7f13b2",
+    "6576f96220d53a5b8f3e395e"
+   ],
+   "supply": {
+    "buy": [],
+    "barter": [],
+    "craft": []
+   },
+   "tier": "scav"
+  },
+  {
+   "id": "6871284e9a353bb50606f3ed",
+   "name": "AS VAL MOD.4",
+   "full": "AS\"巨浪\"MOD.4 9x39 特种突击步枪",
+   "slug": "as-val-mod4-9x39-special-assault-rifle",
+   "cls": "突击步枪",
+   "clsEn": "assault-rifle",
+   "cal": "Caliber9x39",
+   "calZh": "9x39",
+   "weight": 1.205,
+   "ergo": 46,
+   "rv": 70,
+   "rh": 260,
+   "rate": 900,
+   "modes": [
+    "单发",
+    "全自动"
+   ],
+   "dist": 400,
+   "dur": 100,
+   "sight": 100,
+   "coi": 0.119,
+   "ammo": [
+    "5c0d688c86f77413ae3407b2",
+    "61962d879bb3d20b0946d385",
+    "57a0dfb82459774d3078b56c",
+    "57a0e5022459774d1673f889",
+    "5c0d668f86f7747ccb7f13b2",
+    "6576f96220d53a5b8f3e395e"
+   ],
+   "supply": {
+    "buy": [],
+    "barter": [],
+    "craft": []
+   },
+   "tier": "scav"
+  },
+  {
+   "id": "651450ce0e00edc794068371",
+   "name": "SR-3M",
+   "full": "SR-3M 9x39紧凑型突击步枪",
+   "slug": "sr-3m-9x39-compact-assault-rifle",
+   "cls": "突击步枪",
+   "clsEn": "assault-rifle",
+   "cal": "Caliber9x39",
+   "calZh": "9x39",
+   "weight": 1.41,
+   "ergo": 45,
+   "rv": 74,
+   "rh": 255,
+   "rate": 900,
+   "modes": [
+    "单发",
+    "全自动"
+   ],
+   "dist": 400,
+   "dur": 100,
+   "sight": 100,
+   "coi": 0.146,
+   "ammo": [
+    "5c0d688c86f77413ae3407b2",
+    "61962d879bb3d20b0946d385",
+    "57a0dfb82459774d3078b56c",
+    "57a0e5022459774d1673f889",
+    "5c0d668f86f7747ccb7f13b2",
+    "6576f96220d53a5b8f3e395e"
+   ],
+   "supply": {
+    "buy": [],
+    "barter": [],
+    "craft": []
+   },
+   "tier": "scav"
+  },
+  {
+   "id": "644674a13d52156624001fbc",
+   "name": "9A-91",
+   "full": "KBP 9A-91 9x39紧凑型突击步枪",
+   "slug": "kbp-9a-91-9x39-compact-assault-rifle",
+   "cls": "突击步枪",
+   "clsEn": "assault-rifle",
+   "cal": "Caliber9x39",
+   "calZh": "9x39",
+   "weight": 0.92,
+   "ergo": 50,
+   "rv": 110,
+   "rh": 280,
+   "rate": 700,
+   "modes": [
+    "单发",
+    "全自动"
+   ],
+   "dist": 400,
+   "dur": 100,
+   "sight": 100,
+   "coi": 0.1,
+   "ammo": [
+    "5c0d688c86f77413ae3407b2",
+    "61962d879bb3d20b0946d385",
+    "57a0dfb82459774d3078b56c",
+    "57a0e5022459774d1673f889",
+    "5c0d668f86f7747ccb7f13b2",
+    "6576f96220d53a5b8f3e395e"
+   ],
+   "supply": {
+    "buy": [],
+    "barter": [],
+    "craft": []
+   },
+   "tier": "scav"
   },
   {
    "id": "5fc22d7c187fea44d52eda44",
@@ -6257,6 +6259,43 @@
    "dur": 100,
    "sight": 100,
    "coi": 0.095,
+   "ammo": [
+    "5c0d688c86f77413ae3407b2",
+    "61962d879bb3d20b0946d385",
+    "57a0dfb82459774d3078b56c",
+    "57a0e5022459774d1673f889",
+    "5c0d668f86f7747ccb7f13b2",
+    "6576f96220d53a5b8f3e395e"
+   ],
+   "supply": {
+    "buy": [],
+    "barter": [],
+    "craft": []
+   },
+   "tier": "scav"
+  },
+  {
+   "id": "645e0c6b3b381ede770e1cc9",
+   "name": "VSK-94",
+   "full": "KBP VSK-94 9x39步枪",
+   "slug": "kbp-vsk-94-9x39-rifle",
+   "cls": "精确射手步枪",
+   "clsEn": "marksman-rifle",
+   "cal": "Caliber9x39",
+   "calZh": "9x39",
+   "weight": 0.92,
+   "ergo": 50,
+   "rv": 110,
+   "rh": 280,
+   "rate": 700,
+   "modes": [
+    "单发",
+    "全自动"
+   ],
+   "dist": 400,
+   "dur": 100,
+   "sight": 100,
+   "coi": 0.1,
    "ammo": [
     "5c0d688c86f77413ae3407b2",
     "61962d879bb3d20b0946d385",
@@ -6957,45 +6996,6 @@
     "5e85a9a6eacf8c039e4e2ac1",
     "5f647f31b6238e5dd066e196",
     "5e85a9f4add9fe03027d9bf1"
-   ],
-   "supply": {
-    "buy": [],
-    "barter": [],
-    "craft": []
-   },
-   "tier": "scav"
-  },
-  {
-   "id": "61f7c9e189e6fb1a5e3ea78d",
-   "name": "MP-18",
-   "full": "MP-18 7.62x54R单发步枪",
-   "slug": "mp-18-762x54r-single-shot-rifle",
-   "cls": "霰弹枪",
-   "clsEn": "shotgun",
-   "cal": "Caliber762x54R",
-   "calZh": "7.62x54R",
-   "weight": 0.76,
-   "ergo": 44,
-   "rv": 295,
-   "rh": 753,
-   "rate": 10,
-   "modes": [
-    "单发"
-   ],
-   "dist": 100,
-   "dur": 100,
-   "sight": 100,
-   "coi": 0.01,
-   "ammo": [
-    "5e023d34e8a400319a28ed44",
-    "5e023d48186a883be655e551",
-    "5e023cf8186a883be655e54f",
-    "59e77a2386f7742ee578960a",
-    "5887431f2459777e1612938f",
-    "560d61e84bdc2da74d8b4571",
-    "64b8f7c241772715af0f9c3d",
-    "64b8f7968532cf95ee0a0dbf",
-    "64b8f7b5389d7ffd620ccba2"
    ],
    "supply": {
     "buy": [],

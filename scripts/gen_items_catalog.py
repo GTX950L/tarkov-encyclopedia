@@ -128,7 +128,9 @@ def _max_updated(payload) -> str:
 #    **对的** —— 它的数据是 2026-09-30 抓的，那时基线确实是 1.1.5.1。
 #    换句话说：**基线跟着抓取日走，不跟着「站点当前最新版」走**。本栏目抓取日是
 #    2026-10-08，晚于 1.2.0.0 的发布日，所以写 1.2.0.0。
-BASE_MONTH = "2026 年 10 月"
+from _baseline import baseline_ver, read_baseline  # noqa: E402
+
+BASE_MONTH = read_baseline()[0]
 # 图鉴数据的**抓取日**对应的客户端版本，**不是**站点当前基线。
 #
 # 语义差别很关键：抓取日是 2026-10-08，那时线上是 1.2.0.0；即使站点基线之后
@@ -138,7 +140,10 @@ BASE_MONTH = "2026 年 10 月"
 # 与 `_baseline.py`（站点基线唯一来源）的关系：两者**故意分开**。抬基线时若
 # 图鉴已重抓，两个值自然对齐；没重抓就保持不同 —— 这才是诚实的状态。
 # 判据：`CATALOG_FETCH_VER` 只跟随 `FETCH_DATE`，不跟随 `baseline_ver()`。
-CATALOG_FETCH_VER = "1.2.0.0"
+# 2026-12-07 起改为读 citation：站内基线已抬到 1.3.5.1，而 1.3.0.0 / 1.3.5.0 官方均未改
+# 护甲 / 弹药 / 武器 / 价格，所以 2026-11-03 的快照数值在 1.3.5.1 下依然成立。
+# 若将来发生「改了数值但没重抓」，这里会随基线一起抬 —— 那时必须重抓后再发版。
+CATALOG_FETCH_VER = baseline_ver()
 BASE_VER = CATALOG_FETCH_VER  # 兼容旧引用；新代码请用 CATALOG_FETCH_VER
 ROOT_CAT = "54009119af1c881c07000029"  # item —— itemCategories 的根
 
@@ -173,12 +178,12 @@ PAGES = [
         "护甲装备/护甲", "护甲装备/护甲插板", "护甲装备/观测装置",
     ]),
     ("gear-wear", "穿戴与面罩", [
-        "护甲装备/头部穿戴", "护甲装备/面罩", "装备/臂章", "装备/耳机",
+        "护甲装备/头部穿戴", "护甲装备/面罩", "护甲装备/头盔配件", "装备/臂章", "装备/耳机",
     ]),
     ("carriers", "背包与胸挂", ["可搜索物品/背包", "可搜索物品/胸挂"]),
     ("containers", "储藏容器", [
         "可搜索物品/随机战利品容器", "可搜索物品/便携式储藏箱",
-        "组合物品/普通储藏箱", "组合物品/上锁容器",
+        "组合物品/普通储藏箱",
     ]),
     ("ammo", "弹药与弹药箱", [
         "可堆叠物品/弹药/火箭弹", "可堆叠物品/弹药箱", "投掷武器/模拟投掷武器",
@@ -187,6 +192,7 @@ PAGES = [
         "交换用物品/其他", "交换用物品/珠宝", "交换用物品/电子产品",
         "交换用物品/工具", "交换用物品/日常用品", "交换用物品/润滑剂/燃料",
         "交换用物品/建筑材料", "交换用物品/医疗用品", "交换用物品/电池",
+        "狗牌", "Tarko 玩偶",
     ]),
     ("keys", "钥匙与门禁", ["钥匙/机械钥匙", "钥匙/门禁卡"]),
     ("consumables", "食物与药品", [
@@ -194,8 +200,8 @@ PAGES = [
         "药品/药物", "药品/急救包",
     ]),
     ("intel", "情报与笔记", [
-        "信息/对话物品", "可完成类/笔记", "可完成类/磁带", "海报传单",
-        "可堆叠物品/赛季通行证文件", "地图",
+        "交换用物品/信息", "任务物品/对话物品", "可完成类/笔记", "可完成类/磁带",
+        "海报传单", "可堆叠物品/赛季通行证文件", "地图", "撤离点情报",
     ]),
     ("special", "特殊物品", [
         "特殊物品/维修套件", "特殊物品/邪教徒护符", "特殊物品/录音机",
@@ -214,15 +220,19 @@ PAGES = [
 # 关键词按「越长越具体」排列，避免「瞄具」抢走「夜视瞄具」。
 CROSS_RULES = {
     "armored-equipment": [
-        (("盔罩", "伪装罩", "面罩"), "面罩"),          # ArmorAttachment 里这两类混放
-        (("护目", "护颚", "护口"), "面罩"),
+        # 2026-12：上游把「面罩 / 头部穿戴 / 耳机 / 护甲插板」各拆成了子类，
+        # 这里返回的必须是可以精确命中的**叶子显示名**。
+        (("盔罩", "伪装罩"), "盔罩"),
+        (("护目", "面盾"), "面盾"),
+        (("护颚", "护口", "护耳"), "头盔护甲"),
+        (("面罩", "面具"), "防弹面罩"),
         (("观测装置", "测距", "热成像"), "观测装置"),
-        (("插板", "防弹板"), "护甲插板"),
+        (("插板", "防弹板"), "插板"),
         (("耳机", "耳麦"), "耳机"),
         (("臂章", "肩章"), "臂章"),
         (("背包",), "背包"),
         (("胸挂", "胸甲", "胸袋"), "胸挂"),
-        (("头盔", "盔"), "头部穿戴"),
+        (("头盔", "盔", "帽子"), "头盔"),
         (("护甲", "背心", "软甲"), "护甲"),
     ],
     "special-item": [
@@ -248,7 +258,7 @@ CROSS_RULES = {
 
 # propertiesType 兜底（仅在名称关键词都不命中时用）
 CROSS_FALLBACK = {
-    ("armored-equipment", "ItemPropertiesArmorAttachment"): "面罩",
+    ("armored-equipment", "ItemPropertiesArmorAttachment"): "防弹面罩",
     ("special-scope", "ItemPropertiesScope"): "瞄准镜",
 }
 
@@ -262,6 +272,38 @@ def cross_route(mid_nn, props_type, item_name):
 
 # 客户端未汉化的分类 → 站内译名（34 个）
 ZH_FIX = {
+    # 2026-12 新增/改名的英文叶子（客户端未汉化，站内按物品实际内容译）
+    "s-a-w": "轻机枪",
+    "l-m-g": "通用机枪",
+    "revolver-shotgun": "转轮霰弹枪",
+    "revolver-pistol": "左轮手枪",
+    "revolver-launcher": "转轮榴弹发射器",
+    "plate-carrier": "插板胸挂",
+    "chest-rig": "胸挂",
+    "location-container": "地点容器",
+    "event-container": "活动容器",
+    "arena-container": "竞技场容器",
+    "promo-container": "促销容器",
+    "reward-container": "奖励容器",
+    "helmet": "头盔",
+    "hat": "帽子",
+    "mask": "头套",
+    "gas-mask": "防毒面具",
+    "ballistic-mask": "防弹面罩",
+    "helmet-gear": "头盔配件",
+    "face-shields": "面盾",
+    "helmet-armor": "头盔护甲",
+    "helmet-cover": "盔罩",
+    "plates": "插板",
+    "head-set": "耳机",
+    "helmet-head-set": "头盔耳机",
+    "one-handed-short-melee": "单手短近战",
+    "one-handed-long-melee": "单手长近战",
+    "two-handed-melee": "双手近战",
+    "dogtags": "狗牌",
+    "tarko": "Tarko 玩偶",
+    "secret-exit": "撤离点情报",
+    "quest-item": "任务物品",
     "item": "物品",
     "mechanical-key": "机械钥匙",
     "keycard": "门禁卡",
@@ -981,8 +1023,14 @@ def plan_pages(leaves, buckets, cats) -> tuple[list, list, list]:
     for slug, title, prefixes in PAGES:
         hit = []
         for pre in prefixes:
-            # 尾部匹配：路径以 pre 结尾
-            m = [lid for lid, p in leaves.items() if "/".join(p[1:]).endswith(pre)]
+            # 尾部匹配：路径以 pre 结尾；**或 pre 是路径中的一段完整父级**。
+            # 2026-12 上游把若干叶子又拆了一层（机枪 → L M G / S A W、胸挂 → 插板胸挂 / 胸挂、
+            # 随机战利品容器 → 活动 / 促销 / 奖励…），只认叶子后缀会让父级前缀全部失效。
+            # 加「父级完整段」匹配后，写成「武器/机枪」就能覆盖它下面新增的子类。
+            def _hit(path_tail: str, pre_: str) -> bool:
+                return (path_tail == pre_ or path_tail.endswith("/" + pre_)
+                        or ("/" + pre_ + "/") in ("/" + path_tail + "/"))
+            m = [lid for lid, p in leaves.items() if _hit("/".join(p[1:]), pre)]
             if not m:
                 bad_prefix.append(f"{slug} → {pre}")
             hit.extend(m)

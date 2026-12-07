@@ -7,7 +7,7 @@ tags:
 
 # Mechanic 的任务 (Quest Catalog)
 
-> 版本基线：2026 年 10 月 ｜ 1.2.0.0（第一赛季 KORD BREACH） ｜ 数据来源：tarkov.dev（二级）
+> 版本基线：2026 年 12 月 ｜ 1.3.5.1（第一赛季 KORD BREACH） ｜ 数据来源：tarkov.dev（二级）
 > 本页数值随版本调整，引用时请附加「以当前版本为准」。
 
 <a id="top"></a>
@@ -24,7 +24,7 @@ tags:
 | **🎯 这个人是谁** | 本页只写**他给什么任务**。他原来是谁、在卖什么、和谁有过节 → [人物与组织](../entries/characters.md)（商人 11 / Boss 15 / 剧情人物 18 / 组织 14）｜ [商人群像](../entries/trader-profiles.md)（逐个的立场、要价与彼此关系） |
 | **📖 剧情里的角色** | 十章里，他是这几章的**主导商人**：[Boreas](../story/boreas.md)（12 处） ｜ [他们已经来了](../story/they-are-already-here.md)（问「世界之眼」、修钥匙卡、破解数据） ｜ [塔科夫之旅](../story/tour.md)（收费链）。⚠️ **这些章节不列在本栏目**——剧情线的任务不来自本页用的常规端点（`regular` 档案里搜不到），按章读见[剧情章节与主线任务](../entries/story-chapters.md) |
 | **💬 商人台词** | **每个任务都有** —— 点明细块里的「💬 商人台词 →」，看商人接取时说的话与任务完成对话，另外还能顺着**前置／后续任务**（可点击）走任务链 |
-| **数据口径** | 官方任务数据（二级），**持久 PvP**，2026-10-17 抓取；**不含坐标**，字段判读见[任务图鉴总览](index.md)；台词为**三级来源**（玩家维基），见[任务详情](quest.md) 的口径表 |
+| **数据口径** | 官方任务数据（二级），**持久 PvP**，2026-12-07 抓取；**不含坐标**，字段判读见[任务图鉴总览](index.md)；台词为**三级来源**（玩家维基），见[任务详情](quest.md) 的口径表 |
 
 ---
 
@@ -40,7 +40,7 @@ tags:
 | 2 | <a href="#q02">不良嗜好</a> | Lv0 | — | **必须战局内找到** |
 | 3 | <a href="#q03">介绍</a> | Lv0 | 森林 | — |
 | 4 | <a href="#q04">侦查</a> | Lv0 | 工厂 | — |
-| 5 | <a href="#q05">公司福报</a> | Lv0 | 塔科夫街区 | 需钥匙 |
+| 5 | <a href="#q05">公司福报</a> | Lv0 | 塔科夫街区 | 需钥匙 · 仅 BEAR |
 | 6 | <a href="#q06">化学橱柜</a> | Lv0 | 海岸线 | 需钥匙 |
 | 7 | <a href="#q07">化工厂的秘密</a> | Lv0 | — | — |
 | 8 | <a href="#q08">半导体危机</a> | Lv0 | — | **必须战局内找到** |
@@ -55,23 +55,23 @@ tags:
 | 17 | <a href="#q17">挖矿</a> | Lv0 | 海关 | 需钥匙 |
 | 18 | <a href="#q18">探望</a> | Lv0 | 塔科夫街区 | 需钥匙 |
 | 19 | <a href="#q19">暗藏玄机</a> | Lv0 | — | — |
-| 20 | <a href="#q20">枪匠 - AK-105</a> | Lv0 | — | — |
-| 21 | <a href="#q21">枪匠 - AKS-74N</a> | Lv0 | — | — |
+| 20 | <a href="#q20">枪匠 - AK-105</a> | Lv0 | — | 仅 BEAR |
+| 21 | <a href="#q21">枪匠 - AKS-74N</a> | Lv0 | — | 仅 BEAR |
 | 22 | <a href="#q22">枪匠 - AKS-74U</a> | Lv0 | — | — |
 | 23 | <a href="#q23">枪匠 - HK MP5</a> | Lv0 | — | — |
 | 24 | <a href="#q24">枪匠 - M870</a> | Lv0 | — | — |
 | 25 | <a href="#q25">枪匠 - MP-133</a> | Lv0 | — | — |
-| 26 | <a href="#q26">枪匠 - MPX</a> | Lv0 | — | — |
+| 26 | <a href="#q26">枪匠 - MPX</a> | Lv0 | — | 仅 USEC |
 | 27 | <a href="#q27">枪匠 - OP-SKS</a> | Lv0 | — | — |
-| 28 | <a href="#q28">枪匠 - P226R</a> | Lv0 | — | — |
-| 29 | <a href="#q29">枪匠 - Vector 9x19</a> | Lv0 | — | — |
+| 28 | <a href="#q28">枪匠 - P226R</a> | Lv0 | — | 仅 USEC |
+| 29 | <a href="#q29">枪匠 - Vector 9x19</a> | Lv0 | — | 仅 USEC |
 | 30 | <a href="#q30">目标与手段</a> | Lv0 | — | — |
 | 31 | <a href="#q31">神秘的门</a> | Lv0 | 塔科夫街区 | **需自备物品** · 需钥匙 |
 | 32 | <a href="#q32">稳定信号</a> | Lv0 | 森林 | **需自备物品** |
 | 33 | <a href="#q33">肥料</a> | Lv0 | — | **必须战局内找到** |
 | 34 | <a href="#q34">能源危机</a> | Lv0 | 灯塔 | **需自备物品** |
 | 35 | <a href="#q35">进口</a> | Lv0 | — | **必须战局内找到** |
-| 36 | <a href="#q36">高效秘诀</a> | Lv0 | 塔科夫街区 | 需钥匙 |
+| 36 | <a href="#q36">高效秘诀</a> | Lv0 | 塔科夫街区 | 需钥匙 · 仅 USEC |
 | 37 | <a href="#q37">救援行动</a> | Lv1 | 中心区 | — |
 | 38 | <a href="#q38">你被盯上了</a> | Lv12 | 塔科夫街区 | 需钥匙 |
 | 39 | <a href="#q39">圈内人</a> | Lv12 | — | — |
@@ -85,12 +85,12 @@ tags:
 | 47 | <a href="#q47">信号 - 3</a> | Lv15 | 海岸线 | **需自备物品** |
 | 48 | <a href="#q48">信号 - 4</a> | Lv15 | — | — |
 | 49 | <a href="#q49">后门</a> | Lv26 | 储备站 | — |
-| 50 | <a href="#q50">枪匠 - AKM</a> | Lv26 | — | — |
-| 51 | <a href="#q51">枪匠 - M4A1</a> | Lv26 | — | — |
+| 50 | <a href="#q50">枪匠 - AKM</a> | Lv26 | — | 仅 BEAR |
+| 51 | <a href="#q51">枪匠 - M4A1</a> | Lv26 | — | 仅 USEC |
 | 52 | <a href="#q52">检验假说</a> | Lv26 | 迷宫 | **必须战局内找到** |
 | 53 | <a href="#q53">武装侦察</a> | Lv26 | — | — |
 | 54 | <a href="#q54">物尽其用</a> | Lv26 | 储备站 | 需钥匙 |
-| 55 | <a href="#q55">枪匠 - AS VAL</a> | Lv29 | — | — |
+| 55 | <a href="#q55">枪匠 - AS VAL</a> | Lv29 | — | 仅 BEAR |
 | 56 | <a href="#q56">枪匠大师 - 1</a> | Lv40 | — | — |
 | 57 | <a href="#q57">枪匠大师 - 10</a> | Lv40 | — | — |
 | 58 | <a href="#q58">枪匠大师 - 11</a> | Lv40 | — | — |
@@ -199,11 +199,11 @@ tags:
 
 <h3 id="q05" data-qid="65733403eefc2c312a759ddb">公司福报<a class="headerlink" href="#q05" title="Permanent link">&para;</a></h3>
 
-**Mechanic** ｜ 需 **Lv0** ｜ **无前置** ｜ 英文名 **Corporate Perks**
+**Mechanic** ｜ 需 **Lv0** ｜ **无前置** ｜ 英文名 **Corporate Perks Bear**
 
 <a href="quest.md?id=65733403eefc2c312a759ddb">💬 商人台词 →</a>
 
-`地图：塔科夫街区`
+`地图：塔科夫街区` ｜ `仅限 **BEAR**`
 
 **出发前必带**
 
@@ -361,10 +361,10 @@ tags:
 - **击杀／射击** **击杀** ｜ 目标：任意PMC干员 ｜ **×5** ｜ 部位：头部 ｜ 限定武器：Accuracy International AXMC .338 LM 栓动式狙击步枪／莫辛-纳甘 7.62x54R 栓动式步枪（狙击型）／SV-98 7.62x54R 栓动式狙击步枪／DVL-10 7.62x51 栓动式狙击步枪 —— 在立交桥或中心区使用栓动式步枪爆头击杀 PMC 行动人员
 - **击杀／射击** **击杀** ｜ 目标：任意PMC干员 ｜ **×5** ｜ 部位：头部 ｜ 限定武器：Accuracy International AXMC .338 LM 栓动式狙击步枪／莫辛-纳甘 7.62x54R 栓动式步枪（狙击型）／SV-98 7.62x54R 栓动式狙击步枪／DVL-10 7.62x51 栓动式狙击步枪 —— 在森林或储备站使用栓动式步枪爆头击杀 PMC 行动人员
 
-- **完成奖励**：经验 **55,000** ｜ **武器箱** ×1 ｜ **卢布** ×400,000
+- **完成奖励**：经验 **65,000** ｜ **武器箱** ×1 ｜ **卢布** ×400,000
   - 声望：**Mechanic** +1.5
-  - 技能：**智力** +4 级
-  - 技能：**栓动式步枪** +4 级
+  - 技能：**Intellect** +4 级
+  - 技能：**Sniper** +4 级
   - 解锁购买：**THICC 武器箱（Mechanic LL4）**
 
 <h3 id="q12" data-qid="675c1570526ff496850895d9">工欲善其事<a class="headerlink" href="#q12" title="Permanent link">&para;</a></h3>
@@ -543,7 +543,7 @@ tags:
 - **找任务物品** **完好的硬盘驱动器** —— 取得塔科夫街区 Concordia 公寓区停车场车辆进出情况的相关数据　需钥匙：**Concordia 安保处钥匙**
 - **交任务物品** **完好的硬盘驱动器** —— 上交信息
 
-- **完成奖励**：经验 **12,000** ｜ **卢布** ×165,000
+- **完成奖励**：经验 **10,000** ｜ **卢布** ×165,000
   - 声望：**Mechanic** +0.25
 
 <h3 id="q19" data-qid="67a096577e86e067eb045733">暗藏玄机<a class="headerlink" href="#q19" title="Permanent link">&para;</a></h3>
@@ -566,9 +566,11 @@ tags:
 
 <h3 id="q20" data-qid="5ae327c886f7745c7b3f2f3f">枪匠 - AK-105<a class="headerlink" href="#q20" title="Permanent link">&para;</a></h3>
 
-**Mechanic** ｜ 需 **Lv0** ｜ **无前置** ｜ 英文名 **Gunsmith Ak 105**
+**Mechanic** ｜ 需 **Lv0** ｜ **无前置** ｜ 英文名 **Gunsmith Ak 105 Bear**
 
 <a href="quest.md?id=5ae327c886f7745c7b3f2f3f">💬 商人台词 →</a>
+
+`仅限 **BEAR**`
 
 **接取条件**
 
@@ -583,9 +585,11 @@ tags:
 
 <h3 id="q21" data-qid="5ae3277186f7745973054106">枪匠 - AKS-74N<a class="headerlink" href="#q21" title="Permanent link">&para;</a></h3>
 
-**Mechanic** ｜ 需 **Lv0** ｜ **无前置** ｜ 英文名 **Gunsmith Aks 74n**
+**Mechanic** ｜ 需 **Lv0** ｜ **无前置** ｜ 英文名 **Gunsmith Aks 74n Bear**
 
 <a href="quest.md?id=5ae3277186f7745973054106">💬 商人台词 →</a>
+
+`仅限 **BEAR**`
 
 **接取条件**
 
@@ -674,9 +678,11 @@ tags:
 
 <h3 id="q26" data-qid="5b47799d86f7746c5d6a5fd8">枪匠 - MPX<a class="headerlink" href="#q26" title="Permanent link">&para;</a></h3>
 
-**Mechanic** ｜ 需 **Lv0** ｜ **无前置** ｜ 英文名 **Gunsmith Mpx**
+**Mechanic** ｜ 需 **Lv0** ｜ **无前置** ｜ 英文名 **Gunsmith Mpx Usec**
 
 <a href="quest.md?id=5b47799d86f7746c5d6a5fd8">💬 商人台词 →</a>
+
+`仅限 **USEC**`
 
 **接取条件**
 
@@ -710,9 +716,11 @@ tags:
 
 <h3 id="q28" data-qid="639872fa9b4fb827b200d8e5">枪匠 - P226R<a class="headerlink" href="#q28" title="Permanent link">&para;</a></h3>
 
-**Mechanic** ｜ 需 **Lv0** ｜ **无前置** ｜ 英文名 **Gunsmith P226r**
+**Mechanic** ｜ 需 **Lv0** ｜ **无前置** ｜ 英文名 **Gunsmith P226r Usec**
 
 <a href="quest.md?id=639872fa9b4fb827b200d8e5">💬 商人台词 →</a>
+
+`仅限 **USEC**`
 
 **接取条件**
 
@@ -727,9 +735,11 @@ tags:
 
 <h3 id="q29" data-qid="639872fc93ae507d5858c3a6">枪匠 - Vector 9x19<a class="headerlink" href="#q29" title="Permanent link">&para;</a></h3>
 
-**Mechanic** ｜ 需 **Lv0** ｜ **无前置** ｜ 英文名 **Gunsmith Vector 9x19**
+**Mechanic** ｜ 需 **Lv0** ｜ **无前置** ｜ 英文名 **Gunsmith Vector 9x19 Usec**
 
 <a href="quest.md?id=639872fc93ae507d5858c3a6">💬 商人台词 →</a>
+
+`仅限 **USEC**`
 
 **接取条件**
 
@@ -758,7 +768,7 @@ tags:
 
 - **完成奖励**：经验 **65,000** ｜ **AS“巨浪”MOD.4 9x39 特种突击步枪 默认** ×1 ｜ **卢布** ×400,000
   - 声望：**Mechanic** +1.5
-  - 技能：**武器维护** +4 级
+  - 技能：**WeaponTreatment** +4 级
   - 技能：**TroubleShooting** +4 级
   - 解锁购买：**AS“巨浪”MOD.4 9x39 特种突击步枪 默认（Mechanic LL4）**
 
@@ -889,11 +899,11 @@ tags:
 
 <h3 id="q36" data-qid="6573382e557ff128bf3da536">高效秘诀<a class="headerlink" href="#q36" title="Permanent link">&para;</a></h3>
 
-**Mechanic** ｜ 需 **Lv0** ｜ **无前置** ｜ 英文名 **The Secret to Productivity**
+**Mechanic** ｜ 需 **Lv0** ｜ **无前置** ｜ 英文名 **The Secret to Productivity Usec**
 
 <a href="quest.md?id=6573382e557ff128bf3da536">💬 商人台词 →</a>
 
-`地图：塔科夫街区`
+`地图：塔科夫街区` ｜ `仅限 **USEC**`
 
 **出发前必带**
 
@@ -1192,7 +1202,7 @@ tags:
 
 **要求**
 
-- **技能等级** **专注** ｜ **Lv8** —— 达到指定的专注技能等级
+- **技能等级** **Attention** ｜ **Lv8** —— 达到指定的专注技能等级
 
 - **完成奖励**：经验 **8,600** ｜ **卢布** ×150,000 ｜ **Vortex Razor HD Gen.2 1-6x24 30 毫米步枪瞄准镜** ×1
   - 声望：**Mechanic** +0.01
@@ -1222,9 +1232,11 @@ tags:
 
 <h3 id="q50" data-qid="5ae3270f86f77445ba41d4dd">枪匠 - AKM<a class="headerlink" href="#q50" title="Permanent link">&para;</a></h3>
 
-**Mechanic** ｜ 需 **Lv26** ｜ **无前置** ｜ 英文名 **Gunsmith Akm**
+**Mechanic** ｜ 需 **Lv26** ｜ **无前置** ｜ 英文名 **Gunsmith Akm Bear**
 
 <a href="quest.md?id=5ae3270f86f77445ba41d4dd">💬 商人台词 →</a>
+
+`仅限 **BEAR**`
 
 **接取条件**
 
@@ -1239,9 +1251,11 @@ tags:
 
 <h3 id="q51" data-qid="5ac244eb86f7741356335af1">枪匠 - M4A1<a class="headerlink" href="#q51" title="Permanent link">&para;</a></h3>
 
-**Mechanic** ｜ 需 **Lv26** ｜ **无前置** ｜ 英文名 **Gunsmith M4a1**
+**Mechanic** ｜ 需 **Lv26** ｜ **无前置** ｜ 英文名 **Gunsmith M4a1 Usec**
 
 <a href="quest.md?id=5ac244eb86f7741356335af1">💬 商人台词 →</a>
+
+`仅限 **USEC**`
 
 **接取条件**
 
@@ -1321,9 +1335,11 @@ tags:
 
 <h3 id="q55" data-qid="5ae3280386f7742a41359364">枪匠 - AS VAL<a class="headerlink" href="#q55" title="Permanent link">&para;</a></h3>
 
-**Mechanic** ｜ 需 **Lv29** ｜ **无前置** ｜ 英文名 **Gunsmith As Val**
+**Mechanic** ｜ 需 **Lv29** ｜ **无前置** ｜ 英文名 **Gunsmith As Val Bear**
 
 <a href="quest.md?id=5ae3280386f7742a41359364">💬 商人台词 →</a>
+
+`仅限 **BEAR**`
 
 **接取条件**
 
@@ -1574,18 +1590,18 @@ tags:
 
 **要求**
 
-- **击杀／射击** **击杀** ｜ 目标：任意目标 ｜ **×15** ｜ 限定武器：Accuracy International AXMC .338 LM 栓动式狙击步枪／莫辛-纳甘 7.62x54R 栓动式步枪（步兵型）／莫辛-纳甘 7.62x54R 栓动式步枪（狙击型）／SV-98 7.62x54R 栓动式狙击步枪 —— 使用栓动式步枪一命消灭任意敌对目标
+- **击杀／射击** **击杀** ｜ 目标：任意地点 ｜ **×15** ｜ 限定武器：Accuracy International AXMC .338 LM 栓动式狙击步枪／莫辛-纳甘 7.62x54R 栓动式步枪（步兵型）／莫辛-纳甘 7.62x54R 栓动式步枪（狙击型）／SV-98 7.62x54R 栓动式狙击步枪 —— 使用栓动式步枪一命消灭任意敌对目标
 
 - **完成奖励**：经验 **65,000** ｜ **4.6x30mm FMJ SX 弹药包（40发装）** ×3 ｜ **卢布** ×400,000
   - 声望：**Mechanic** +1.5
   - 技能：**TroubleShooting** +4 级
-  - 技能：**栓动式步枪** +4 级
+  - 技能：**Sniper** +4 级
   - 解锁购买：**4.6x30毫米 FMJ SX（Mechanic LL4）**
 
 **失败**
 
 - **失败条件**：
-  - **撤离** 撤离点状态：行动中阵亡(KIA)／行动中失踪 (MIA)／离开行动 —— 任务进行过程中不得死亡，或以其它状态离开战局（阵亡、擅离、失踪均会导致失败）
+  - **撤离** 撤离点状态：ExpBonusKilled／ExpBonusMissingInAction／ExpBonusLeft
 
 <h3 id="q70" data-qid="60e71d23c1bfa3050473b8e6">致命校准<a class="headerlink" href="#q70" title="Permanent link">&para;</a></h3>
 
@@ -1603,8 +1619,8 @@ tags:
 
 - **完成奖励**：经验 **65,000** ｜ **5.45x39mm 7N40 弹药包（120发装）** ×1 ｜ **「Kiba Arms」 臂带** ×1 ｜ **卢布** ×400,000
   - 声望：**Mechanic** +1.5
-  - 技能：**武器维护** +4 级
-  - 技能：**智力** +2 级
+  - 技能：**WeaponTreatment** +4 级
+  - 技能：**Intellect** +2 级
   - 解锁购买：**5.45x39毫米 7N40（Prapor LL4）**
 
 <h3 id="q71" data-qid="6942b44f891369fc790e385a">轻重缓急<a class="headerlink" href="#q71" title="Permanent link">&para;</a></h3>
@@ -1624,7 +1640,7 @@ tags:
 
 - **完成奖励**：经验 **65,000** ｜ **防弹插板箱** ×1 ｜ **卢布** ×400,000
   - 声望：**Mechanic** +1.5
-  - 技能：**智力** +4 级
+  - 技能：**Intellect** +4 级
   - 解锁购买：**防弹插板箱（Mechanic LL2）**
 
 <h3 id="q72" data-qid="684009026ceedc792c09b2a7">同好俱乐部<a class="headerlink" href="#q72" title="Permanent link">&para;</a></h3>
@@ -1656,7 +1672,7 @@ tags:
 - **放置任务物品** **AK-50 枪管** —— 在海关指定位置藏匿 AK-50 枪管
 - **放置任务物品** **AK-50 防尘盖** —— 在海关指定位置藏匿 AK-50 防尘盖
 
-- **完成奖励**：经验 **65,000** ｜ **TheAKGuy AK-50 .50 BMG 反器材步枪 默认** ×1 ｜ **M82A1 .50 BMG 10发弹匣** ×2 ｜ **.50 BMG M33** ×18
+- **完成奖励**：经验 **65,000** ｜ **TheAKGuy AK-50 .50 BMG 反器材步枪 默认** ×1 ｜ **M82A1 .50 BMG 10发弹匣** ×2 ｜ **.50 BMG M33** ×50
   - 解锁购买：**AK-50 .50 BMG 膛口制退器（Mechanic LL4）**／**AK-50 M-LOK 护木与导气管组合（Mechanic LL4）**／**AK-50 防尘盖（Mechanic LL4）**／**24 英寸 AK-50 .50 BMG 枪管（Mechanic LL4）**
 - **接取即得**：解锁 **TheAKGuy AK-50 .50 BMG 反器材步枪（工作站 Lv3）**
 
@@ -1666,6 +1682,6 @@ tags:
 
 ---
 
-**最后更新**: 2026年10月<br>
+**最后更新**: 2026年12月<br>
 **贡献者**: GTX950L<br>
 **License**: CC BY-NC-SA 4.0

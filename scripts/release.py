@@ -243,7 +243,7 @@ def main() -> int:
     #    早就在做这件事，这里复用它的实现而不是另写一份正则。
     body_for_notes = strip_relative_links(body)
     notes = (
-        f"内容基线：本站以 **2026 年 10 月 / 1.2.0.0（第一赛季 KORD BREACH）** 的公开信息为准。\n"
+        f"内容基线：本站以 **2026 年 12 月 / 1.3.5.1（第一赛季 KORD BREACH）** 的公开信息为准。\n"
         f"引用前请先读 [数据口径与引用说明](https://gtx950l.github.io/tarkov-encyclopedia/docs/citation/)。\n\n"
         f"---\n\n{body_for_notes}\n"
     )

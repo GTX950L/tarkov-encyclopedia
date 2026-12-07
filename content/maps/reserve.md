@@ -7,7 +7,7 @@ tags:
 ---
 # 储备站 · 交互地图
 
-> 版本基线：2026 年 10 月 ｜ 1.2.0.0（第一赛季 KORD BREACH） ｜ 底图来源：社区开源项目 the-hideout/tarkov-dev-svg-maps（作者 Shebuka，[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh)，与本站正文同许可）
+> 版本基线：2026 年 12 月 ｜ 1.3.5.1（第一赛季 KORD BREACH） ｜ 底图来源：社区开源项目 the-hideout/tarkov-dev-svg-maps（作者 Shebuka，[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh)，与本站正文同许可）
 
 <a id="top"></a>
 
@@ -22,7 +22,7 @@ tags:
 | 地名锚点 | 27 |
 | 任务目标区域 | 47 |
 | 涉及任务 | 21 |
-| 提及任务（无坐标） | 39 |
+| 提及任务（无坐标） | 43 |
 | 撤离点 | 11 |
 | 转场点 | 3 |
 | 上锁位置 | 34 |
@@ -58,15 +58,17 @@ tags:
 | [Ragman](../quests/ragman.md) | 雪中送炭 | 标记 | 2 | 在储备站使用MS2000指示器标记第一组油罐 |
 | [Skier](../quests/skier.md) | 安全通道 | 击杀／射击 | 1 | 在储备站地下仓库内消灭 Scav |
 
-## 🧭 提到本图、但画不出位置（39 个）
+## 🧭 提到本图、但画不出位置（43 个）
 
 > 这些任务的任务级地图或目标文字提到本图，但上游**没有给出可画的坐标区**。所以它们不在上面的地图上，也不该被当成「漏抓」—— **位置没有就是没有，不编。**点商人名进对应页看完整任务明细。
 
 | 商人 | 任务 | 目标里怎么提到 |
 |------|------|----------------|
 | [BTR 司机](../quests/btr-driver.md) | 必然回应 | 在储备站击杀Scav |
+| [Fence](../quests/fence.md) | 小本生意 - 2 | 消灭任意 Scav 阵营 Boss 的保镖，但不击杀 Boss 本人 |
 | [Jaeger](../quests/jaeger.md) | 塔科夫神射手 - 1 | 使用栓动式步枪在 40 米开外通过机械瞄具击杀 Scav |
 | [Jaeger](../quests/jaeger.md) | 屠宰场 | 在储备站使用近战武器消灭 Scav |
+| [Jaeger](../quests/jaeger.md) | 猎人之路 - 无情杀手 | 找到并消灭Glukhar |
 | [Jaeger](../quests/jaeger.md) | 猎人之路 - 杀戮森林 | 在塔科夫街区、储备站、灯塔或海岸线消灭 Scav |
 | [Jaeger](../quests/jaeger.md) | 猎人之路 - 蒸发密令 - 1 | 找到并消灭Glukhar |
 | [Jaeger](../quests/jaeger.md) | 猎人之路 - 解放 | 击杀掠夺者 |
@@ -74,6 +76,7 @@ tags:
 | [Jaeger](../quests/jaeger.md) | 生存者之路 - Zhivchik | 获得“脱水”状态，并维持状态生效 5 分钟时间（工厂除外） |
 | [Jaeger](../quests/jaeger.md) | 生存者之路 - 受伤的野兽 | 在疼痛状态下消灭 Scav |
 | [Lightkeeper](../quests/lightkeeper.md) | 外部订单 | 在储备站的机电仓库找到并获取电子干扰器 |
+| [Lightkeeper](../quests/lightkeeper.md) | 大显身手 | 从 200 米外消灭狙击 Scav |
 | [Lightkeeper](../quests/lightkeeper.md) | 简单副业 | 在储备站军医院楼顶找到并获取 Lightkeeper 的货箱 |
 | [Mechanic](../quests/mechanic.md) | 天神射手 | 在森林或储备站使用栓动式步枪爆头击杀 PMC 行动人员 |
 | [Mechanic](../quests/mechanic.md) | 物尽其用 | 在储备站取得MBT综合导航模块 |
@@ -97,6 +100,7 @@ tags:
 | [Prapor](../quests/prapor.md) | 透透气 | 在海岸线、灯塔或储备站使用带有 EKP-1S-03 瞄具的 RPDN 机枪消灭任意目标 |
 | [Ragman](../quests/ragman.md) | 人靠衣装 - 1 | 击杀掠夺者 |
 | [Ragman](../quests/ragman.md) | 人靠衣装 - 1 | 击杀掠夺者 |
+| [Ragman](../quests/ragman.md) | 实战考验 | 穿戴任意款式的 Goon 版胸挂找到并消灭除 Goon 小队、Wedge 与 Partisan 外的任意 Boss |
 | [Ragman](../quests/ragman.md) | 新起点 | 消灭 Scav |
 | [Ref（竞技场裁判）](../quests/ref.md) | 平衡之力 - 1（PVP） | 在任意地图使用 Steyr AUG 消灭 Scav |
 | [Skier](../quests/skier.md) | 大音希声 | 在储备站、灯塔、中心区或实验室使用消音 12 铅径霰弹枪消灭任意敌对目标 |

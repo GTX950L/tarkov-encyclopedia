@@ -1,5 +1,5 @@
 {
- "fetched": "2026-11-03",
+ "fetched": "2026-12-07",
  "source": "items_full.json（ItemPropertiesAmmo）＋ recipes.json",
  "note": "pen 为穿深；档位 N ⇒ 穿深 ≥ (N−1)×10（与 entries/ammo.md 同口径）。",
  "ammo": {
@@ -24,7 +24,7 @@
      {
       "t": "Peacekeeper",
       "lv": 3,
-      "p": 337,
+      "p": 338,
       "task": false
      }
     ],
@@ -1216,7 +1216,7 @@
      {
       "t": "Prapor",
       "lv": 4,
-      "p": 1877,
+      "p": 3538,
       "task": true
      }
     ],
@@ -1263,7 +1263,7 @@
      {
       "t": "Peacekeeper",
       "lv": 1,
-      "p": 104,
+      "p": 105,
       "task": false
      }
     ],
@@ -1354,7 +1354,7 @@
      {
       "t": "Peacekeeper",
       "lv": 4,
-      "p": 1152,
+      "p": 2944,
       "task": true
      }
     ],
@@ -1625,7 +1625,7 @@
      {
       "t": "Peacekeeper",
       "lv": 4,
-      "p": 1033,
+      "p": 1038,
       "task": false
      }
     ],
@@ -1676,7 +1676,7 @@
      {
       "t": "Peacekeeper",
       "lv": 1,
-      "p": 168,
+      "p": 169,
       "task": false
      }
     ],
@@ -1705,7 +1705,7 @@
      {
       "t": "Peacekeeper",
       "lv": 2,
-      "p": 158,
+      "p": 159,
       "task": false
      }
     ],
@@ -2038,7 +2038,7 @@
      {
       "t": "Mechanic",
       "lv": 4,
-      "p": 718,
+      "p": 1082,
       "task": true
      }
     ],
@@ -2353,7 +2353,7 @@
      {
       "t": "Peacekeeper",
       "lv": 3,
-      "p": 393,
+      "p": 725,
       "task": false
      }
     ],
@@ -2486,7 +2486,7 @@
      {
       "t": "Peacekeeper",
       "lv": 4,
-      "p": 1117,
+      "p": 1122,
       "task": false
      }
     ],
@@ -2526,7 +2526,7 @@
      {
       "t": "Peacekeeper",
       "lv": 3,
-      "p": 579,
+      "p": 581,
       "task": false
      }
     ],
@@ -2560,7 +2560,7 @@
      {
       "t": "Peacekeeper",
       "lv": 2,
-      "p": 505,
+      "p": 507,
       "task": false
      }
     ],
@@ -2618,7 +2618,7 @@
      {
       "t": "Peacekeeper",
       "lv": 2,
-      "p": 281,
+      "p": 282,
       "task": false
      }
     ],
@@ -3383,7 +3383,7 @@
      {
       "t": "Jaeger",
       "lv": 3,
-      "p": 315,
+      "p": 633,
       "task": false
      }
     ],
@@ -3481,7 +3481,7 @@
      {
       "t": "Peacekeeper",
       "lv": 1,
-      "p": 175,
+      "p": 176,
       "task": false
      }
     ],
@@ -3725,7 +3725,7 @@
      {
       "t": "Peacekeeper",
       "lv": 3,
-      "p": 52322,
+      "p": 52544,
       "task": true
      }
     ],
@@ -3776,7 +3776,7 @@
      {
       "t": "Peacekeeper",
       "lv": 4,
-      "p": 1627,
+      "p": 1634,
       "task": false
      }
     ],
@@ -3816,7 +3816,7 @@
      {
       "t": "Peacekeeper",
       "lv": 1,
-      "p": 99,
+      "p": 100,
       "task": false
      }
     ],
@@ -3845,7 +3845,7 @@
      {
       "t": "Prapor",
       "lv": 4,
-      "p": 1251,
+      "p": 1725,
       "task": false
      }
     ],
@@ -3874,7 +3874,7 @@
      {
       "t": "Peacekeeper",
       "lv": 4,
-      "p": 561,
+      "p": 563,
       "task": false
      }
     ],
@@ -3903,7 +3903,7 @@
      {
       "t": "Peacekeeper",
       "lv": 2,
-      "p": 281,
+      "p": 282,
       "task": false
      }
     ],
@@ -4135,7 +4135,7 @@
      {
       "t": "Jaeger",
       "lv": 3,
-      "p": 1088,
+      "p": 1511,
       "task": false
      }
     ],
@@ -4268,7 +4268,7 @@
      {
       "t": "Prapor",
       "lv": 4,
-      "p": 1224,
+      "p": 1424,
       "task": true
      }
     ],
@@ -4780,7 +4780,7 @@
      {
       "t": "Peacekeeper",
       "lv": 1,
-      "p": 224,
+      "p": 225,
       "task": false
      }
     ],
@@ -4809,7 +4809,7 @@
      {
       "t": "Peacekeeper",
       "lv": 4,
-      "p": 1541,
+      "p": 2170,
       "task": false
      }
     ],
@@ -4970,7 +4970,7 @@
      {
       "t": "Peacekeeper",
       "lv": 4,
-      "p": 3569,
+      "p": 3584,
       "task": true
      }
     ],
@@ -4999,7 +4999,7 @@
      {
       "t": "Peacekeeper",
       "lv": 3,
-      "p": 988,
+      "p": 992,
       "task": false
      }
     ],
@@ -5034,7 +5034,7 @@
      {
       "t": "Prapor",
       "lv": 4,
-      "p": 544,
+      "p": 872,
       "task": false
      }
     ],
@@ -5063,7 +5063,7 @@
      {
       "t": "Prapor",
       "lv": 3,
-      "p": 372,
+      "p": 500,
       "task": false
      }
     ],
@@ -5234,7 +5234,7 @@
      {
       "t": "Mechanic",
       "lv": 3,
-      "p": 1030,
+      "p": 1309,
       "task": false
      }
     ],
@@ -5485,7 +5485,7 @@
      {
       "t": "Peacekeeper",
       "lv": 4,
-      "p": 3551,
+      "p": 3566,
       "task": false
      }
     ],
@@ -5514,7 +5514,7 @@
      {
       "t": "Peacekeeper",
       "lv": 4,
-      "p": 3924,
+      "p": 3941,
       "task": false
      }
     ],
@@ -5543,7 +5543,7 @@
      {
       "t": "Peacekeeper",
       "lv": 4,
-      "p": 5046,
+      "p": 5067,
       "task": false
      }
     ],

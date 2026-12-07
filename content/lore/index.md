@@ -3,7 +3,7 @@ description: "战区纪事：塔科夫的地图不缺攻略，缺的是解释：
 ---
 # 战区纪事 (Field Notes)
 
-> 版本基线：2026 年 10 月 ｜ 1.2.0.0（第一赛季 KORD BREACH）｜ 数据来源：任务台词（三级·玩家维基转录）、物品描述（二级·json.tarkov.dev）
+> 版本基线：2026 年 12 月 ｜ 1.3.5.1（第一赛季 KORD BREACH）｜ 数据来源：任务台词（三级·玩家维基转录）、物品描述（二级·json.tarkov.dev）
 > 这一栏的内容随任务与物品文本变动，引用时请附「截至 2026 年 10 月」。
 
 <a id="top"></a>
@@ -101,7 +101,7 @@ description: "战区纪事：塔科夫的地图不缺攻略，缺的是解释：
 - [世界观与阵营背景](../entries/worldview.md) — 泰拉集团、USEC 与 BEAR、封锁的来龙去脉
 - [剧情章节与主线任务](../entries/story-chapters.md) — 十章主线与四个结局
 - [商人群像](../entries/trader-profiles.md) — 八本账、他们之间的关系网
-- [任务图鉴](../quests/index.md) — 503 个任务的要求、奖励与门槛
+- [任务图鉴](../quests/index.md) — 506 个任务的要求、奖励与门槛
 - [交互地图](../maps/index.md) — 13 张图的点位与图层
 - [数据口径与引用说明](../docs/citation.md) — 本站三档口径与引用规则
 

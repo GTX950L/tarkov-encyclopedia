@@ -9,7 +9,7 @@ tags:
 
 <div class="tk-ver" data-search-exclude markdown>
 
-> 版本基线：2026 年 10 月 ｜ 1.2.0.0（第一赛季 KORD BREACH）｜ 数据来源：官方补丁说明（一级）、英文 EFT Wiki 与 tarkov.dev（二级）  
+> 版本基线：2026 年 12 月 ｜ 1.3.5.1（第一赛季 KORD BREACH）｜ 数据来源：官方补丁说明（一级）、英文 EFT Wiki 与 tarkov.dev（二级）  
 > 本页数值随版本调整，引用时请附加「以当前版本为准」。
 
 </div>
@@ -29,7 +29,7 @@ tags:
 |------|------|
 | **类型** | 人物与动机（经济系统的「人」的一面） |
 | **覆盖对象** | 八位常规商人，外加 BTR 司机 / Lightkeeper / Ref 三位非常规角色 |
-| **证据来源** | 游戏内任务台词（`quest_dialogue.json`，464 个任务带台词）、任务设计（`quests.json`，503 个任务）、站内既有口径（[商人系统](traders.md)、[商人任务线图鉴](trader-questlines.md)） |
+| **证据来源** | 游戏内任务台词（`quest_dialogue.json`，464 个任务带台词）、任务设计（`quests.json`，506 个任务）、站内既有口径（[商人系统](traders.md)、[商人任务线图鉴](trader-questlines.md)） |
 | **读法** | 每人五问：一句话画像 → 他怎么说话 → 他让你干什么 → 货架上是什么人 → 他到底要什么 |
 
 </div>

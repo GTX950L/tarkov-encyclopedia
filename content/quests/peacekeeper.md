@@ -1,5 +1,5 @@
 ---
-description: "Peacekeeper 的任务：51 个任务、Lv0–Lv37，按等级门槛排序，含要求、奖励、前置与钥匙"  # 自动生成
+description: "Peacekeeper 的任务：52 个任务、Lv0–Lv37，按等级门槛排序，含要求、奖励、前置与钥匙"  # 自动生成
 tags:
   - 任务
   - 商人
@@ -7,7 +7,7 @@ tags:
 
 # Peacekeeper 的任务 (Quest Catalog)
 
-> 版本基线：2026 年 10 月 ｜ 1.2.0.0（第一赛季 KORD BREACH） ｜ 数据来源：tarkov.dev（二级）
+> 版本基线：2026 年 12 月 ｜ 1.3.5.1（第一赛季 KORD BREACH） ｜ 数据来源：tarkov.dev（二级）
 > 本页数值随版本调整，引用时请附加「以当前版本为准」。
 
 <a id="top"></a>
@@ -16,7 +16,7 @@ tags:
 
 | 项目 | 信息 |
 |------|------|
-| **任务数** | 51 |
+| **任务数** | 52 |
 | **等级跨度** | Lv0–Lv37 |
 | **排序** | 按**等级门槛升序**，同级按任务名 |
 | **分档** | 每 10 级一档（Lv0–9 …），与[总览](index.md)「按等级门槛」同口径 |
@@ -24,15 +24,15 @@ tags:
 | **🎯 这个人是谁** | 本页只写**他给什么任务**。他原来是谁、在卖什么、和谁有过节 → [人物与组织](../entries/characters.md)（商人 11 / Boss 15 / 剧情人物 18 / 组织 14）｜ [商人群像](../entries/trader-profiles.md)（逐个的立场、要价与彼此关系） |
 | **📖 剧情里的角色** | 十章剧情任务线里**没有他主导的章节**——他的任务全在常规线上。这不是漏写，章节与商人的分工见[剧情章节与主线任务](../entries/story-chapters.md) |
 | **💬 商人台词** | **每个任务都有** —— 点明细块里的「💬 商人台词 →」，看商人接取时说的话与任务完成对话，另外还能顺着**前置／后续任务**（可点击）走任务链 |
-| **数据口径** | 官方任务数据（二级），**持久 PvP**，2026-10-17 抓取；**不含坐标**，字段判读见[任务图鉴总览](index.md)；台词为**三级来源**（玩家维基），见[任务详情](quest.md) 的口径表 |
+| **数据口径** | 官方任务数据（二级），**持久 PvP**，2026-12-07 抓取；**不含坐标**，字段判读见[任务图鉴总览](index.md)；台词为**三级来源**（玩家维基），见[任务详情](quest.md) 的口径表 |
 
 ---
 
-## 🔎 任务索引 ｜ 51 项
+## 🔎 任务索引 ｜ 52 项
 
 点任务名跳到下方明细。**每个明细块里都有「💬 商人台词 →」**，点开是该任务的完整页面（商人台词 · 前置与后续 · 目标 · 奖励 · 出发前必带）。**标记列只列影响出发前准备的项**——`必须战局内找到`（跳蚤市场买的不算数）、**`需自备物品`**（要**从仓库带进图**再放置／标记／使用，漏带＝白跑一趟）、`需钥匙`、`Kappa`／`Lightkeeper`（算不算那两条主线）、`仅 BEAR/USEC`、`威望`（需先转生）、`前置 ×N`（N ≥ 3 时才标）、`可重接`、`接取延迟`（先接上再去做别的，别白等）、`有失败条件`（动手前先读失败条件）、`端点重复条目`（数据源里有另一条同 id 不同、**内容完全相同**的记录，**不是你看错**）。
 
-<details markdown="1"><summary>📋 任务索引表（51 项）—— 点开浏览，点任务名跳到下方明细</summary>
+<details markdown="1"><summary>📋 任务索引表（52 项）—— 点开浏览，点任务名跳到下方明细</summary>
 
 | # | 任务 | 门槛 | 地图 | 标记 |
 |---|------|------|------|------|
@@ -66,35 +66,36 @@ tags:
 | 28 | <a href="#q28">维和任务</a> | Lv0 | — | — |
 | 29 | <a href="#q29">铁鸟坠落</a> | Lv0 | 森林 | — |
 | 30 | <a href="#q30">鹰眼</a> | Lv0 | 海岸线 | — |
-| 31 | <a href="#q31">单程票</a> | Lv8 | 工厂 | — |
-| 32 | <a href="#q32">渔具</a> | Lv8 | 海岸线 | **需自备物品** |
-| 33 | <a href="#q33">湿活 - 1</a> | Lv8 | 海岸线 | — |
-| 34 | <a href="#q34">湿活 - 2</a> | Lv8 | 海岸线 | **需自备物品** |
-| 35 | <a href="#q35">邪教</a> | Lv8 | 海岸线 | — |
-| 36 | <a href="#q36">疗养之旅 - 2</a> | Lv12 | 海岸线 | **需自备物品** |
-| 37 | <a href="#q37">疗养之旅 - 6</a> | Lv12 | — | — |
-| 38 | <a href="#q38">定向追踪</a> | Lv19 | 海岸线 | — |
-| 39 | <a href="#q39">无中生有 - 储备站</a> | Lv19 | 储备站 | **需自备物品** · 需钥匙 |
-| 40 | <a href="#q40">无中生有 - 灯塔</a> | Lv19 | 灯塔 | **需自备物品** |
-| 41 | <a href="#q41">湿活 - 3</a> | Lv19 | 海岸线 | **需自备物品** |
-| 42 | <a href="#q42">湿活 - 4</a> | Lv19 | 海岸线 | — |
-| 43 | <a href="#q43">演示原型</a> | Lv19 | 储备站 | — |
-| 44 | <a href="#q44">神秘货物 - 3</a> | Lv19 | 海岸线 | — |
-| 45 | <a href="#q45">机密情报</a> | Lv26 | 迷宫 | **需自备物品** |
-| 46 | <a href="#q46">向导</a> | Lv32 | — | 可重接 · 有失败条件 |
-| 47 | <a href="#q47">导师</a> | Lv37 | — | — |
-| 48 | <a href="#q48">最烂的差事</a> | Lv37 | — | — |
-| 49 | <a href="#q49">样品</a> | Lv37 | — | **必须战局内找到** |
-| 50 | <a href="#q50">湿活 - 5</a> | Lv37 | 海岸线 | 需钥匙 |
-| 51 | <a href="#q51">湿活 - 6</a> | Lv37 | — | — |
+| 31 | <a href="#q31">顺利搬迁</a> | Lv7 | 灯塔 | **需自备物品** |
+| 32 | <a href="#q32">单程票</a> | Lv8 | 工厂 | — |
+| 33 | <a href="#q33">渔具</a> | Lv8 | 海岸线 | **需自备物品** |
+| 34 | <a href="#q34">湿活 - 1</a> | Lv8 | 海岸线 | — |
+| 35 | <a href="#q35">湿活 - 2</a> | Lv8 | 海岸线 | **需自备物品** |
+| 36 | <a href="#q36">邪教</a> | Lv8 | 海岸线 | — |
+| 37 | <a href="#q37">疗养之旅 - 2</a> | Lv12 | 海岸线 | **需自备物品** |
+| 38 | <a href="#q38">疗养之旅 - 6</a> | Lv12 | — | — |
+| 39 | <a href="#q39">定向追踪</a> | Lv19 | 海岸线 | — |
+| 40 | <a href="#q40">无中生有 - 储备站</a> | Lv19 | 储备站 | **需自备物品** · 需钥匙 |
+| 41 | <a href="#q41">无中生有 - 灯塔</a> | Lv19 | 灯塔 | **需自备物品** |
+| 42 | <a href="#q42">湿活 - 3</a> | Lv19 | 海岸线 | **需自备物品** |
+| 43 | <a href="#q43">湿活 - 4</a> | Lv19 | 海岸线 | — |
+| 44 | <a href="#q44">演示原型</a> | Lv19 | 储备站 | — |
+| 45 | <a href="#q45">神秘货物 - 3</a> | Lv19 | 海岸线 | — |
+| 46 | <a href="#q46">机密情报</a> | Lv26 | 迷宫 | **需自备物品** |
+| 47 | <a href="#q47">向导</a> | Lv32 | — | 可重接 · 有失败条件 |
+| 48 | <a href="#q48">导师</a> | Lv37 | — | — |
+| 49 | <a href="#q49">最烂的差事</a> | Lv37 | — | — |
+| 50 | <a href="#q50">样品</a> | Lv37 | — | **必须战局内找到** |
+| 51 | <a href="#q51">湿活 - 5</a> | Lv37 | 海岸线 | 需钥匙 |
+| 52 | <a href="#q52">湿活 - 6</a> | Lv37 | — | — |
 
 </details>
 
-> 📖 本页共 51 个任务，按等级分 **4 档**，档位分隔在索引表下方。要**按地图或商人横向找**，回[总览](index.md)。
+> 📖 本页共 52 个任务，按等级分 **4 档**，档位分隔在索引表下方。要**按地图或商人横向找**，回[总览](index.md)。
 
 ---
 
-## Lv0–9 ｜ 35 个任务
+## Lv0–9 ｜ 36 个任务
 
 <h3 id="q01" data-qid="5edac63b930f5454f51e128b">TerraGroup 雇员<a class="headerlink" href="#q01" title="Permanent link">&para;</a></h3>
 
@@ -123,8 +124,8 @@ tags:
 
 - **完成奖励**：经验 **65,000** ｜ **美元** ×2,750 ｜ **Mesa Tactical Crosshair Hydraulic 缓冲管** ×1 ｜ **Magpul ACS AR-15 卡宾枪托 (黑色)** ×1 ｜ **Magpul ACS AR-15 卡宾枪托 (FDE)** ×1
   - 声望：**Peacekeeper** +1.5
-  - 技能：**冲锋枪** +4 级
-  - 技能：**抗压** +2 级
+  - 技能：**SMG** +4 级
+  - 技能：**StressResistance** +2 级
   - 解锁购买：**Mesa Tactical Crosshair Hydraulic 缓冲管（Peacekeeper LL4）**／**Magpul ACS AR-15 卡宾枪托 (FDE)（Peacekeeper LL4）**／**Magpul ACS AR-15 卡宾枪托 (黑色)（Peacekeeper LL4）**
 
 <h3 id="q02" data-qid="5a0449d586f77474e66227b7">主钥匙<a class="headerlink" href="#q02" title="Permanent link">&para;</a></h3>
@@ -162,7 +163,7 @@ tags:
 
 **要求**
 
-- **击杀／射击** **击杀** ｜ 目标：任意目标 ｜ **×10** —— 在灯塔度假村区域消灭任意敌对目标
+- **击杀／射击** **击杀** ｜ 目标：任意地点 ｜ **×10** —— 在灯塔度假村区域消灭任意敌对目标
 - **交物品** **地形调查地图**／**情报文件夹**／**TerraGroup 「蓝色文件夹」 材料** ｜ **×5** ｜ **必须战局内找到** —— 上交战局中找到的物品：地形调查地图、情报文件夹，或 TerraGroup 蓝色文件夹
 
 - **完成奖励**：经验 **28,000** ｜ **美元** ×1,900
@@ -311,8 +312,8 @@ tags:
 
 - **完成奖励**：经验 **65,000** ｜ **美元** ×2,750 ｜ **AFAK单兵急救包** ×4 ｜ **CENS ProFlex DX5 战术耳塞** ×1
   - 声望：**Peacekeeper** +1.5
-  - 技能：**瞄准训练** +2 级
-  - 技能：**冲锋枪** +4 级
+  - 技能：**AimDrills** +2 级
+  - 技能：**SMG** +4 级
   - 解锁购买：**AFAK单兵急救包（Peacekeeper LL4）**／**SAPI III+ 级防弹插板（Peacekeeper LL4）**／**CENS ProFlex DX5 战术耳塞（Peacekeeper LL4）**
 
 <h3 id="q10" data-qid="69ce1f84ebbdbf36a200627c">和平原子<a class="headerlink" href="#q10" title="Permanent link">&para;</a></h3>
@@ -346,12 +347,12 @@ tags:
 
 **要求**
 
-- **击杀／射击** **击杀** ｜ 目标：任意目标 ｜ **×40** ｜ 部位：头部／胸部／腹部／左臂／右臂／左腿／右腿 ｜ **时间窗 21–6 时** —— 21:00-06:00 期间在塔科夫街区、灯塔、储备站、中心区或海岸线消灭任意敌对目标
+- **击杀／射击** **击杀** ｜ 目标：任意地点 ｜ **×40** ｜ 部位：头部／胸部／腹部／左臂／右臂／左腿／右腿 ｜ **时间窗 21–6 时** —— 21:00-06:00 期间在塔科夫街区、灯塔、储备站、中心区或海岸线消灭任意敌对目标
 
 - **完成奖励**：经验 **65,000** ｜ **美元** ×2,750 ｜ **AFAK单兵急救包** ×4 ｜ **CENS ProFlex DX5 战术耳塞** ×1
   - 声望：**Peacekeeper** +1.5
-  - 技能：**瞄准训练** +2 级
-  - 技能：**冲锋枪** +4 级
+  - 技能：**AimDrills** +2 级
+  - 技能：**SMG** +4 级
   - 解锁购买：**AFAK单兵急救包（Peacekeeper LL4）**／**SAPI III+ 级防弹插板（Peacekeeper LL4）**／**CENS ProFlex DX5 战术耳塞（Peacekeeper LL4）**
 
 <h3 id="q12" data-qid="6a5c1578f2689567c30eb0f3">徒步旅行<a class="headerlink" href="#q12" title="Permanent link">&para;</a></h3>
@@ -421,8 +422,8 @@ tags:
 
 - **完成奖励**：经验 **65,000** ｜ **美元** ×2,750 ｜ **Crye Precision AirFrame 头盔（黄褐色）** ×1
   - 声望：**Peacekeeper** +1.5
-  - 技能：**手枪** +4 级
-  - 技能：**左轮手枪** +4 级
+  - 技能：**Pistol** +4 级
+  - 技能：**Revolver** +4 级
   - 解锁购买：**Crye Precision AirFrame 头盔（黄褐色）（Peacekeeper LL4）**
 
 <h3 id="q15" data-qid="66aa58245ab22944110db6e9">新路线，新机遇<a class="headerlink" href="#q15" title="Permanent link">&para;</a></h3>
@@ -492,7 +493,7 @@ tags:
 **要求**
 
 - **标记** **MS2000指示器** —— 在灯塔的海边找到TerraGroup的货物
-- **击杀／射击** **击杀** ｜ 目标：任意目标 ｜ **×10** ｜ 限定武器：M203 40毫米下挂式榴弹发射器 —— 在灯塔或储备站使用 M203 榴弹发射器消灭任意敌对目标
+- **击杀／射击** **击杀** ｜ 目标：任意地点 ｜ **×10** ｜ 限定武器：M203 40毫米下挂式榴弹发射器 —— 在灯塔或储备站使用 M203 榴弹发射器消灭任意敌对目标
 
 - **完成奖励**：经验 **28,000** ｜ **美元** ×1,900 ｜ **供电单元** ×4
   - 声望：**Peacekeeper** +0.75
@@ -605,8 +606,8 @@ tags:
 
 - **完成奖励**：经验 **65,000** ｜ **美元** ×2,750
   - 声望：**Peacekeeper** +1.5
-  - 技能：**手枪** +4 级
-  - 技能：**左轮手枪** +4 级
+  - 技能：**Pistol** +4 级
+  - 技能：**Revolver** +4 级
   - 解锁购买：**THICC 物品箱（Peacekeeper LL4）**
   - 解锁制作：**5.56x45毫米 M855A1 ×90（工作站 Lv3）**
 
@@ -703,7 +704,7 @@ tags:
 
 **要求**
 
-- **击杀／射击** **击杀** ｜ 目标：任意目标 ｜ **×15** ｜ 部位：头部 ｜ 限定武器：MTs-255-12 12铅径转轮霰弹枪／Benelli M3 Super 90 12铅径双模式霰弹枪／MP-133 12 铅径泵动式霰弹枪／MP-153 12铅径半自动霰弹枪 —— 在塔科夫街区使用 12 号霰弹枪爆头击杀任意敌对目标
+- **击杀／射击** **击杀** ｜ 目标：任意地点 ｜ **×15** ｜ 部位：头部 ｜ 限定武器：MTs-255-12 12铅径转轮霰弹枪／Benelli M3 Super 90 12铅径双模式霰弹枪／MP-133 12 铅径泵动式霰弹枪／MP-153 12铅径半自动霰弹枪 —— 在塔科夫街区使用 12 号霰弹枪爆头击杀任意敌对目标
 
 - **完成奖励**：经验 **10,000** ｜ **美元** ×1,100
   - 声望：**Peacekeeper** +0.25
@@ -756,7 +757,7 @@ tags:
 
 - **完成奖励**：经验 **65,000** ｜ **沙漠科技 MDR 7.62x51 突击步枪 默认** ×1 ｜ **美元** ×2,750
   - 声望：**Peacekeeper** +1.5
-  - 技能：**瞄准训练** +2 级
+  - 技能：**AimDrills** +2 级
   - 解锁购买：**沙漠科技 MDR 7.62x51 突击步枪 默认（Peacekeeper LL4）**／**Cult Locust防弹插板（Skier LL4）**
 - **接取即得**：**UNTAR头盔** ×1 ｜ **MF-UNTAR防弹背心** ×1 ｜ **柯尔特 M4A1 5.56x45 卡宾枪 KAC RIS** ×1 ｜ **Magpul PMAG 30 GEN M3 5.56x45 STANAG 30发弹匣** ×3
 
@@ -806,7 +807,33 @@ tags:
 - **完成奖励**：经验 **10,000** ｜ **美元** ×1,100
   - 声望：**Peacekeeper** +0.25
 
-<h3 id="q31" data-qid="5a03153686f77442d90e2171">单程票<a class="headerlink" href="#q31" title="Permanent link">&para;</a></h3>
+<h3 id="q31" data-qid="6a764462e432ba0a190a7fe9">顺利搬迁<a class="headerlink" href="#q31" title="Permanent link">&para;</a></h3>
+
+**Peacekeeper** ｜ 需 **Lv7** ｜ 前置 **1** 个 ｜ 英文名 **Ease the Move**
+
+<a href="quest.md?id=6a764462e432ba0a190a7fe9">💬 商人台词 →</a>
+
+`地图：灯塔`
+
+**出发前必带**
+
+- **物品**：**MS2000指示器**（地图：灯塔）
+
+> 📐 **这一栏是「带什么」，[下面的「要求」是「做什么」** ——两栏分开是因为它们回答的是不同的问题。判定口径：目标类型为 `放置 / 标记 / 使用` 的才进这一栏，来源 `scripts/data/quests_carrier.json`（由 `scripts/gen_quest_carrier.py` 生成）。
+
+**接取条件**
+
+- **前置任务**：**圈地行动**（Skier）
+
+**要求**
+
+- **标记** **MS2000指示器**／**MS2000指示器** —— 在废弃岛屿村落用 MS2000 指示器标记第一处 Rogue 藏匿点
+- **标记** **MS2000指示器**／**MS2000指示器** —— 在废弃岛屿村落用 MS2000 指示器标记第二处 Rogue 藏匿点
+- **标记** **MS2000指示器**／**MS2000指示器** —— 在灯塔的岩洞用 MS2000 指示器标记 Rogue 藏匿点
+
+- **完成奖励**：经验 **20,000** ｜ **美元** ×2,000 ｜ **SIG MCX SPEAR 6.8x51突击步枪** ×1 ｜ **Lancer L7AWM 7.62x51 AR-10 20发弹匣** ×3 ｜ **6.8x51mm SIG FMJ 弹药包（20发装）** ×3
+
+<h3 id="q32" data-qid="5a03153686f77442d90e2171">单程票<a class="headerlink" href="#q32" title="Permanent link">&para;</a></h3>
 
 **Peacekeeper** ｜ 需 **Lv8** ｜ **无前置** ｜ 英文名 **One Way Ticket**
 
@@ -820,12 +847,12 @@ tags:
 
 **要求**
 
-- **击杀／射击** **击杀** ｜ 目标：任意目标 ｜ **×15** ｜ 部位：头部 ｜ 限定武器：Steyr AUG A1 5.56x45突击步枪／Steyr AUG A3 5.56x45突击步枪／Steyr AUG A3 5.56x45 突击步枪（黑色） —— 在工厂使用 AUG 爆头消灭任意敌对目标
+- **击杀／射击** **击杀** ｜ 目标：任意地点 ｜ **×15** ｜ 部位：头部 ｜ 限定武器：Steyr AUG A1 5.56x45突击步枪／Steyr AUG A3 5.56x45突击步枪／Steyr AUG A3 5.56x45 突击步枪（黑色） —— 在工厂使用 AUG 爆头消灭任意敌对目标
 
 - **完成奖励**：经验 **10,000** ｜ **美元** ×1,100
   - 声望：**Peacekeeper** +0.25
 
-<h3 id="q32" data-qid="5a27b75b86f7742e97191958">渔具<a class="headerlink" href="#q32" title="Permanent link">&para;</a></h3>
+<h3 id="q33" data-qid="5a27b75b86f7742e97191958">渔具<a class="headerlink" href="#q33" title="Permanent link">&para;</a></h3>
 
 **Peacekeeper** ｜ 需 **Lv8** ｜ **无前置** ｜ 英文名 **Fishing Gear**
 
@@ -854,7 +881,7 @@ tags:
   - 解锁购买：**柯尔特 M16A1 5.56x45 突击步枪（Peacekeeper LL2）**
 - **接取即得**：**Leatherman多功能工具钳** ×1 ｜ **MF-UNTAR防弹背心** ×1
 
-<h3 id="q33" data-qid="5a27bb8386f7741c770d2d0a">湿活 - 1<a class="headerlink" href="#q33" title="Permanent link">&para;</a></h3>
+<h3 id="q34" data-qid="5a27bb8386f7741c770d2d0a">湿活 - 1<a class="headerlink" href="#q34" title="Permanent link">&para;</a></h3>
 
 **Peacekeeper** ｜ 需 **Lv8** ｜ **无前置** ｜ 英文名 **Wet Job Part 1**
 
@@ -873,7 +900,7 @@ tags:
 - **完成奖励**：经验 **10,000** ｜ **美元** ×1,100 ｜ **FN Five-seveN MK2 5.7x28 手枪 (FDE) 默认** ×1 ｜ **5.7x28mm L191 弹药包（50发装）** ×1
   - 解锁购买：**FN Five-seveN MK2 5.7x28 手枪 (FDE) 默认（Peacekeeper LL2）**
 
-<h3 id="q34" data-qid="5a27bbf886f774333a418eeb">湿活 - 2<a class="headerlink" href="#q34" title="Permanent link">&para;</a></h3>
+<h3 id="q35" data-qid="5a27bbf886f774333a418eeb">湿活 - 2<a class="headerlink" href="#q35" title="Permanent link">&para;</a></h3>
 
 **Peacekeeper** ｜ 需 **Lv8** ｜ 前置 **1** 个 ｜ 英文名 **Wet Job Part 2**
 
@@ -899,7 +926,7 @@ tags:
 - **完成奖励**：经验 **10,000** ｜ **美元** ×1,100 ｜ **FN SCAR-L 5.56x45突击步枪 （FDE） CQC** ×1 ｜ **Eberlestock F5 弹簧刀 背包（干土色）** ×1 ｜ **5.56x45mm M855 弹药包（100发装）** ×1
   - 解锁购买：**FN SCAR-L 5.56x45突击步枪 （FDE） CQC（Peacekeeper LL2）**
 
-<h3 id="q35" data-qid="5a27b9de86f77464e5044585">邪教<a class="headerlink" href="#q35" title="Permanent link">&para;</a></h3>
+<h3 id="q36" data-qid="5a27b9de86f77464e5044585">邪教<a class="headerlink" href="#q36" title="Permanent link">&para;</a></h3>
 
 **Peacekeeper** ｜ 需 **Lv8** ｜ **无前置** ｜ 英文名 **The Cult**
 
@@ -921,7 +948,7 @@ tags:
 
 ## Lv10–19 ｜ 9 个任务
 
-<h3 id="q36" data-qid="5a03173786f77451cb427172">疗养之旅 - 2<a class="headerlink" href="#q36" title="Permanent link">&para;</a></h3>
+<h3 id="q37" data-qid="5a03173786f77451cb427172">疗养之旅 - 2<a class="headerlink" href="#q37" title="Permanent link">&para;</a></h3>
 
 **Peacekeeper** ｜ 需 **Lv12** ｜ 前置 **1** 个 ｜ 英文名 **Spa Tour Part 2**
 
@@ -948,7 +975,7 @@ tags:
   - 声望：**Peacekeeper** +0.02
   - 解锁购买：**M67手榴弹（Peacekeeper LL3）**
 
-<h3 id="q37" data-qid="5a27ba9586f7741b543d8e85">疗养之旅 - 6<a class="headerlink" href="#q37" title="Permanent link">&para;</a></h3>
+<h3 id="q38" data-qid="5a27ba9586f7741b543d8e85">疗养之旅 - 6<a class="headerlink" href="#q38" title="Permanent link">&para;</a></h3>
 
 **Peacekeeper** ｜ 需 **Lv12** ｜ 前置 **1** 个 ｜ 英文名 **Spa Tour Part 6**
 
@@ -965,7 +992,7 @@ tags:
 - **完成奖励**：经验 **9,500**
   - 声望：**Peacekeeper** +0.04
 
-<h3 id="q38" data-qid="5a27bb3d86f77411ea361a21">定向追踪<a class="headerlink" href="#q38" title="Permanent link">&para;</a></h3>
+<h3 id="q39" data-qid="5a27bb3d86f77411ea361a21">定向追踪<a class="headerlink" href="#q39" title="Permanent link">&para;</a></h3>
 
 **Peacekeeper** ｜ 需 **Lv19** ｜ **无前置** ｜ 英文名 **Tracker**
 
@@ -987,7 +1014,7 @@ tags:
 - **完成奖励**：经验 **28,000** ｜ **美元** ×1,900
   - 声望：**Peacekeeper** +0.75
 
-<h3 id="q39" data-qid="6086c852c945025d41566124">无中生有 - 储备站<a class="headerlink" href="#q39" title="Permanent link">&para;</a></h3>
+<h3 id="q40" data-qid="6086c852c945025d41566124">无中生有 - 储备站<a class="headerlink" href="#q40" title="Permanent link">&para;</a></h3>
 
 **Peacekeeper** ｜ 需 **Lv19** ｜ **无前置** ｜ 英文名 **Revision Reserve**
 
@@ -1021,7 +1048,7 @@ tags:
 - **完成奖励**：经验 **28,000** ｜ **美元** ×1,900
   - 声望：**Peacekeeper** +0.75
 
-<h3 id="q40" data-qid="6179b4d1bca27a099552e04e">无中生有 - 灯塔<a class="headerlink" href="#q40" title="Permanent link">&para;</a></h3>
+<h3 id="q41" data-qid="6179b4d1bca27a099552e04e">无中生有 - 灯塔<a class="headerlink" href="#q41" title="Permanent link">&para;</a></h3>
 
 **Peacekeeper** ｜ 需 **Lv19** ｜ **无前置** ｜ 英文名 **Revision Lighthouse**
 
@@ -1049,7 +1076,7 @@ tags:
 - **完成奖励**：经验 **28,000** ｜ **美元** ×1,900
   - 声望：**Peacekeeper** +0.75
 
-<h3 id="q41" data-qid="5a27bc1586f7741f6d40fa2f">湿活 - 3<a class="headerlink" href="#q41" title="Permanent link">&para;</a></h3>
+<h3 id="q42" data-qid="5a27bc1586f7741f6d40fa2f">湿活 - 3<a class="headerlink" href="#q42" title="Permanent link">&para;</a></h3>
 
 **Peacekeeper** ｜ 需 **Lv19** ｜ 前置 **1** 个 ｜ 英文名 **Wet Job Part 3**
 
@@ -1077,7 +1104,7 @@ tags:
   - 解锁制作：**.300 Blackout M62 曳光弹 ×100（工作站 Lv2）**
 - **接取即得**：**MS2000指示器** ×1
 
-<h3 id="q42" data-qid="5a27bc3686f7741c73584026">湿活 - 4<a class="headerlink" href="#q42" title="Permanent link">&para;</a></h3>
+<h3 id="q43" data-qid="5a27bc3686f7741c73584026">湿活 - 4<a class="headerlink" href="#q43" title="Permanent link">&para;</a></h3>
 
 **Peacekeeper** ｜ 需 **Lv19** ｜ 前置 **1** 个 ｜ 英文名 **Wet Job Part 4**
 
@@ -1097,7 +1124,7 @@ tags:
 - **完成奖励**：经验 **28,000** ｜ **美元** ×1,900 ｜ **7.62x51mm M80A1 弹药包（20发装）** ×5 ｜ **M67手榴弹** ×5
   - 解锁制作：**7.62x51毫米 M80A1 ×40（工作站 Lv3）**
 
-<h3 id="q43" data-qid="6a5cd2178fd7c2b201032f3f">演示原型<a class="headerlink" href="#q43" title="Permanent link">&para;</a></h3>
+<h3 id="q44" data-qid="6a5cd2178fd7c2b201032f3f">演示原型<a class="headerlink" href="#q44" title="Permanent link">&para;</a></h3>
 
 **Peacekeeper** ｜ 需 **Lv19** ｜ **无前置** ｜ 英文名 **Demonstration Model**
 
@@ -1111,12 +1138,12 @@ tags:
 
 **要求**
 
-- **击杀／射击** **击杀** ｜ 目标：任意目标 ｜ **×15** ｜ 部位：头部 ｜ 限定武器：HK G28 7.62x51 精确射手步枪／奈特军械公司 (KAC) SR-25 7.62x51 精确射手步枪／奈特军械公司 (KAC) SR-25 7.62x51 精确射手步枪（褐灰色）／雷明顿 R11 RSASS 7.62x51 精确射手步枪 —— 在储备站使用 7.62x51 口径的突击步枪或精确射手步枪爆头消灭任意敌对目标
+- **击杀／射击** **击杀** ｜ 目标：任意地点 ｜ **×15** ｜ 部位：头部 ｜ 限定武器：HK G28 7.62x51 精确射手步枪／奈特军械公司 (KAC) SR-25 7.62x51 精确射手步枪／奈特军械公司 (KAC) SR-25 7.62x51 精确射手步枪（褐灰色）／雷明顿 R11 RSASS 7.62x51 精确射手步枪 —— 在储备站使用 7.62x51 口径的突击步枪或精确射手步枪爆头消灭任意敌对目标
 
 - **完成奖励**：经验 **28,000** ｜ **美元** ×1,900
   - 声望：**Peacekeeper** +0.75
 
-<h3 id="q44" data-qid="5a27bb5986f7741dfb660900">神秘货物 - 3<a class="headerlink" href="#q44" title="Permanent link">&para;</a></h3>
+<h3 id="q45" data-qid="5a27bb5986f7741dfb660900">神秘货物 - 3<a class="headerlink" href="#q45" title="Permanent link">&para;</a></h3>
 
 **Peacekeeper** ｜ 需 **Lv19** ｜ 前置 **1** 个 ｜ 英文名 **Cargo X Part 3**
 
@@ -1138,7 +1165,7 @@ tags:
 
 ## Lv20–29 ｜ 1 个任务
 
-<h3 id="q45" data-qid="67a09724972c11a3f5077324">机密情报<a class="headerlink" href="#q45" title="Permanent link">&para;</a></h3>
+<h3 id="q46" data-qid="67a09724972c11a3f5077324">机密情报<a class="headerlink" href="#q46" title="Permanent link">&para;</a></h3>
 
 **Peacekeeper** ｜ 需 **Lv26** ｜ 前置 **1** 个 ｜ 英文名 **Confidential Info**
 
@@ -1167,7 +1194,7 @@ tags:
 
 ## Lv30–39 ｜ 6 个任务
 
-<h3 id="q46" data-qid="5c0d4e61d09282029f53920e">向导<a class="headerlink" href="#q46" title="Permanent link">&para;</a></h3>
+<h3 id="q47" data-qid="5c0d4e61d09282029f53920e">向导<a class="headerlink" href="#q47" title="Permanent link">&para;</a></h3>
 
 **Peacekeeper** ｜ 需 **Lv32** ｜ **无前置** ｜ 英文名 **The Guide**
 
@@ -1185,22 +1212,22 @@ tags:
 - **撤离** 撤离点状态：幸存／转移 —— 以“幸存”状态撤离海岸线或储备站
 - **撤离** 撤离点状态：幸存／转移 —— 以“幸存”状态撤离工厂或海关
 - **撤离** 撤离点状态：幸存／转移 —— 以“幸存”状态撤离实验室或灯塔
-- **击杀／射击** **击杀** ｜ 目标：任意目标 ｜ **×15** —— 消灭任意敌对目标
+- **击杀／射击** **击杀** ｜ 目标：任意地点 ｜ **×15** —— 消灭任意敌对目标
 - **撤离** 撤离点状态：幸存／转移 —— 以“幸存”状态撤离中心区或塔科夫街区
 
 - **完成奖励**：经验 **65,000** ｜ **美元** ×2,750 ｜ **Ops-Core SLAAP 附加防弹板（黄褐色）** ×1
   - 声望：**Peacekeeper** +1.5
-  - 技能：**抗压** +2 级
-  - 技能：**精确射手步枪** +4 级
+  - 技能：**StressResistance** +2 级
+  - 技能：**DMR** +4 级
   - 解锁购买：**Vltor MUR-1S 5.56x45 AR-15 上机匣（Peacekeeper LL4）**／**Ops-Core SLAAP 附加防弹板（黄褐色）（Peacekeeper LL4）**
   - 解锁制作：**4.6x30毫米 AP SX ×60（工作站 Lv3）**
 
 **失败**
 
 - **失败条件**：
-  - **撤离** 撤离点状态：行动中阵亡(KIA)／离开行动／行动中失踪 (MIA) —— 任务进行过程中不得死亡，或以其它状态离开战局（阵亡、擅离、失踪、匆匆逃离均会导致失败）
+  - **撤离** 撤离点状态：ExpBonusKilled／ExpBonusLeft／ExpBonusMissingInAction
 
-<h3 id="q47" data-qid="5d6fbc2886f77449d825f9d3">导师<a class="headerlink" href="#q47" title="Permanent link">&para;</a></h3>
+<h3 id="q48" data-qid="5d6fbc2886f77449d825f9d3">导师<a class="headerlink" href="#q48" title="Permanent link">&para;</a></h3>
 
 **Peacekeeper** ｜ 需 **Lv37** ｜ 前置 **1** 个 ｜ 英文名 **Mentor**
 
@@ -1215,9 +1242,9 @@ tags:
 - **交物品** **欧元** ｜ **×50000** —— 上交欧元
 
 - **完成奖励**：—（无物品或经验奖励）
-  - 技能：**栓动式步枪** +3 级
+  - 技能：**Sniper** +3 级
 
-<h3 id="q48" data-qid="63a9b229813bba58a50c9ee5">最烂的差事<a class="headerlink" href="#q48" title="Permanent link">&para;</a></h3>
+<h3 id="q49" data-qid="63a9b229813bba58a50c9ee5">最烂的差事<a class="headerlink" href="#q49" title="Permanent link">&para;</a></h3>
 
 **Peacekeeper** ｜ 需 **Lv37** ｜ **无前置** ｜ 英文名 **Worst Job in the World**
 
@@ -1229,16 +1256,16 @@ tags:
 
 **要求**
 
-- **击杀／射击** **击杀** ｜ 目标：任意目标 ｜ **×30** ｜ 距离 ≥ 100 m ｜ 限定武器：柯尔特 M4A1 5.56x45 卡宾枪／ADAR 2-15 .223 卡宾枪／Lone Star TX-15 DML 5.56x45 半自动卡宾枪／雷电 Model 1 FA 5.56x45 突击步枪 —— 使用 AR-15 系列武器在储备站、灯塔、海岸线或中心区从 100 米外消灭任意敌对目标
+- **击杀／射击** **击杀** ｜ 目标：任意地点 ｜ **×30** ｜ 距离 ≥ 100 m ｜ 限定武器：柯尔特 M4A1 5.56x45 卡宾枪／ADAR 2-15 .223 卡宾枪／Lone Star TX-15 DML 5.56x45 半自动卡宾枪／雷电 Model 1 FA 5.56x45 突击步枪 —— 使用 AR-15 系列武器在储备站、灯塔、海岸线或中心区从 100 米外消灭任意敌对目标
 
 - **完成奖励**：经验 **65,000** ｜ **美元** ×2,750 ｜ **「USEC」 臂带** ×1
   - 声望：**Peacekeeper** +1.5
-  - 技能：**精确射手步枪** +4 级
-  - 技能：**瞄准训练** +2 级
+  - 技能：**DMR** +4 级
+  - 技能：**AimDrills** +2 级
   - 解锁购买：**M203 40毫米下挂式榴弹发射器（Peacekeeper LL3）**／**40x46毫米 M386(HE)（Peacekeeper LL3）**／**Team Wendy EXFIL 防弹头盔（黑色）（Peacekeeper LL4）**
   - 解锁制作：**.300 Blackout AP ×50（工作站 Lv3）**
 
-<h3 id="q49" data-qid="5edac020218d181e29451446">样品<a class="headerlink" href="#q49" title="Permanent link">&para;</a></h3>
+<h3 id="q50" data-qid="5edac020218d181e29451446">样品<a class="headerlink" href="#q50" title="Permanent link">&para;</a></h3>
 
 **Peacekeeper** ｜ 需 **Lv37** ｜ **无前置** ｜ 英文名 **Samples**
 
@@ -1269,7 +1296,7 @@ tags:
   - 声望：**Peacekeeper** +1.5
   - 解锁购买：**Ops-Core FAST MT 超级高切 头盔（城市褐）（Peacekeeper LL4）**／**Ops-Core FAST头盔多重打击防弹面罩（Peacekeeper LL4）**
 
-<h3 id="q50" data-qid="5a27bc6986f7741c7358402b">湿活 - 5<a class="headerlink" href="#q50" title="Permanent link">&para;</a></h3>
+<h3 id="q51" data-qid="5a27bc6986f7741c7358402b">湿活 - 5<a class="headerlink" href="#q51" title="Permanent link">&para;</a></h3>
 
 **Peacekeeper** ｜ 需 **Lv37** ｜ 前置 **1** 个 ｜ 英文名 **Wet Job Part 5**
 
@@ -1297,7 +1324,7 @@ tags:
 - **完成奖励**：经验 **28,000** ｜ **HighCom Trooper TFO 防弹背心（复合迷彩） 默认** ×1 ｜ **雷明顿 R11 RSASS 7.62x51 精确射手步枪 默认** ×1
   - 解锁购买：**雷明顿 R11 RSASS 7.62x51 精确射手步枪 默认（Peacekeeper LL4）**
 
-<h3 id="q51" data-qid="5a27bc8586f7741b543d8ea4">湿活 - 6<a class="headerlink" href="#q51" title="Permanent link">&para;</a></h3>
+<h3 id="q52" data-qid="5a27bc8586f7741b543d8ea4">湿活 - 6<a class="headerlink" href="#q52" title="Permanent link">&para;</a></h3>
 
 **Peacekeeper** ｜ 需 **Lv37** ｜ 前置 **1** 个 ｜ 英文名 **Wet Job Part 6**
 
@@ -1309,7 +1336,7 @@ tags:
 
 **要求**
 
-- **击杀／射击** **击杀** ｜ 目标：任意目标 ｜ **×15** ｜ 距离 ≥ 50 m ｜ 限定武器：春田 M1A 7.62x51 步枪／奈特军械公司 (KAC) SR-25 7.62x51 精确射手步枪／奈特军械公司 (KAC) SR-25 7.62x51 精确射手步枪（褐灰色）／HK G28 7.62x51 精确射手步枪 —— 使用 7.62x51 口径的精确射手步枪在海岸线或灯塔从 50 米外消灭任意敌对目标
+- **击杀／射击** **击杀** ｜ 目标：任意地点 ｜ **×15** ｜ 距离 ≥ 50 m ｜ 限定武器：春田 M1A 7.62x51 步枪／奈特军械公司 (KAC) SR-25 7.62x51 精确射手步枪／奈特军械公司 (KAC) SR-25 7.62x51 精确射手步枪（褐灰色）／HK G28 7.62x51 精确射手步枪 —— 使用 7.62x51 口径的精确射手步枪在海岸线或灯塔从 50 米外消灭任意敌对目标
 
 - **完成奖励**：经验 **28,000** ｜ **美元** ×2,750 ｜ **FN GL-40 Mk.2 榴弹发射器 默认** ×1 ｜ **40x46毫米 M386(HE)** ×6 ｜ **DVL-10 7.62x51 栓动式狙击步枪 Saboteur** ×1 ｜ **7.62x51mm M61 弹药包（20发装）** ×3
   - 解锁购买：**FN GL-40 Mk.2 榴弹发射器 默认（Peacekeeper LL4）**
@@ -1320,6 +1347,6 @@ tags:
 
 ---
 
-**最后更新**: 2026年10月<br>
+**最后更新**: 2026年12月<br>
 **贡献者**: GTX950L<br>
 **License**: CC BY-NC-SA 4.0

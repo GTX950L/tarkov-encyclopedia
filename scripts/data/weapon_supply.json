@@ -1,5 +1,5 @@
 {
- "fetched": "2026-11-03",
+ "fetched": "2026-12-07",
  "recipesFetched": "2026-10-06",
  "source": "items_full.json 的 buyFromTrader ＋ recipes.json 的 barters / crafts",
  "note": "scav = 站内未收录任何固定渠道（商人出售 / 以物换物 / 制作），通常是任务解锁后商人才有报价、或只能靠跳蚤与搜刮；不是「拿不到」。不含跳蚤价。",
@@ -119,17 +119,7 @@
    "barter": [],
    "craft": []
   },
-  "60339954d62c9b14ed777c06": {
-   "buy": [],
-   "barter": [],
-   "craft": []
-  },
   "59984ab886f7743e98271174": {
-   "buy": [],
-   "barter": [],
-   "craft": []
-  },
-  "59f9cabd86f7743a10721f46": {
    "buy": [],
    "barter": [],
    "craft": []
@@ -461,7 +451,56 @@
    "barter": [],
    "craft": []
   },
+  "61f7c9e189e6fb1a5e3ea78d": {
+   "buy": [],
+   "barter": [],
+   "craft": []
+  },
   "67c6de3ce39861860909e8e5": {
+   "buy": [],
+   "barter": [],
+   "craft": []
+  },
+  "59e6687d86f77411d949b251": {
+   "buy": [
+    {
+     "t": "Mechanic",
+     "lv": 2,
+     "p": 26982,
+     "task": false
+    }
+   ],
+   "barter": [],
+   "craft": []
+  },
+  "628b5638ad252a16da6dd245": {
+   "buy": [],
+   "barter": [],
+   "craft": []
+  },
+  "628b9c37a733087d0d7fe84b": {
+   "buy": [],
+   "barter": [],
+   "craft": []
+  },
+  "5c07c60e0db834002330051f": {
+   "buy": [
+    {
+     "t": "Skier",
+     "lv": 1,
+     "p": 18144,
+     "task": false
+    }
+   ],
+   "barter": [],
+   "craft": []
+  },
+  "5d43021ca4b9362eab4b5e25": {
+   "buy": [],
+   "barter": [],
+   "craft": []
+  },
+  "59e6152586f77473dc057aa1": {
    "buy": [],
    "barter": [],
    "craft": []
@@ -481,37 +520,17 @@
    "barter": [],
    "craft": []
   },
-  "6410733d5dd49d77bd07847e": {
-   "buy": [],
-   "barter": [],
-   "craft": []
-  },
   "643ea5b23db6f9f57107d9fd": {
    "buy": [],
    "barter": [],
    "craft": []
   },
-  "57c44b372459772d2b39b8ce": {
+  "60339954d62c9b14ed777c06": {
    "buy": [],
    "barter": [],
    "craft": []
   },
-  "6871284e9a353bb50606f3ed": {
-   "buy": [],
-   "barter": [],
-   "craft": []
-  },
-  "651450ce0e00edc794068371": {
-   "buy": [],
-   "barter": [],
-   "craft": []
-  },
-  "644674a13d52156624001fbc": {
-   "buy": [],
-   "barter": [],
-   "craft": []
-  },
-  "645e0c6b3b381ede770e1cc9": {
+  "59f9cabd86f7743a10721f46": {
    "buy": [],
    "barter": [],
    "craft": []
@@ -533,18 +552,6 @@
    "barter": [],
    "craft": []
   },
-  "59e6687d86f77411d949b251": {
-   "buy": [
-    {
-     "t": "Mechanic",
-     "lv": 2,
-     "p": 26982,
-     "task": false
-    }
-   ],
-   "barter": [],
-   "craft": []
-  },
   "5cadfbf7ae92152ac412eeef": {
    "buy": [],
    "barter": [],
@@ -561,16 +568,6 @@
    "craft": []
   },
   "6499849fc93611967b034949": {
-   "buy": [],
-   "barter": [],
-   "craft": []
-  },
-  "628b5638ad252a16da6dd245": {
-   "buy": [],
-   "barter": [],
-   "craft": []
-  },
-  "628b9c37a733087d0d7fe84b": {
    "buy": [],
    "barter": [],
    "craft": []
@@ -658,18 +655,6 @@
    "barter": [],
    "craft": []
   },
-  "5c07c60e0db834002330051f": {
-   "buy": [
-    {
-     "t": "Skier",
-     "lv": 1,
-     "p": 18144,
-     "task": false
-    }
-   ],
-   "barter": [],
-   "craft": []
-  },
   "68a639748e1fe612970728e9": {
    "buy": [],
    "barter": [],
@@ -693,11 +678,6 @@
    "craft": []
   },
   "6895bb82c4519957df062f82": {
-   "buy": [],
-   "barter": [],
-   "craft": []
-  },
-  "5d43021ca4b9362eab4b5e25": {
    "buy": [],
    "barter": [],
    "craft": []
@@ -816,11 +796,6 @@
    "barter": [],
    "craft": []
   },
-  "59e6152586f77473dc057aa1": {
-   "buy": [],
-   "barter": [],
-   "craft": []
-  },
   "689166b6c2d6fa42e7044756": {
    "buy": [],
    "barter": [],
@@ -862,6 +837,31 @@
      "task": false
     }
    ],
+   "barter": [],
+   "craft": []
+  },
+  "6410733d5dd49d77bd07847e": {
+   "buy": [],
+   "barter": [],
+   "craft": []
+  },
+  "57c44b372459772d2b39b8ce": {
+   "buy": [],
+   "barter": [],
+   "craft": []
+  },
+  "6871284e9a353bb50606f3ed": {
+   "buy": [],
+   "barter": [],
+   "craft": []
+  },
+  "651450ce0e00edc794068371": {
+   "buy": [],
+   "barter": [],
+   "craft": []
+  },
+  "644674a13d52156624001fbc": {
+   "buy": [],
    "barter": [],
    "craft": []
   },
@@ -928,6 +928,11 @@
    "craft": []
   },
   "57838ad32459774a17445cd2": {
+   "buy": [],
+   "barter": [],
+   "craft": []
+  },
+  "645e0c6b3b381ede770e1cc9": {
    "buy": [],
    "barter": [],
    "craft": []
@@ -1003,11 +1008,6 @@
    "craft": []
   },
   "5e848cc2988a8701445df1e8": {
-   "buy": [],
-   "barter": [],
-   "craft": []
-  },
-  "61f7c9e189e6fb1a5e3ea78d": {
    "buy": [],
    "barter": [],
    "craft": []

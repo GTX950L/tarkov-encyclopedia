@@ -1,5 +1,5 @@
 ---
-description: "Skier 的任务：67 个任务、Lv0–Lv50，按等级门槛排序，含要求、奖励、前置与钥匙"  # 自动生成
+description: "Skier 的任务：69 个任务、Lv0–Lv50，按等级门槛排序，含要求、奖励、前置与钥匙"  # 自动生成
 tags:
   - 任务
   - 商人
@@ -7,7 +7,7 @@ tags:
 
 # Skier 的任务 (Quest Catalog)
 
-> 版本基线：2026 年 10 月 ｜ 1.2.0.0（第一赛季 KORD BREACH） ｜ 数据来源：tarkov.dev（二级）
+> 版本基线：2026 年 12 月 ｜ 1.3.5.1（第一赛季 KORD BREACH） ｜ 数据来源：tarkov.dev（二级）
 > 本页数值随版本调整，引用时请附加「以当前版本为准」。
 
 <a id="top"></a>
@@ -16,7 +16,7 @@ tags:
 
 | 项目 | 信息 |
 |------|------|
-| **任务数** | 67 |
+| **任务数** | 69 |
 | **等级跨度** | Lv0–Lv50 |
 | **排序** | 按**等级门槛升序**，同级按任务名 |
 | **分档** | 每 10 级一档（Lv0–9 …），与[总览](index.md)「按等级门槛」同口径 |
@@ -24,15 +24,15 @@ tags:
 | **🎯 这个人是谁** | 本页只写**他给什么任务**。他原来是谁、在卖什么、和谁有过节 → [人物与组织](../entries/characters.md)（商人 11 / Boss 15 / 剧情人物 18 / 组织 14）｜ [商人群像](../entries/trader-profiles.md)（逐个的立场、要价与彼此关系） |
 | **📖 剧情里的角色** | 十章里，他是这几章的**主导商人**：[意外证人](../story/accidental-witness.md)（6 处） ｜ [塔科夫之旅](../story/tour.md)（收费链）。⚠️ **这些章节不列在本栏目**——剧情线的任务不来自本页用的常规端点（`regular` 档案里搜不到），按章读见[剧情章节与主线任务](../entries/story-chapters.md) |
 | **💬 商人台词** | **每个任务都有** —— 点明细块里的「💬 商人台词 →」，看商人接取时说的话与任务完成对话，另外还能顺着**前置／后续任务**（可点击）走任务链 |
-| **数据口径** | 官方任务数据（二级），**持久 PvP**，2026-10-17 抓取；**不含坐标**，字段判读见[任务图鉴总览](index.md)；台词为**三级来源**（玩家维基），见[任务详情](quest.md) 的口径表 |
+| **数据口径** | 官方任务数据（二级），**持久 PvP**，2026-12-07 抓取；**不含坐标**，字段判读见[任务图鉴总览](index.md)；台词为**三级来源**（玩家维基），见[任务详情](quest.md) 的口径表 |
 
 ---
 
-## 🔎 任务索引 ｜ 67 项
+## 🔎 任务索引 ｜ 69 项
 
 点任务名跳到下方明细。**每个明细块里都有「💬 商人台词 →」**，点开是该任务的完整页面（商人台词 · 前置与后续 · 目标 · 奖励 · 出发前必带）。**标记列只列影响出发前准备的项**——`必须战局内找到`（跳蚤市场买的不算数）、**`需自备物品`**（要**从仓库带进图**再放置／标记／使用，漏带＝白跑一趟）、`需钥匙`、`Kappa`／`Lightkeeper`（算不算那两条主线）、`仅 BEAR/USEC`、`威望`（需先转生）、`前置 ×N`（N ≥ 3 时才标）、`可重接`、`接取延迟`（先接上再去做别的，别白等）、`有失败条件`（动手前先读失败条件）、`端点重复条目`（数据源里有另一条同 id 不同、**内容完全相同**的记录，**不是你看错**）。
 
-<details markdown="1"><summary>📋 任务索引表（67 项）—— 点开浏览，点任务名跳到下方明细</summary>
+<details markdown="1"><summary>📋 任务索引表（69 项）—— 点开浏览，点任务名跳到下方明细</summary>
 
 | # | 任务 | 门槛 | 地图 | 标记 |
 |---|------|------|------|------|
@@ -40,7 +40,7 @@ tags:
 | 2 | <a href="#q02">U盘里有什么？</a> | Lv0 | — | **必须战局内找到** |
 | 3 | <a href="#q03">人往高处走</a> | Lv0 | 森林 | 有失败条件 |
 | 4 | <a href="#q04">供应商</a> | Lv0 | — | — |
-| 5 | <a href="#q05">供货</a> | Lv0 | — | **必须战局内找到** |
+| 5 | <a href="#q05">供货</a> | Lv0 | — | **必须战局内找到** · 仅 USEC |
 | 6 | <a href="#q06">借刀杀人</a> | Lv0 | 海关 | — |
 | 7 | <a href="#q07">偏离路线</a> | Lv0 | 塔科夫街区 | **需自备物品** · 有失败条件 |
 | 8 | <a href="#q08">关键伙伴</a> | Lv0 | — | 有失败条件 |
@@ -59,58 +59,60 @@ tags:
 | 21 | <a href="#q21">禁止打劫</a> | Lv0 | 海岸线 | — |
 | 22 | <a href="#q22">私人俱乐部</a> | Lv0 | 海关 | — |
 | 23 | <a href="#q23">秘制食谱</a> | Lv0 | 塔科夫街区 | 需钥匙 |
-| 24 | <a href="#q24">维他命</a> | Lv0 | — | **必须战局内找到** · 需钥匙 |
-| 25 | <a href="#q25">老赖</a> | Lv0 | 塔科夫街区 | — |
+| 24 | <a href="#q24">维他命</a> | Lv0 | — | **必须战局内找到** · 需钥匙 · 仅 BEAR |
+| 25 | <a href="#q25">老赖</a> | Lv0 | 塔科夫街区 | 仅 BEAR |
 | 26 | <a href="#q26">肮脏游戏</a> | Lv0 | 海岸线 | **需自备物品** |
 | 27 | <a href="#q27">致命论据</a> | Lv0 | 森林 | 有失败条件 |
 | 28 | <a href="#q28">西方来客</a> | Lv0 | — | — |
 | 29 | <a href="#q29">识时务者为俊杰</a> | Lv0 | — | 有失败条件 |
 | 30 | <a href="#q30">转口贸易</a> | Lv0 | 灯塔 | **需自备物品** |
-| 31 | <a href="#q31">软禁</a> | Lv0 | 塔科夫街区 | 需钥匙 |
+| 31 | <a href="#q31">软禁</a> | Lv0 | 塔科夫街区 | 需钥匙 · 仅 USEC |
 | 32 | <a href="#q32">金色失物</a> | Lv0 | 海关 | **需自备物品** · 需钥匙 |
 | 33 | <a href="#q33">长路漫漫</a> | Lv0 | — | — |
 | 34 | <a href="#q34">隔墙有“眼”</a> | Lv0 | 工厂 | **需自备物品** |
 | 35 | <a href="#q35">风波</a> | Lv0 | 工厂 | — |
 | 36 | <a href="#q36">快车初体验</a> | Lv1 | 中心区 | — |
 | 37 | <a href="#q37">出口在此</a> | Lv7 | 工厂 | — |
-| 38 | <a href="#q38">好吃到上瘾</a> | Lv7 | 塔科夫街区 | 需钥匙 |
-| 39 | <a href="#q39">愿者上钩</a> | Lv7 | — | **需自备物品** |
-| 40 | <a href="#q40">化学品 - 3</a> | Lv9 | 工厂 | **Kappa** |
-| 41 | <a href="#q41">化学品 - 4</a> | Lv9 | 海关 | **需自备物品** · 有失败条件 |
-| 42 | <a href="#q42">口干舌燥 - 养家糊口</a> | Lv9 | — | **必须战局内找到** |
-| 43 | <a href="#q43">口干舌燥 - 送货服务</a> | Lv9 | — | **需自备物品** |
-| 44 | <a href="#q44">收买人心</a> | Lv9 | — | — |
-| 45 | <a href="#q45">西方来客 - 2</a> | Lv9 | — | — |
-| 46 | <a href="#q46">赚点快钱 - 1（PVP）</a> | Lv10 | 海关 | **需自备物品** |
-| 47 | <a href="#q47">一报还一报</a> | Lv12 | — | **需自备物品** |
-| 48 | <a href="#q48">严词指控</a> | Lv12 | 海岸线 | — |
-| 49 | <a href="#q49">高光时刻</a> | Lv12 | 立交桥 | — |
-| 50 | <a href="#q50">失踪货物</a> | Lv22 | 灯塔 | — |
-| 51 | <a href="#q51">绝密技术</a> | Lv22 | 储备站 | — |
-| 52 | <a href="#q52">诱人新货</a> | Lv22 | 立交桥 | 需钥匙 |
-| 53 | <a href="#q53">绝对威信</a> | Lv26 | 迷宫 | — |
-| 54 | <a href="#q54">软禁 - 2</a> | Lv33 | 塔科夫街区 | 需钥匙 |
-| 55 | <a href="#q55">坚如燧石</a> | Lv35 | — | — |
-| 56 | <a href="#q56">一派胡言</a> | Lv38 | 灯塔 | **需自备物品** · 可重接 · 有失败条件 |
-| 57 | <a href="#q57">大音希声</a> | Lv38 | — | — |
-| 58 | <a href="#q58">致命道具</a> | Lv38 | — | — |
-| 59 | <a href="#q59">公道价 - 1</a> | Lv45 | — | — |
-| 60 | <a href="#q60">公道价 - 2</a> | Lv45 | 森林 | — |
-| 61 | <a href="#q61">安慰奖</a> | Lv46 | 实验室 | — |
-| 62 | <a href="#q62">人生之课</a> | Lv50 | — | — |
-| 63 | <a href="#q63">利润保留</a> | Lv50 | — | — |
-| 64 | <a href="#q64">学无止境</a> | Lv50 | — | — |
-| 65 | <a href="#q65">安全保障</a> | Lv50 | — | — |
-| 66 | <a href="#q66">有利可图的生意</a> | Lv50 | — | — |
-| 67 | <a href="#q67">站稳脚跟</a> | Lv50 | — | — |
+| 38 | <a href="#q38">圈地行动</a> | Lv7 | 灯塔 | **需自备物品** |
+| 39 | <a href="#q39">好吃到上瘾</a> | Lv7 | 塔科夫街区 | 需钥匙 |
+| 40 | <a href="#q40">愿者上钩</a> | Lv7 | — | **需自备物品** |
+| 41 | <a href="#q41">熟悉的面孔……</a> | Lv7 | 灯塔 | — |
+| 42 | <a href="#q42">化学品 - 3</a> | Lv9 | 工厂 | **Kappa** |
+| 43 | <a href="#q43">化学品 - 4</a> | Lv9 | 海关 | **需自备物品** · 有失败条件 |
+| 44 | <a href="#q44">口干舌燥 - 养家糊口</a> | Lv9 | — | **必须战局内找到** |
+| 45 | <a href="#q45">口干舌燥 - 送货服务</a> | Lv9 | — | **需自备物品** |
+| 46 | <a href="#q46">收买人心</a> | Lv9 | — | — |
+| 47 | <a href="#q47">西方来客 - 2</a> | Lv9 | — | — |
+| 48 | <a href="#q48">赚点快钱 - 1（PVP）</a> | Lv10 | 海关 | **需自备物品** |
+| 49 | <a href="#q49">一报还一报</a> | Lv12 | — | **需自备物品** |
+| 50 | <a href="#q50">严词指控</a> | Lv12 | 海岸线 | — |
+| 51 | <a href="#q51">高光时刻</a> | Lv12 | 立交桥 | — |
+| 52 | <a href="#q52">失踪货物</a> | Lv22 | 灯塔 | — |
+| 53 | <a href="#q53">绝密技术</a> | Lv22 | 储备站 | — |
+| 54 | <a href="#q54">诱人新货</a> | Lv22 | 立交桥 | 需钥匙 |
+| 55 | <a href="#q55">绝对威信</a> | Lv26 | 迷宫 | — |
+| 56 | <a href="#q56">软禁 - 2</a> | Lv33 | 塔科夫街区 | 需钥匙 |
+| 57 | <a href="#q57">坚如燧石</a> | Lv35 | — | — |
+| 58 | <a href="#q58">一派胡言</a> | Lv38 | 灯塔 | **需自备物品** · 可重接 · 有失败条件 |
+| 59 | <a href="#q59">大音希声</a> | Lv38 | — | — |
+| 60 | <a href="#q60">致命道具</a> | Lv38 | — | — |
+| 61 | <a href="#q61">公道价 - 1</a> | Lv45 | — | — |
+| 62 | <a href="#q62">公道价 - 2</a> | Lv45 | 森林 | — |
+| 63 | <a href="#q63">安慰奖</a> | Lv46 | 实验室 | — |
+| 64 | <a href="#q64">人生之课</a> | Lv50 | — | — |
+| 65 | <a href="#q65">利润保留</a> | Lv50 | — | — |
+| 66 | <a href="#q66">学无止境</a> | Lv50 | — | — |
+| 67 | <a href="#q67">安全保障</a> | Lv50 | — | — |
+| 68 | <a href="#q68">有利可图的生意</a> | Lv50 | — | — |
+| 69 | <a href="#q69">站稳脚跟</a> | Lv50 | — | — |
 
 </details>
 
-> 📖 本页共 67 个任务，按等级分 **6 档**，档位分隔在索引表下方。要**按地图或商人横向找**，回[总览](index.md)。
+> 📖 本页共 69 个任务，按等级分 **6 档**，档位分隔在索引表下方。要**按地图或商人横向找**，回[总览](index.md)。
 
 ---
 
-## Lv0–9 ｜ 45 个任务
+## Lv0–9 ｜ 47 个任务
 
 <h3 id="q01" data-qid="5979f8bb86f7743ec214c7a6">Polikhim流浪汉<a class="headerlink" href="#q01" title="Permanent link">&para;</a></h3>
 
@@ -190,9 +192,11 @@ tags:
 
 <h3 id="q05" data-qid="5b478ff486f7744d184ecbbf">供货<a class="headerlink" href="#q05" title="Permanent link">&para;</a></h3>
 
-**Skier** ｜ 需 **Lv0** ｜ **无前置** ｜ 英文名 **Supplements**
+**Skier** ｜ 需 **Lv0** ｜ **无前置** ｜ 英文名 **Supplements Usec**
 
 <a href="quest.md?id=5b478ff486f7744d184ecbbf">💬 商人台词 →</a>
+
+`仅限 **USEC**`
 
 **接取条件**
 
@@ -384,8 +388,8 @@ tags:
 
 - **完成奖励**：经验 **65,000** ｜ **欧元** ×2,400 ｜ **Sako TRG M10 .338 LM 栓动狙击步枪 默认** ×1 ｜ **Sako TRG M10 .338 LM 8发弹匣** ×2 ｜ **.338 Lapua Magnum FMJ弹药包（20发装）** ×1
   - 声望：**Skier** +1.5
-  - 技能：**专注** +4 级
-  - 技能：**隐蔽行动** +4 级
+  - 技能：**Attention** +4 级
+  - 技能：**CovertMovement** +4 级
   - 解锁购买：**Sako TRG M10 .338 LM 栓动狙击步枪 默认（Skier LL4）**
 
 <h3 id="q13" data-qid="6572e876dc0d635f633a5714">发财计划<a class="headerlink" href="#q13" title="Permanent link">&para;</a></h3>
@@ -420,7 +424,7 @@ tags:
 - **到访** —— 在塔科夫街区 Klimov 商场内找到第二批 ATM 机　（**可选**）
 - **到访** —— 在塔科夫街区 Klimov 商场内找到第三批 ATM 机　（**可选**）
 
-- **完成奖励**：经验 **12,400** ｜ **欧元** ×1,650 ｜ **金项链** ×2 ｜ **KRISS G30 MagEx Glock .45 ACP 30 发弹匣** ×2 ｜ **.45 ACP RIP弹药包（50发装）** ×2
+- **完成奖励**：经验 **28,000** ｜ **欧元** ×1,650 ｜ **金项链** ×2 ｜ **KRISS G30 MagEx Glock .45 ACP 30 发弹匣** ×2 ｜ **.45 ACP RIP弹药包（50发装）** ×2
   - 声望：**Skier** +0.75
   - 解锁购买：**TDI KRISS Vector Gen.2 .45 ACP 冲锋枪 默认（Skier LL3）**
 
@@ -474,8 +478,8 @@ tags:
 
 - **完成奖励**：经验 **65,000** ｜ **欧元** ×2,400 ｜ **CMMG Mk47 Mutant 7.62x39 突击步枪 默认** ×1 ｜ **7.62x39mm PP 弹药包（20发装）** ×5
   - 声望：**Skier** +1.5
-  - 技能：**搜索** +4 级
-  - 技能：**抗压** +4 级
+  - 技能：**Search** +4 级
+  - 技能：**StressResistance** +4 级
   - 解锁购买：**CMMG Mk47 Mutant 7.62x39 突击步枪 默认（Skier LL4）**／**Magpul MOE 卡宾枪橡胶枪托垫（Skier LL4）**
 
 <h3 id="q16" data-qid="626bd75d5bef5d7d590bd415">头号机密<a class="headerlink" href="#q16" title="Permanent link">&para;</a></h3>
@@ -521,7 +525,7 @@ tags:
 
 **要求**
 
-- **击杀／射击** **击杀** ｜ 目标：任意目标 ｜ **×5** —— 在储备站地下仓库内消灭 Scav
+- **击杀／射击** **击杀** ｜ 目标：任意地点 ｜ **×5** —— 在储备站地下仓库内消灭 Scav
 - **交物品** **RB-PSP1钥匙**／**RB-PSP2钥匙**／**RB-PSV1钥匙**／**RB-PSV2钥匙** ｜ **×3** ｜ **必须战局内找到** —— 上交任意战局中找到的地下仓库钥匙（RB-PSP 或 RB-PSV）
 
 - **完成奖励**：经验 **28,000** ｜ **欧元** ×1,650
@@ -601,7 +605,7 @@ tags:
 **失败**
 
 - **失败条件**：
-  - **任务状态** **供给计划** ｜ 状态：完成 —— 供给计划 - 成功
+  - **任务状态** **供给计划** ｜ 状态：完成
 
 <h3 id="q21" data-qid="658027799634223183395339">禁止打劫<a class="headerlink" href="#q21" title="Permanent link">&para;</a></h3>
 
@@ -617,9 +621,9 @@ tags:
 
 **要求**
 
-- **击杀／射击** **击杀** ｜ 目标：任意目标 ｜ **×10** —— 在海岸线或立交桥走私者营地范围内消灭任意目标
+- **击杀／射击** **击杀** ｜ 目标：任意地点 ｜ **×10** —— 在海岸线或立交桥走私者营地范围内消灭任意目标
 
-- **完成奖励**：经验 **12,000** ｜ **欧元** ×450 ｜ **一包螺钉** ×2
+- **完成奖励**：经验 **3,000** ｜ **欧元** ×450 ｜ **一包螺钉** ×2
   - 声望：**Skier** +0.1
 
 <h3 id="q22" data-qid="675c3582f6ddc329a90f9c6d">私人俱乐部<a class="headerlink" href="#q22" title="Permanent link">&para;</a></h3>
@@ -639,7 +643,7 @@ tags:
 - **找任务物品** **Skier的钱包** —— 在海关找到并获取 Skier 的钱包
 - **交任务物品** **Skier的钱包** —— 上交找到的物品
 
-- **完成奖励**：经验 **11,000** ｜ **欧元** ×450
+- **完成奖励**：经验 **3,000** ｜ **欧元** ×450
   - 声望：**Skier** +0.1
 
 <h3 id="q23" data-qid="64f6aafd67e11a7c6206e0d0">秘制食谱<a class="headerlink" href="#q23" title="Permanent link">&para;</a></h3>
@@ -671,9 +675,11 @@ tags:
 
 <h3 id="q24" data-qid="5b478eca86f7744642012254">维他命<a class="headerlink" href="#q24" title="Permanent link">&para;</a></h3>
 
-**Skier** ｜ 需 **Lv0** ｜ **无前置** ｜ 英文名 **Vitamins**
+**Skier** ｜ 需 **Lv0** ｜ **无前置** ｜ 英文名 **Vitamins Bear**
 
 <a href="quest.md?id=5b478eca86f7744642012254">💬 商人台词 →</a>
+
+`仅限 **BEAR**`
 
 **出发前必带**
 
@@ -700,11 +706,11 @@ tags:
 
 <h3 id="q25" data-qid="639dbaf17c898a131e1cffff">老赖<a class="headerlink" href="#q25" title="Permanent link">&para;</a></h3>
 
-**Skier** ｜ 需 **Lv0** ｜ **无前置** ｜ 英文名 **Debtor**
+**Skier** ｜ 需 **Lv0** ｜ **无前置** ｜ 英文名 **Debtor Bear**
 
 <a href="quest.md?id=639dbaf17c898a131e1cffff">💬 商人台词 →</a>
 
-`地图：塔科夫街区`
+`地图：塔科夫街区` ｜ `仅限 **BEAR**`
 
 **接取条件**
 
@@ -716,7 +722,7 @@ tags:
 - **到访** —— 在塔科夫街区找到私人监狱看守的公寓房间
 - **交物品** **铁门钥匙** —— 上交物品：铁门钥匙
 
-- **完成奖励**：经验 **13,200** ｜ **欧元** ×1,000
+- **完成奖励**：经验 **10,000** ｜ **欧元** ×1,000
   - 声望：**Skier** +0.25
 - **接取即得**：**Chekannaya 15号公寓钥匙** ×1
 
@@ -765,7 +771,7 @@ tags:
 - **找任务物品** **Lightkeeper 的箱子** —— 在森林找到并获取 RPG 弹药包裹
 - **交任务物品** **Lightkeeper 的箱子** —— 上交包裹
 
-- **完成奖励**：经验 **28,000** ｜ **欧元** ×1,650 ｜ **SIG MCX SPEAR 6.8x51突击步枪 默认** ×1 ｜ **6.8x51毫米 SIG FMJ** ×51 ｜ **Lancer L7AWM 7.62x51 AR-10 20发弹匣** ×3
+- **完成奖励**：经验 **28,000** ｜ **欧元** ×1,650 ｜ **SIG MCX SPEAR 6.8x51突击步枪 默认** ×1 ｜ **6.8x51毫米 SIG FMJ** ×80 ｜ **Lancer L7AWM 7.62x51 AR-10 20发弹匣** ×3
 
 **失败**
 
@@ -845,11 +851,11 @@ tags:
 
 <h3 id="q31" data-qid="639135c3744e452011470807">软禁<a class="headerlink" href="#q31" title="Permanent link">&para;</a></h3>
 
-**Skier** ｜ 需 **Lv0** ｜ **无前置** ｜ 英文名 **House Arrest**
+**Skier** ｜ 需 **Lv0** ｜ **无前置** ｜ 英文名 **House Arrest Usec**
 
 <a href="quest.md?id=639135c3744e452011470807">💬 商人台词 →</a>
 
-`地图：塔科夫街区`
+`地图：塔科夫街区` ｜ `仅限 **USEC**`
 
 **出发前必带**
 
@@ -913,7 +919,7 @@ tags:
 
 **要求**
 
-- **击杀／射击** **击杀** ｜ 目标：任意目标 ｜ **×4** —— 消灭灯塔或海岸线海边与主路上的 Scav
+- **击杀／射击** **击杀** ｜ 目标：任意地点 ｜ **×7** —— 消灭灯塔或海岸线海边与主路上的 Scav
 
 - **完成奖励**：经验 **28,000** ｜ **欧元** ×1,650
   - 声望：**Skier** +0.75
@@ -962,7 +968,7 @@ tags:
 
 **要求**
 
-- **击杀／射击** **击杀** ｜ 目标：任意目标 ｜ **×10** ｜ 限定武器：伯莱塔 M9A3 9x19 手枪／列别杰夫 PL-15 9x19 手枪／柯尔特 M45A1 .45 ACP 手枪／斯捷奇金 APB 9x18PM 消音型自动手枪 —— 在工厂使用手枪消灭任意敌对目标
+- **击杀／射击** **击杀** ｜ 目标：任意地点 ｜ **×10** ｜ 限定武器：伯莱塔 M9A3 9x19 手枪／列别杰夫 PL-15 9x19 手枪／柯尔特 M45A1 .45 ACP 手枪／斯捷奇金 APB 9x18PM 消音型自动手枪 —— 在工厂使用手枪消灭任意敌对目标
 
 - **完成奖励**：经验 **10,000** ｜ **欧元** ×450
   - 声望：**Skier** +0.25
@@ -1006,7 +1012,33 @@ tags:
 - **完成奖励**：经验 **10,000** ｜ **欧元** ×1,000
   - 声望：**Skier** +0.25
 
-<h3 id="q38" data-qid="64f5e20652fc01298e2c61e3">好吃到上瘾<a class="headerlink" href="#q38" title="Permanent link">&para;</a></h3>
+<h3 id="q38" data-qid="6a763f35ce9a947b4d0918b6">圈地行动<a class="headerlink" href="#q38" title="Permanent link">&para;</a></h3>
+
+**Skier** ｜ 需 **Lv7** ｜ 前置 **1** 个 ｜ 英文名 **Scope the Clearing**
+
+<a href="quest.md?id=6a763f35ce9a947b4d0918b6">💬 商人台词 →</a>
+
+`地图：灯塔`
+
+**出发前必带**
+
+- **物品**：**WIFI摄像头**（地图：灯塔）
+
+> 📐 **这一栏是「带什么」，[下面的「要求」是「做什么」** ——两栏分开是因为它们回答的是不同的问题。判定口径：目标类型为 `放置 / 标记 / 使用` 的才进这一栏，来源 `scripts/data/quests_carrier.json`（由 `scripts/gen_quest_carrier.py` 生成）。
+
+**接取条件**
+
+- **前置任务**：**熟悉的面孔……**（Skier）
+
+**要求**
+
+- **放置物品** **WIFI摄像头** —— 在灯塔的走私列车平台放置第一台 Wi-Fi 摄像头
+- **放置物品** **WIFI摄像头** —— 在灯塔的走私列车平台放置第二台 Wi-Fi 摄像头
+- **放置物品** **WIFI摄像头** —— 在灯塔的森林中转点放置第三台 Wi-Fi 摄像头
+
+- **完成奖励**：经验 **15,000** ｜ **欧元** ×1,800 ｜ **NL545 (GP) 5.45x39 突击步枪** ×1 ｜ **Magpul PMAG 30 GEN M3 5.45x39 30发 AK 弹匣 (FDE)** ×3 ｜ **5.45x39mm 7N40 弹药包（120发装）** ×1
+
+<h3 id="q39" data-qid="64f5e20652fc01298e2c61e3">好吃到上瘾<a class="headerlink" href="#q39" title="Permanent link">&para;</a></h3>
 
 **Skier** ｜ 需 **Lv7** ｜ **无前置** ｜ 英文名 **Beyond the Red Meat**
 
@@ -1033,7 +1065,7 @@ tags:
 - **完成奖励**：经验 **10,000** ｜ **欧元** ×1,000
   - 声望：**Skier** +0.25
 
-<h3 id="q39" data-qid="5b4795fb86f7745876267770">愿者上钩<a class="headerlink" href="#q39" title="Permanent link">&para;</a></h3>
+<h3 id="q40" data-qid="5b4795fb86f7745876267770">愿者上钩<a class="headerlink" href="#q40" title="Permanent link">&para;</a></h3>
 
 **Skier** ｜ 需 **Lv7** ｜ **无前置** ｜ 英文名 **Chumming**
 
@@ -1058,7 +1090,25 @@ tags:
   - 声望：**Skier** +0.25
 - **接取即得**：**金项链** ×4
 
-<h3 id="q40" data-qid="597a0e5786f77426d66c0636">化学品 - 3<a class="headerlink" href="#q40" title="Permanent link">&para;</a></h3>
+<h3 id="q41" data-qid="6a763df2161e4b45b1015663">熟悉的面孔……<a class="headerlink" href="#q41" title="Permanent link">&para;</a></h3>
+
+**Skier** ｜ 需 **Lv7** ｜ **无前置** ｜ 英文名 **A Familiar Face**
+
+<a href="quest.md?id=6a763df2161e4b45b1015663">💬 商人台词 →</a>
+
+`地图：灯塔`
+
+**接取条件**
+
+- **接取门槛**：**Skier** 忠诚 **LL2**
+
+**要求**
+
+- **撤离** **装甲列车** ｜ 撤离点状态：幸存／匆匆逃离 —— 穿着 Kirasa-N 或 NFM THOR CRV 防弹衣，从灯塔经装甲列车撤离
+
+- **完成奖励**：经验 **15,000** ｜ **欧元** ×1,800 ｜ **CENS ProFlex DX5 战术耳塞** ×2
+
+<h3 id="q42" data-qid="597a0e5786f77426d66c0636">化学品 - 3<a class="headerlink" href="#q42" title="Permanent link">&para;</a></h3>
 
 **Skier** ｜ 需 **Lv9** ｜ 前置 **1** 个 ｜ 英文名 **Chemical Part 3**
 
@@ -1079,7 +1129,7 @@ tags:
 - **完成奖励**：经验 **10,000** ｜ **欧元** ×1,000 ｜ **ORSIS T-5000M 7.62x51 栓动式狙击步枪 默认** ×1 ｜ **7.62x51mm M80 弹药包（20发装）** ×1
   - 解锁购买：**ORSIS T-5000M 7.62x51 栓动式狙击步枪 默认（Skier LL2）**
 
-<h3 id="q41" data-qid="597a0f5686f774273b74f676">化学品 - 4<a class="headerlink" href="#q41" title="Permanent link">&para;</a></h3>
+<h3 id="q43" data-qid="597a0f5686f774273b74f676">化学品 - 4<a class="headerlink" href="#q43" title="Permanent link">&para;</a></h3>
 
 **Skier** ｜ 需 **Lv9** ｜ 前置 **1** 个 ｜ 英文名 **Chemical Part 4**
 
@@ -1111,7 +1161,7 @@ tags:
   - **任务状态** **大客户** ｜ 状态：完成
   - **任务状态** **出于好奇** ｜ 状态：完成
 
-<h3 id="q42" data-qid="665eec1f5e47a79f8605565a">口干舌燥 - 养家糊口<a class="headerlink" href="#q42" title="Permanent link">&para;</a></h3>
+<h3 id="q44" data-qid="665eec1f5e47a79f8605565a">口干舌燥 - 养家糊口<a class="headerlink" href="#q44" title="Permanent link">&para;</a></h3>
 
 **Skier** ｜ 需 **Lv9** ｜ 前置 **1** 个 ｜ 英文名 **Thirsty Breadwinner**
 
@@ -1128,7 +1178,7 @@ tags:
 
 - **完成奖励**：经验 **10,000** ｜ **欧元** ×1,000 ｜ **野营燃料桶** ×1
 
-<h3 id="q43" data-qid="665eec4a4dfc83b0ed0a9dca">口干舌燥 - 送货服务<a class="headerlink" href="#q43" title="Permanent link">&para;</a></h3>
+<h3 id="q45" data-qid="665eec4a4dfc83b0ed0a9dca">口干舌燥 - 送货服务<a class="headerlink" href="#q45" title="Permanent link">&para;</a></h3>
 
 **Skier** ｜ 需 **Lv9** ｜ 前置 **1** 个 ｜ 英文名 **Thirsty Delivery**
 
@@ -1154,7 +1204,7 @@ tags:
 - **完成奖励**：经验 **10,000** ｜ **武器箱** ×1
 - **接取即得**：**5升丙烷罐** ×2
 
-<h3 id="q44" data-qid="59c93e8e86f7742a406989c4">收买人心<a class="headerlink" href="#q44" title="Permanent link">&para;</a></h3>
+<h3 id="q46" data-qid="59c93e8e86f7742a406989c4">收买人心<a class="headerlink" href="#q46" title="Permanent link">&para;</a></h3>
 
 **Skier** ｜ 需 **Lv9** ｜ 前置 **1** 个 ｜ 英文名 **Loyalty Buyout**
 
@@ -1171,7 +1221,7 @@ tags:
 - **完成奖励**：—（无物品或经验奖励）
   - 声望：**Skier** +0.25
 
-<h3 id="q45" data-qid="5a27d2af86f7744e1115b323">西方来客 - 2<a class="headerlink" href="#q45" title="Permanent link">&para;</a></h3>
+<h3 id="q47" data-qid="5a27d2af86f7744e1115b323">西方来客 - 2<a class="headerlink" href="#q47" title="Permanent link">&para;</a></h3>
 
 **Skier** ｜ 需 **Lv9** ｜ 前置 **1** 个 ｜ 英文名 **Friend From the West Part 2**
 
@@ -1191,7 +1241,7 @@ tags:
 
 ## Lv10–19 ｜ 4 个任务
 
-<h3 id="q46" data-qid="66058cb22cee99303f1ba067">赚点快钱 - 1（PVP）<a class="headerlink" href="#q46" title="Permanent link">&para;</a></h3>
+<h3 id="q48" data-qid="66058cb22cee99303f1ba067">赚点快钱 - 1（PVP）<a class="headerlink" href="#q48" title="Permanent link">&para;</a></h3>
 
 **Skier** ｜ 需 **Lv10** ｜ **无前置** ｜ 英文名 **Easy Money Part 1 Pvp Zone**
 
@@ -1217,7 +1267,7 @@ tags:
   - 解锁商人等级：**Ref（竞技场裁判）**
 - **接取即得**：**竞技场广告海报** ×3
 
-<h3 id="q47" data-qid="666314c3acf8442f8b0531a3">一报还一报<a class="headerlink" href="#q47" title="Permanent link">&para;</a></h3>
+<h3 id="q49" data-qid="666314c3acf8442f8b0531a3">一报还一报<a class="headerlink" href="#q49" title="Permanent link">&para;</a></h3>
 
 **Skier** ｜ 需 **Lv12** ｜ 前置 **1** 个 ｜ 英文名 **Proper Comeback**
 
@@ -1241,7 +1291,7 @@ tags:
 
 - **完成奖励**：经验 **65,000** ｜ **欧元** ×2,400 ｜ **金蛋** ×2 ｜ **Tetriz便携式游戏机** ×2
 
-<h3 id="q48" data-qid="666314bf1cd52e3d040a2e78">严词指控<a class="headerlink" href="#q48" title="Permanent link">&para;</a></h3>
+<h3 id="q50" data-qid="666314bf1cd52e3d040a2e78">严词指控<a class="headerlink" href="#q50" title="Permanent link">&para;</a></h3>
 
 **Skier** ｜ 需 **Lv12** ｜ 前置 **1** 个 ｜ 英文名 **Serious Allegations**
 
@@ -1260,7 +1310,7 @@ tags:
 
 - **完成奖励**：经验 **28,000** ｜ **欧元** ×1,650 ｜ **L3Harris AN/PVS-14 单筒夜视仪** ×1 ｜ **AN/PVS-14 Norotos 双燕尾槽安装座** ×1 ｜ **Norotos钛合金高级战术支架** ×1
 
-<h3 id="q49" data-qid="666314bc1d3ec95634095e77">高光时刻<a class="headerlink" href="#q49" title="Permanent link">&para;</a></h3>
+<h3 id="q51" data-qid="666314bc1d3ec95634095e77">高光时刻<a class="headerlink" href="#q51" title="Permanent link">&para;</a></h3>
 
 **Skier** ｜ 需 **Lv12** ｜ 前置 **1** 个 ｜ 英文名 **Minute of Fame**
 
@@ -1278,11 +1328,10 @@ tags:
 - **交任务物品** **游戏杂志** —— 上交找到的物品
 
 - **完成奖励**：经验 **28,000** ｜ **欧元** ×1,650 ｜ **AWC Thor PSR XL多口径消音器** ×2 ｜ **AWC PSR 7.62x51 AR-10 膛口制退器** ×2 ｜ **SIG Sauer SRD762Ti 7.62x51 消音器** ×2
-  - 外观解锁：**脏天花板**
 
 ## Lv20–29 ｜ 4 个任务
 
-<h3 id="q50" data-qid="6179b4f16e9dd54ac275e407">失踪货物<a class="headerlink" href="#q50" title="Permanent link">&para;</a></h3>
+<h3 id="q52" data-qid="6179b4f16e9dd54ac275e407">失踪货物<a class="headerlink" href="#q52" title="Permanent link">&para;</a></h3>
 
 **Skier** ｜ 需 **Lv22** ｜ **无前置** ｜ 英文名 **Missing Cargo**
 
@@ -1303,7 +1352,7 @@ tags:
 - **完成奖励**：经验 **28,000** ｜ **欧元** ×1,650
   - 声望：**Skier** +0.75
 
-<h3 id="q51" data-qid="60896888e4a85c72ef3fa300">绝密技术<a class="headerlink" href="#q51" title="Permanent link">&para;</a></h3>
+<h3 id="q53" data-qid="60896888e4a85c72ef3fa300">绝密技术<a class="headerlink" href="#q53" title="Permanent link">&para;</a></h3>
 
 **Skier** ｜ 需 **Lv22** ｜ **无前置** ｜ 英文名 **Classified Technologies**
 
@@ -1323,7 +1372,7 @@ tags:
 - **完成奖励**：经验 **28,000** ｜ **欧元** ×1,650
   - 声望：**Skier** +0.75
 
-<h3 id="q52" data-qid="671a49f77d49aea42c029b5f">诱人新货<a class="headerlink" href="#q52" title="Permanent link">&para;</a></h3>
+<h3 id="q54" data-qid="671a49f77d49aea42c029b5f">诱人新货<a class="headerlink" href="#q54" title="Permanent link">&para;</a></h3>
 
 **Skier** ｜ 需 **Lv22** ｜ **无前置** ｜ 英文名 **Irresistible**
 
@@ -1350,7 +1399,7 @@ tags:
 - **完成奖励**：经验 **28,000** ｜ **欧元** ×1,650 ｜ **MPS Auto Assault-12 Gen 1 12铅径自动霰弹枪 默认** ×1 ｜ **12/70 箭形弹 弹药包（25发装）** ×2
   - 解锁购买：**MPS Auto Assault-12 Gen 1 12铅径自动霰弹枪 默认（Skier LL3）**
 
-<h3 id="q53" data-qid="67a097379f2068e74603c6ac">绝对威信<a class="headerlink" href="#q53" title="Permanent link">&para;</a></h3>
+<h3 id="q55" data-qid="67a097379f2068e74603c6ac">绝对威信<a class="headerlink" href="#q55" title="Permanent link">&para;</a></h3>
 
 **Skier** ｜ 需 **Lv26** ｜ 前置 **1** 个 ｜ 英文名 **Indisputable Authority**
 
@@ -1372,7 +1421,7 @@ tags:
 
 ## Lv30–39 ｜ 5 个任务
 
-<h3 id="q54" data-qid="639135cd8ba6894d155e77cb">软禁 - 2<a class="headerlink" href="#q54" title="Permanent link">&para;</a></h3>
+<h3 id="q56" data-qid="639135cd8ba6894d155e77cb">软禁 - 2<a class="headerlink" href="#q56" title="Permanent link">&para;</a></h3>
 
 **Skier** ｜ 需 **Lv33** ｜ 前置 **1** 个 ｜ 英文名 **House Arrest Part 2**
 
@@ -1400,7 +1449,7 @@ tags:
 - **完成奖励**：经验 **29,200** ｜ **卢布** ×114,000 ｜ **TDI KRISS Vector Gen.2 9x19 冲锋枪 默认** ×1
   - 声望：**Skier** +0.03
 
-<h3 id="q55" data-qid="5c0bdb5286f774166e38eed4">坚如燧石<a class="headerlink" href="#q55" title="Permanent link">&para;</a></h3>
+<h3 id="q57" data-qid="5c0bdb5286f774166e38eed4">坚如燧石<a class="headerlink" href="#q57" title="Permanent link">&para;</a></h3>
 
 **Skier** ｜ 需 **Lv35** ｜ 前置 **1** 个 ｜ 英文名 **Flint**
 
@@ -1412,13 +1461,13 @@ tags:
 
 **要求**
 
-- **技能等级** **抗压** ｜ **Lv5** —— 达到指定的抗压技能等级
+- **技能等级** **StressResistance** ｜ **Lv5** —— 达到指定的抗压技能等级
 
 - **完成奖励**：经验 **25,100** ｜ **卢布** ×150,000 ｜ **Tarkovskaya瓶装伏特加** ×3 ｜ **瓶装 Pevko 淡啤酒** ×5
   - 声望：**Skier** +0.05
   - 解锁购买：**Miller Bros. Blades M-2 战术剑（Skier LL4）**
 
-<h3 id="q56" data-qid="5c0bbaa886f7746941031d82">一派胡言<a class="headerlink" href="#q56" title="Permanent link">&para;</a></h3>
+<h3 id="q58" data-qid="5c0bbaa886f7746941031d82">一派胡言<a class="headerlink" href="#q58" title="Permanent link">&para;</a></h3>
 
 **Skier** ｜ 需 **Lv38** ｜ **无前置** ｜ 英文名 **Bullshit**
 
@@ -1439,24 +1488,24 @@ tags:
 **要求**
 
 - **放置物品** **Accuracy International AXMC .338 LM 栓动式狙击步枪** —— 将 AXMC 狙击步枪藏匿在灯塔度假村网球场的垃圾堆内
-- **进度计数** **= 1** —— You must not kill Rogues or The Goons on Lighthouse while the task is active　（**可选**）
+- **进度计数** **= 1** —— 任务进行期间不得击杀灯塔的 Rogue 或 The Goons　（**可选**）
 - **放置物品** **劳力土潜水金腕表** —— 将劳力土潜水金腕表藏匿在灯塔度假村网球场的垃圾堆内
-- **进度计数** **= 1** —— You must not kill Rogues or The Goons on Lighthouse while the task is active　（**可选**）
+- **进度计数** **= 1** —— 任务进行期间不得击杀灯塔的 Rogue 或 The Goons　（**可选**）
 - **放置物品** **军用闪存装置** —— 将军用闪存装置藏匿在灯塔度假村网球场的垃圾堆内
-- **进度计数** **= 1** —— You must not kill Rogues or The Goons on Lighthouse while the task is active　（**可选**）
+- **进度计数** **= 1** —— 任务进行期间不得击杀灯塔的 Rogue 或 The Goons　（**可选**）
 
 - **完成奖励**：经验 **65,000** ｜ **欧元** ×2,400 ｜ **Saiga-12K 12 铅径自动霰弹枪 COMP M4** ×1 ｜ **12/70 箭形弹 弹药包（25发装）** ×2
   - 声望：**Skier** +1.5
-  - 技能：**抗压** +4 级
-  - 技能：**搜索** +4 级
+  - 技能：**StressResistance** +4 级
+  - 技能：**Search** +4 级
   - 解锁购买：**Saiga-12K 12 铅径自动霰弹枪 COMP M4（Skier LL4）**
 
 **失败**
 
 - **失败条件**：
-  - **击杀／射击** **击杀** ｜ 目标：Big Pipe／Birdeye／游荡者／Knight —— 任务进行期间不得击杀海关的 Scav
+  - **击杀／射击** **击杀** ｜ 目标：Big Pipe／Birdeye／游荡者／Knight
 
-<h3 id="q57" data-qid="5c0bc91486f7746ab41857a2">大音希声<a class="headerlink" href="#q57" title="Permanent link">&para;</a></h3>
+<h3 id="q59" data-qid="5c0bc91486f7746ab41857a2">大音希声<a class="headerlink" href="#q59" title="Permanent link">&para;</a></h3>
 
 **Skier** ｜ 需 **Lv38** ｜ **无前置** ｜ 英文名 **Silent Caliber**
 
@@ -1468,15 +1517,15 @@ tags:
 
 **要求**
 
-- **击杀／射击** **击杀** ｜ 目标：任意目标 ｜ **×30** ｜ 限定武器：Saiga-12K ver.10 12铅径半自动霰弹枪／MP-133 12 铅径泵动式霰弹枪／雷明顿 Model 870 12铅径泵动式霰弹枪／Mossberg 590A1 12铅径泵动式霰弹枪 ｜ 限定配件：SilencerCo Salvo 12 12 铅径消音器／Hexagon 12K 12 铅径消音器 —— 在储备站、灯塔、中心区或实验室使用消音 12 铅径霰弹枪消灭任意敌对目标
+- **击杀／射击** **击杀** ｜ 目标：任意地点 ｜ **×30** ｜ 限定武器：Saiga-12K ver.10 12铅径半自动霰弹枪／MP-133 12 铅径泵动式霰弹枪／雷明顿 Model 870 12铅径泵动式霰弹枪／Mossberg 590A1 12铅径泵动式霰弹枪 ｜ 限定配件：SilencerCo Salvo 12 12 铅径消音器／Hexagon 12K 12 铅径消音器 —— 在储备站、灯塔、中心区或实验室使用消音 12 铅径霰弹枪消灭任意敌对目标
 
 - **完成奖励**：经验 **65,000** ｜ **欧元** ×2,400 ｜ **MP-155 12铅径半自动霰弹枪 Ultima** ×1
   - 声望：**Skier** +1.5
-  - 技能：**霰弹枪** +4 级
-  - 技能：**专注** +4 级
+  - 技能：**Shotgun** +4 级
+  - 技能：**Attention** +4 级
   - 解锁购买：**Kiba Arms Titan防弹插板（Skier LL3）**／**Custom Arms AGS-74 PRO + 狙击套件 AK 手枪式握把（Skier LL4）**／**Miller Bros. Blades M-2 战术剑（Skier LL4）**
 
-<h3 id="q58" data-qid="671a59e43d73dac1360765cc">致命道具<a class="headerlink" href="#q58" title="Permanent link">&para;</a></h3>
+<h3 id="q60" data-qid="671a59e43d73dac1360765cc">致命道具<a class="headerlink" href="#q60" title="Permanent link">&para;</a></h3>
 
 **Skier** ｜ 需 **Lv38** ｜ 前置 **1** 个 ｜ 英文名 **Dangerous Props**
 
@@ -1489,7 +1538,7 @@ tags:
 
 **要求**
 
-- **击杀／射击** **击杀** ｜ 目标：任意目标 ｜ **×20** ｜ 限定武器：MPS Auto Assault-12 Gen 1 12铅径自动霰弹枪／MPS Auto Assault-12 Gen 2 12铅径自动霰弹枪 —— 使用 AA-12 霰弹枪消灭任意目标
+- **击杀／射击** **击杀** ｜ 目标：任意地点 ｜ **×20** ｜ 限定武器：MPS Auto Assault-12 Gen 1 12铅径自动霰弹枪／MPS Auto Assault-12 Gen 2 12铅径自动霰弹枪 —— 使用 AA-12 霰弹枪消灭任意目标
 
 - **完成奖励**：经验 **65,000** ｜ **卢布** ×130,000 ｜ **MPS Auto Assault-12 Gen 2 12铅径自动霰弹枪 默认** ×1 ｜ **12/70 AP-20弹药包（25发装）** ×2
   - 解锁购买：**MPS Auto Assault-12 Gen 2 12铅径自动霰弹枪 默认（Skier LL4）**
@@ -1497,7 +1546,7 @@ tags:
 
 ## Lv40–49 ｜ 3 个任务
 
-<h3 id="q59" data-qid="68400926706e0a55e90b0007">公道价 - 1<a class="headerlink" href="#q59" title="Permanent link">&para;</a></h3>
+<h3 id="q61" data-qid="68400926706e0a55e90b0007">公道价 - 1<a class="headerlink" href="#q61" title="Permanent link">&para;</a></h3>
 
 **Skier** ｜ 需 **Lv45** ｜ 前置 **1** 个 ｜ 英文名 **Fair Price Part 1**
 
@@ -1513,7 +1562,7 @@ tags:
 
 - **完成奖励**：经验 **10,000**
 
-<h3 id="q60" data-qid="68400953506db3b4db0700e7">公道价 - 2<a class="headerlink" href="#q60" title="Permanent link">&para;</a></h3>
+<h3 id="q62" data-qid="68400953506db3b4db0700e7">公道价 - 2<a class="headerlink" href="#q62" title="Permanent link">&para;</a></h3>
 
 **Skier** ｜ 需 **Lv45** ｜ 前置 **1** 个 ｜ 英文名 **Fair Price Part 2**
 
@@ -1533,7 +1582,7 @@ tags:
 
 - **完成奖励**：经验 **28,000**
 
-<h3 id="q61" data-qid="67af4c1d8c9482eca103e477">安慰奖<a class="headerlink" href="#q61" title="Permanent link">&para;</a></h3>
+<h3 id="q63" data-qid="67af4c1d8c9482eca103e477">安慰奖<a class="headerlink" href="#q63" title="Permanent link">&para;</a></h3>
 
 **Skier** ｜ 需 **Lv46** ｜ **无前置** ｜ 英文名 **Consolation Prize**
 
@@ -1544,28 +1593,28 @@ tags:
 **要求**
 
 - **撤离** **×15** ｜ 撤离点状态：幸存／转移 —— 以幸存状态撤离实验室
-- **击杀／射击** **击杀** ｜ 目标：任意目标 ｜ **×100** —— 在实验室消灭任意目标
+- **击杀／射击** **击杀** ｜ 目标：任意地点 ｜ **×100** —— 在实验室消灭任意目标
 
 - **完成奖励**：—（无物品或经验奖励）
-  - 技能：**瞄准训练** +1 级
-  - 技能：**突击步枪** +1 级
-  - 技能：**武器维护** +1 级
+  - 技能：**AimDrills** +1 级
+  - 技能：**Assault** +1 级
+  - 技能：**WeaponTreatment** +1 级
   - 技能：**TroubleShooting** +1 级
-  - 技能：**精确射手步枪** +1 级
-  - 技能：**重机枪** +1 级
-  - 技能：**轻机枪** +1 级
-  - 技能：**近战** +1 级
-  - 技能：**手枪** +1 级
-  - 技能：**左轮手枪** +1 级
-  - 技能：**榴弹发射器** +1 级
-  - 技能：**霰弹枪** +1 级
-  - 技能：**冲锋枪** +1 级
-  - 技能：**投掷物** +1 级
-  - 技能：**下挂发射器** +1 级
+  - 技能：**DMR** +1 级
+  - 技能：**HMG** +1 级
+  - 技能：**LMG** +1 级
+  - 技能：**Melee** +1 级
+  - 技能：**Pistol** +1 级
+  - 技能：**Revolver** +1 级
+  - 技能：**Launcher** +1 级
+  - 技能：**Shotgun** +1 级
+  - 技能：**SMG** +1 级
+  - 技能：**Throwing** +1 级
+  - 技能：**AttachedLauncher** +1 级
 
 ## Lv50–59 ｜ 6 个任务
 
-<h3 id="q62" data-qid="67af4c1cc0e59d55e2010b97">人生之课<a class="headerlink" href="#q62" title="Permanent link">&para;</a></h3>
+<h3 id="q64" data-qid="67af4c1cc0e59d55e2010b97">人生之课<a class="headerlink" href="#q64" title="Permanent link">&para;</a></h3>
 
 **Skier** ｜ 需 **Lv50** ｜ 前置 **1** 个 ｜ 英文名 **A Life Lesson**
 
@@ -1582,17 +1631,17 @@ tags:
 - **交物品** **“凶狠跑刀崽”私酒** ｜ **×20** —— 上交物品：“凶狠跑刀崽”月光
 
 - **完成奖励**：—（无物品或经验奖励）
-  - 技能：**耐力** +1 级
-  - 技能：**力量** +1 级
-  - 技能：**代谢** +1 级
-  - 技能：**魅力** +1 级
-  - 技能：**智力** +1 级
-  - 技能：**藏身处管理** +1 级
-  - 技能：**工艺** +1 级
-  - 技能：**弹匣训练** +1 级
+  - 技能：**Endurance** +1 级
+  - 技能：**Strength** +1 级
+  - 技能：**Metabolism** +1 级
+  - 技能：**Charisma** +1 级
+  - 技能：**Intellect** +1 级
+  - 技能：**HideoutManagement** +1 级
+  - 技能：**Crafting** +1 级
+  - 技能：**MagDrills** +1 级
   - 技能：**TroubleShooting** +1 级
 
-<h3 id="q63" data-qid="67af4c1a6c3ebfd8e6034916">利润保留<a class="headerlink" href="#q63" title="Permanent link">&para;</a></h3>
+<h3 id="q65" data-qid="67af4c1a6c3ebfd8e6034916">利润保留<a class="headerlink" href="#q65" title="Permanent link">&para;</a></h3>
 
 **Skier** ｜ 需 **Lv50** ｜ 前置 **1** 个 ｜ 英文名 **Profit Retention**
 
@@ -1608,18 +1657,18 @@ tags:
 - **交物品** **实体比特币** ｜ **×15** —— 上交物品：实体比特币
 
 - **完成奖励**：—（无物品或经验奖励）
-  - 技能：**工艺** +1 级
-  - 技能：**藏身处管理** +1 级
-  - 技能：**感知** +1 级
-  - 技能：**专注** +1 级
-  - 技能：**搜索** +1 级
-  - 技能：**免疫** +1 级
-  - 技能：**健康** +1 级
-  - 技能：**手术** +1 级
-  - 技能：**活力** +1 级
-  - 技能：**抗压** +1 级
+  - 技能：**Crafting** +1 级
+  - 技能：**HideoutManagement** +1 级
+  - 技能：**Perception** +1 级
+  - 技能：**Attention** +1 级
+  - 技能：**Search** +1 级
+  - 技能：**Immunity** +1 级
+  - 技能：**Health** +1 级
+  - 技能：**Surgery** +1 级
+  - 技能：**Vitality** +1 级
+  - 技能：**StressResistance** +1 级
 
-<h3 id="q64" data-qid="67af4c17f4f1fb58a907f8f6">学无止境<a class="headerlink" href="#q64" title="Permanent link">&para;</a></h3>
+<h3 id="q66" data-qid="67af4c17f4f1fb58a907f8f6">学无止境<a class="headerlink" href="#q66" title="Permanent link">&para;</a></h3>
 
 **Skier** ｜ 需 **Lv50** ｜ 前置 **1** 个 ｜ 英文名 **Never Too Late to Learn**
 
@@ -1637,16 +1686,16 @@ tags:
 
 - **完成奖励**：—（无物品或经验奖励）
   - 技能：**TroubleShooting** +1 级
-  - 技能：**弹匣训练** +1 级
-  - 技能：**工艺** +1 级
-  - 技能：**藏身处管理** +1 级
-  - 技能：**耐力** +1 级
-  - 技能：**力量** +1 级
-  - 技能：**代谢** +1 级
-  - 技能：**魅力** +1 级
-  - 技能：**智力** +1 级
+  - 技能：**MagDrills** +1 级
+  - 技能：**Crafting** +1 级
+  - 技能：**HideoutManagement** +1 级
+  - 技能：**Endurance** +1 级
+  - 技能：**Strength** +1 级
+  - 技能：**Metabolism** +1 级
+  - 技能：**Charisma** +1 级
+  - 技能：**Intellect** +1 级
 
-<h3 id="q65" data-qid="67af4c169d95ad16e004fd86">安全保障<a class="headerlink" href="#q65" title="Permanent link">&para;</a></h3>
+<h3 id="q67" data-qid="67af4c169d95ad16e004fd86">安全保障<a class="headerlink" href="#q67" title="Permanent link">&para;</a></h3>
 
 **Skier** ｜ 需 **Lv50** ｜ **无前置** ｜ 英文名 **Safety Guarantee**
 
@@ -1663,17 +1712,17 @@ tags:
 - **交物品** **Maska-1SCh 防弹面罩（Killa 版）** ｜ **×3** —— 上交物品：Maska-1SCh面罩（Killa版本）
 
 - **完成奖励**：—（无物品或经验奖励）
-  - 技能：**轻型护甲** +1 级
-  - 技能：**重型护甲** +1 级
-  - 技能：**武器维护** +1 级
+  - 技能：**LightVests** +1 级
+  - 技能：**HeavyVests** +1 级
+  - 技能：**WeaponTreatment** +1 级
   - 技能：**TroubleShooting** +1 级
-  - 技能：**隐蔽行动** +1 级
-  - 技能：**瞄准训练** +1 级
-  - 技能：**专注** +1 级
-  - 技能：**感知** +1 级
-  - 技能：**抗压** +1 级
+  - 技能：**CovertMovement** +1 级
+  - 技能：**AimDrills** +1 级
+  - 技能：**Attention** +1 级
+  - 技能：**Perception** +1 级
+  - 技能：**StressResistance** +1 级
 
-<h3 id="q66" data-qid="67af4c1405c58dc6f7056667">有利可图的生意<a class="headerlink" href="#q66" title="Permanent link">&para;</a></h3>
+<h3 id="q68" data-qid="67af4c1405c58dc6f7056667">有利可图的生意<a class="headerlink" href="#q68" title="Permanent link">&para;</a></h3>
 
 **Skier** ｜ 需 **Lv50** ｜ **无前置** ｜ 英文名 **Profitable Venture**
 
@@ -1688,17 +1737,17 @@ tags:
 - **交物品** **Trijicon REAP-IR热成像步枪瞄准镜** ｜ **×15** —— 上交物品：Trijicon REAP-IR热成像瞄准镜
 
 - **完成奖励**：—（无物品或经验奖励）
-  - 技能：**抗压** +1 级
-  - 技能：**感知** +1 级
-  - 技能：**专注** +1 级
-  - 技能：**瞄准训练** +1 级
-  - 技能：**隐蔽行动** +1 级
-  - 技能：**轻型护甲** +1 级
-  - 技能：**重型护甲** +1 级
-  - 技能：**武器维护** +1 级
+  - 技能：**StressResistance** +1 级
+  - 技能：**Perception** +1 级
+  - 技能：**Attention** +1 级
+  - 技能：**AimDrills** +1 级
+  - 技能：**CovertMovement** +1 级
+  - 技能：**LightVests** +1 级
+  - 技能：**HeavyVests** +1 级
+  - 技能：**WeaponTreatment** +1 级
   - 技能：**TroubleShooting** +1 级
 
-<h3 id="q67" data-qid="67af4c1991ee75c6d7060a16">站稳脚跟<a class="headerlink" href="#q67" title="Permanent link">&para;</a></h3>
+<h3 id="q69" data-qid="67af4c1991ee75c6d7060a16">站稳脚跟<a class="headerlink" href="#q69" title="Permanent link">&para;</a></h3>
 
 **Skier** ｜ 需 **Lv50** ｜ 前置 **1** 个 ｜ 英文名 **Get a Foothold**
 
@@ -1720,16 +1769,16 @@ tags:
 - **交物品** **米屈肼注射器** ｜ **×30** —— 上交物品：米屈肼注射器
 
 - **完成奖励**：—（无物品或经验奖励）
-  - 技能：**抗压** +1 级
-  - 技能：**活力** +1 级
-  - 技能：**手术** +1 级
-  - 技能：**健康** +1 级
-  - 技能：**免疫** +1 级
-  - 技能：**工艺** +1 级
-  - 技能：**藏身处管理** +1 级
-  - 技能：**感知** +1 级
-  - 技能：**专注** +1 级
-  - 技能：**搜索** +1 级
+  - 技能：**StressResistance** +1 级
+  - 技能：**Vitality** +1 级
+  - 技能：**Surgery** +1 级
+  - 技能：**Health** +1 级
+  - 技能：**Immunity** +1 级
+  - 技能：**Crafting** +1 级
+  - 技能：**HideoutManagement** +1 级
+  - 技能：**Perception** +1 级
+  - 技能：**Attention** +1 级
+  - 技能：**Search** +1 级
 
 ---
 
@@ -1737,6 +1786,6 @@ tags:
 
 ---
 
-**最后更新**: 2026年10月<br>
+**最后更新**: 2026年12月<br>
 **贡献者**: GTX950L<br>
 **License**: CC BY-NC-SA 4.0

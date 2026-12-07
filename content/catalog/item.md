@@ -7,7 +7,7 @@ tags:
 
 # 物品详情（Item Detail）
 
-> 版本基线：2026 年 10 月 ｜ 1.2.0.0（第一赛季 KORD BREACH）｜ 数据来源：tarkov.dev（二级）
+> 版本基线：2026 年 12 月 ｜ 1.3.5.1（第一赛季 KORD BREACH）｜ 数据来源：tarkov.dev（二级）
 > 单件物品的完整页面。数值随版本调整，引用时请附「以游戏内为准」。
 
 <a id="top"></a>
@@ -49,4 +49,4 @@ tags:
 
 ⬆️ **[回到顶部](#top)**
 
-**最后更新**: 2026 年 11 月 ｜ **贡献者** [GTX950L](https://github.com/GTX950L) ｜ **License**: CC BY-NC-SA 4.0
+**最后更新**: 2026 年 12 月 ｜ **贡献者** [GTX950L](https://github.com/GTX950L) ｜ **License**: CC BY-NC-SA 4.0

@@ -4,10 +4,10 @@
    content/entries/story-chapters.md 同源（storylines.json 手维护、与剧情页对账），
    重抓数据或改动上述页面后，要按脚本头部写的顺序重跑。 */
 window.TARKOV_PROGRESS_MANIFEST = {
-  "generated": "2026-10-17",
+  "generated": "2026-12-07",
   "source": "scripts/data/quests.json（json.tarkov.dev/regular，持久 PvP） + scripts/data/hideout.json（同源，含 hideout_zh / items_zh 译名） + scripts/data/storylines.json（手维护，与剧情页对账）",
-  "baseline": "2026-10-17",
-  "total": 503,
+  "baseline": "2026-12-07",
+  "total": 506,
   "traders": [
     {
       "slug": "mechanic",
@@ -22,7 +22,7 @@ window.TARKOV_PROGRESS_MANIFEST = {
     {
       "slug": "skier",
       "name": "Skier",
-      "count": 67
+      "count": 69
     },
     {
       "slug": "jaeger",
@@ -42,7 +42,7 @@ window.TARKOV_PROGRESS_MANIFEST = {
     {
       "slug": "peacekeeper",
       "name": "Peacekeeper",
-      "count": 51
+      "count": 52
     },
     {
       "slug": "fence",
@@ -67,13 +67,13 @@ window.TARKOV_PROGRESS_MANIFEST = {
   ],
   "items": {
     "threshold": 3,
-    "total": 78,
+    "total": 79,
     "note": "「任务数」是有多少个任务需要它；「合计数量」是这些任务要求的**总件数**（跨任务求和，不是单次需求）。只列被 3 个及以上任务需要的物品。",
     "list": [
       {
         "name": "WIFI摄像头",
-        "tasks": 7,
-        "qty": 42,
+        "tasks": 8,
+        "qty": 45,
         "traders": "Fence / Skier / Ref / Prapor / Mechanic / Therapist"
       },
       {
@@ -459,6 +459,12 @@ window.TARKOV_PROGRESS_MANIFEST = {
         "tasks": 3,
         "qty": 16,
         "traders": "Jaeger / Therapist"
+      },
+      {
+        "name": "一套工具",
+        "tasks": 3,
+        "qty": 15,
+        "traders": "Peacekeeper / Mechanic / Ragman"
       },
       {
         "name": "金公鸡塑像",
