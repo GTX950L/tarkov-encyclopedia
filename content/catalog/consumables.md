@@ -20,8 +20,8 @@ tags:
 | **叶子分类** | 6 个官方分类：[食物](#食物)、[饮品](#饮品)、[急救包](#急救包)、[药物](#药物)、[兴奋剂](#兴奋剂)、[医疗用品](#医疗用品) |
 | **获取方式** | 站内收录的**固定**渠道：`商人出售` / `以物换物` / `制作`。本页 **56 / 89 件**有至少一条（商人出售 25 ｜ 以物换物 23 ｜ 制作 43）；`—` **不是「拿不到」**，只表示站内没收录它的固定渠道 —— 那类得靠搜刮或跳蚤市场，而这两样站内不给点位（判据见[战利品分布](../entries/loot.md)）|
 | **数据来源** | `json.tarkov.dev` 的 `itemCategories` 树与 `items` 接口，二级来源 |
-| **数据截至** | 2026-11-03（上游 `updated` 字段的最新日期） |
-| **抓取日期** | 2026-11-03（本站缓存写入日，非数据时效） |
+| **数据截至** | 2026-12-07（上游 `updated` 字段的最新日期） |
+| **抓取日期** | 2026-12-07（本站缓存写入日，非数据时效） |
 | **配套页面** | [物品图鉴总览](index.md) ｜ [任务需求物品反查](../quests/item-lookup.md) ｜ [配方速查表](../docs/recipes.md) |
 
 ---
@@ -131,7 +131,7 @@ Emelya黑麦面包块　黑麦面包块　士腻架能量棒　方便面　Alyon
 | 1 | <img class="tk-ic" src="../assets/items/icons/5755356824597772cb798962.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> AI-2急救组合 | `ai-2-medkit` | 0.135 千克 | 总治疗量 100；单次治疗上限 50；轻出血耗血 不耗血；使用时间 2 秒；可治 （共 6 项） | 商人出售 / 制作 | 6,650 卢布，需 Therapist 1 级 | 2,121 卢布（4 家最高） |
 | 2 | <img class="tk-ic" src="../assets/items/icons/590c678286f77426c9660122.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> IFAK单兵急救包 | `ifak-individual-first-aid-kit` | 0.5 千克 | 总治疗量 300；单次治疗上限 50；轻出血耗血 30；使用时间 3 秒；可治 轻出血、重出血（共 6 项） | 商人出售 / 以物换物 / 制作 | 43,602 卢布，需 Therapist 3 级 | 9,695 卢布（4 家最高） |
 | 3 | <img class="tk-ic" src="../assets/items/icons/544fb45d4bdc2dee738b4568.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> Salewa急救包 | `salewa-first-aid-kit` | 0.6 千克 | 总治疗量 400；单次治疗上限 85；轻出血耗血 45；使用时间 3 秒；可治 轻出血、重出血（共 6 项） | 商人出售 / 以物换物 / 制作 | 37,126 卢布，需 Therapist 1 级 | 7,695 卢布（4 家最高） |
-| 4 | <img class="tk-ic" src="../assets/items/icons/60098ad7c2240c0fe85c570a.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> AFAK单兵急救包 | `afak-tactical-individual-first-aid-kit` | 0.8 千克 | 总治疗量 400；单次治疗上限 60；轻出血耗血 30；使用时间 3 秒；可治 轻出血、重出血（共 6 项） | 商人出售 / 制作 | 75,869 卢布，需 Peacekeeper 4 级 | 16,972 卢布（4 家最高） |
+| 4 | <img class="tk-ic" src="../assets/items/icons/60098ad7c2240c0fe85c570a.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> AFAK单兵急救包 | `afak-tactical-individual-first-aid-kit` | 0.8 千克 | 总治疗量 400；单次治疗上限 60；轻出血耗血 30；使用时间 3 秒；可治 轻出血、重出血（共 6 项） | 商人出售 / 制作 | 76,190 卢布，需 Peacekeeper 4 级 | 16,972 卢布（4 家最高） |
 | 5 | <img class="tk-ic" src="../assets/items/icons/590c661e86f7741e566b646a.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 车载急救包 | `car-first-aid-kit` | 1 千克 | 总治疗量 220；单次治疗上限 70；轻出血耗血 50；使用时间 3 秒；可治 轻出血（共 6 项） | 商人出售 / 以物换物 | 11,817 卢布，需 Therapist 1 级 | 3,769 卢布（4 家最高） |
 | 6 | <img class="tk-ic" src="../assets/items/icons/590c657e86f77412b013051d.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> Grizzly急救包 | `grizzly-medical-kit` | 1.6 千克 | 总治疗量 1800；单次治疗上限 175；轻出血耗血 40；使用时间 5 秒；可治 轻出血、重出血、骨折、震荡伤（共 6 项） | 商人出售 / 以物换物 / 制作 | 79,883 卢布，需 Therapist 4 级 | 14,297 卢布（4 家最高） |
 
@@ -158,17 +158,16 @@ AI-2急救组合　IFAK单兵急救包　Salewa急救包　AFAK单兵急救包�
 | 1 | <img class="tk-ic" src="../assets/items/icons/544fb37f4bdc2dee738b4567.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 安乃近止痛药 | `analgin-painkillers` | 0.01 千克 | 使用时间 3 秒；可治 疼痛；止痛持续 80 秒；能量影响 0；水分影响 0 | 商人出售 / 以物换物 | 8,557 卢布，需 Therapist 1 级 | 2,325 卢布（4 家最高） |
 | 2 | <img class="tk-ic" src="../assets/items/icons/5755383e24597772cb798966.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 凡士林 | `vaseline-balm` | 0.016 千克 | 使用时间 6 秒；可治 疼痛；止痛持续 300 秒；能量影响 -9；水分影响 -9 | 制作 | — | 6,056 卢布（4 家最高） |
 | 3 | <img class="tk-ic" src="../assets/items/icons/5751a89d24597722aa0e8db0.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 金星软膏 | `golden-star-balm` | 0.016 千克 | 使用时间 7 秒；可治 疼痛、震荡伤；止痛持续 350 秒；能量影响 -19；水分影响 0 | — | — | 11,786 卢布（4 家最高） |
-| 4 | <img class="tk-ic" src="../assets/items/icons/544fb3f34bdc2d03748b456a.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 吗啡注射器 | `morphine-injector` | 0.05 千克 | 使用时间 2 秒；可治 疼痛、震荡伤；止痛持续 300 秒；能量影响 -10；水分影响 -15 | 商人出售 / 制作 | 36,581 卢布，需 Therapist 4 级 | 10,324 卢布（4 家最高） |
-| 5 | <img class="tk-ic" src="../assets/items/icons/590c695186f7741e566b64a2.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 力百汀抗生素药片 | `augmentin-antibiotic-pills` | 0.07 千克 | 使用时间 5 秒；可治 疼痛；止痛持续 150 秒；能量影响 5；水分影响 -5 | 商人出售 | 45,147 卢布，需 Therapist 4 级 | 5,615 卢布（4 家最高） |
-| 6 | <img class="tk-ic" src="../assets/items/icons/5af0548586f7743a532b7e99.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 布洛芬止痛药 | `ibuprofen-painkillers` | 0.07 千克 | 使用时间 5 秒；可治 疼痛、震荡伤；止痛持续 280 秒；能量影响 0；水分影响 -17 | 以物换物 | — | 10,295 卢布（4 家最高） |
+| 4 | <img class="tk-ic" src="../assets/items/icons/590c695186f7741e566b64a2.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 力百汀抗生素药片 | `augmentin-antibiotic-pills` | 0.07 千克 | 使用时间 5 秒；可治 疼痛；止痛持续 150 秒；能量影响 5；水分影响 -5 | 商人出售 | 45,147 卢布，需 Therapist 4 级 | 5,615 卢布（4 家最高） |
+| 5 | <img class="tk-ic" src="../assets/items/icons/5af0548586f7743a532b7e99.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 布洛芬止痛药 | `ibuprofen-painkillers` | 0.07 千克 | 使用时间 5 秒；可治 疼痛、震荡伤；止痛持续 280 秒；能量影响 0；水分影响 -17 | 以物换物 | — | 10,295 卢布（4 家最高） |
 
 </div>
 
-> 本分类 **6 件**。价格取各商人中的最优价；「商人最低售价」栏附商人与等级要求，「最高回收」栏标注参与回收的商人数。
+> 本分类 **5 件**。价格取各商人中的最优价；「商人最低售价」栏附商人与等级要求，「最高回收」栏标注参与回收的商人数。
 
-<details><summary>本分类 6 件的名称一览（点开可浏览；站内搜索靠它命中物品名）</summary>
+<details><summary>本分类 5 件的名称一览（点开可浏览；站内搜索靠它命中物品名）</summary>
 
-安乃近止痛药　凡士林　金星软膏　吗啡注射器　力百汀抗生素药片　布洛芬止痛药
+安乃近止痛药　凡士林　金星软膏　力百汀抗生素药片　布洛芬止痛药
 
 </details>
 
@@ -200,17 +199,18 @@ AI-2急救组合　IFAK单兵急救包　Salewa急救包　AFAK单兵急救包�
 | 16 | <img class="tk-ic" src="../assets/items/icons/5c0e534186f7747fa1419867.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> eTG-change 再生兴奋剂注射器 | `etg-change-regenerative-stimulant-injector` | 0.05 千克 | 使用时间 2 秒；可治 震荡伤 | 以物换物 / 制作 | — | 19,293 卢布（5 家最高） |
 | 17 | <img class="tk-ic" src="../assets/items/icons/5fca138c2a7b221b2852a5c6.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> xTG-12 解毒剂注射器 | `xtg-12-antidote-injector` | 0.05 千克 | 使用时间 2 秒；可治  | 制作 | — | 41,106 卢布（5 家最高） |
 | 18 | <img class="tk-ic" src="../assets/items/icons/637b6251104668754b72f8f9.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 人造血（蓝血）注射器 | `perfotoran-blue-blood-stimulant-injector` | 0.05 千克 | 使用时间 2 秒；可治 中毒、轻出血、重出血 | 制作 | — | 33,660 卢布（5 家最高） |
-| 19 | <img class="tk-ic" src="../assets/items/icons/637b620db7afa97bfc3d7009.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 曲马多注射器 | `trimadol-stimulant-injector` | 0.05 千克 | 使用时间 2 秒；可治 疼痛、震荡伤 | — | — | 30,600 卢布（5 家最高） |
-| 20 | <img class="tk-ic" src="../assets/items/icons/5ed5160a87bb8443d10680b5.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 米屈肼注射器 | `meldonin-injector` | 0.05 千克 | 使用时间 2 秒；可治  | — | — | 28,509 卢布（5 家最高） |
-| 21 | <img class="tk-ic" src="../assets/items/icons/5c10c8fd86f7743d7d706df3.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 肾上腺素注射器 | `adrenaline-injector` | 0.05 千克 | 使用时间 2 秒；可治 疼痛、震荡伤 | 商人出售 / 以物换物 | 50,289 卢布，需 Therapist 4 级 | 16,044 卢布（5 家最高） |
+| 19 | <img class="tk-ic" src="../assets/items/icons/544fb3f34bdc2d03748b456a.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 吗啡注射器 | `morphine-injector` | 0.05 千克 | 使用时间 2 秒；可治 疼痛、震荡伤 | 商人出售 / 制作 | 36,581 卢布，需 Therapist 4 级 | 10,324 卢布（5 家最高） |
+| 20 | <img class="tk-ic" src="../assets/items/icons/637b620db7afa97bfc3d7009.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 曲马多注射器 | `trimadol-stimulant-injector` | 0.05 千克 | 使用时间 2 秒；可治 疼痛、震荡伤 | — | — | 30,600 卢布（5 家最高） |
+| 21 | <img class="tk-ic" src="../assets/items/icons/5ed5160a87bb8443d10680b5.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 米屈肼注射器 | `meldonin-injector` | 0.05 千克 | 使用时间 2 秒；可治  | — | — | 28,509 卢布（5 家最高） |
+| 22 | <img class="tk-ic" src="../assets/items/icons/5c10c8fd86f7743d7d706df3.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 肾上腺素注射器 | `adrenaline-injector` | 0.05 千克 | 使用时间 2 秒；可治 疼痛、震荡伤 | 商人出售 / 以物换物 | 50,289 卢布，需 Therapist 4 级 | 16,044 卢布（5 家最高） |
 
 </div>
 
-> 本分类 **21 件**。价格取各商人中的最优价；「商人最低售价」栏附商人与等级要求，「最高回收」栏标注参与回收的商人数。
+> 本分类 **22 件**。价格取各商人中的最优价；「商人最低售价」栏附商人与等级要求，「最高回收」栏标注参与回收的商人数。
 
-<details><summary>本分类 21 件的名称一览（点开可浏览；站内搜索靠它命中物品名）</summary>
+<details><summary>本分类 22 件的名称一览（点开可浏览；站内搜索靠它命中物品名）</summary>
 
-2A2-(b-TG) 兴奋剂注射器　3-(b-TG) 兴奋剂注射器　AHF1-M 兴奋剂注射器　L1（去甲肾上腺素）注射器　M.U.L.E. 兴奋剂注射器　Obdolbos 2 鸡尾酒兴奋剂注射器　Obdolbos 鸡尾酒兴奋剂注射器　P22 (22 号化合物) 兴奋剂注射器　PNB (16 号化合物) 兴奋剂注射器　Propital 再生兴奋剂注射器　SJ1 TGLabs 战斗兴奋剂注射器　SJ12 TGLabs 战斗兴奋剂注射器　SJ6 TGLabs 战斗兴奋剂注射器　SJ9 TGLabs 战斗兴奋剂注射器　Zagustin 止血剂注射器　eTG-change 再生兴奋剂注射器　xTG-12 解毒剂注射器　人造血（蓝血）注射器　曲马多注射器　米屈肼注射器　肾上腺素注射器
+2A2-(b-TG) 兴奋剂注射器　3-(b-TG) 兴奋剂注射器　AHF1-M 兴奋剂注射器　L1（去甲肾上腺素）注射器　M.U.L.E. 兴奋剂注射器　Obdolbos 2 鸡尾酒兴奋剂注射器　Obdolbos 鸡尾酒兴奋剂注射器　P22 (22 号化合物) 兴奋剂注射器　PNB (16 号化合物) 兴奋剂注射器　Propital 再生兴奋剂注射器　SJ1 TGLabs 战斗兴奋剂注射器　SJ12 TGLabs 战斗兴奋剂注射器　SJ6 TGLabs 战斗兴奋剂注射器　SJ9 TGLabs 战斗兴奋剂注射器　Zagustin 止血剂注射器　eTG-change 再生兴奋剂注射器　xTG-12 解毒剂注射器　人造血（蓝血）注射器　吗啡注射器　曲马多注射器　米屈肼注射器　肾上腺素注射器
 
 </details>
 
@@ -227,7 +227,7 @@ AI-2急救组合　IFAK单兵急救包　Salewa急救包　AFAK单兵急救包�
 | 1 | <img class="tk-ic" src="../assets/items/icons/544fb25a4bdc2dfb738b4567.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 无菌绷带 | `aseptic-bandage` | 0.04 千克 | 使用时间 2 秒；可治 轻出血 | 商人出售 / 制作 | 2,187 卢布，需 Therapist 1 级 | 594 卢布（4 家最高） |
 | 2 | <img class="tk-ic" src="../assets/items/icons/5e8488fa988a8701445df1e4.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> CALOK-B止血剂 | `calok-b-hemostatic-applicator` | 0.043 千克 | 使用时间 3 秒；可治 重出血 | 商人出售 / 以物换物 / 制作 | 16,516 卢布，需 Therapist 3 级 | 2,330 卢布（4 家最高） |
 | 3 | <img class="tk-ic" src="../assets/items/icons/5751a25924597722c463c472.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 军用绷带 | `army-bandage` | 0.043 千克 | 使用时间 2 秒；可治 轻出血 | 商人出售 / 制作 | 2,279 卢布，需 Therapist 2 级 | 835 卢布（4 家最高） |
-| 4 | <img class="tk-ic" src="../assets/items/icons/60098af40accd37ef2175f27.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> CAT止血带 | `cat-hemostatic-tourniquet` | 0.08 千克 | 使用时间 3 秒；可治 重出血 | 商人出售 | 9,567 卢布，需 Peacekeeper 1 级 | 1,305 卢布（4 家最高） |
+| 4 | <img class="tk-ic" src="../assets/items/icons/60098af40accd37ef2175f27.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> CAT止血带 | `cat-hemostatic-tourniquet` | 0.08 千克 | 使用时间 3 秒；可治 重出血 | 商人出售 | 9,608 卢布，需 Peacekeeper 1 级 | 1,305 卢布（4 家最高） |
 | 5 | <img class="tk-ic" src="../assets/items/icons/5e831507ea0a7c419c2f9bd9.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> Esmarch止血带 | `esmarch-tourniquet` | 0.132 千克 | 使用时间 5 秒；可治 重出血 | 商人出售 | 4,271 卢布，需 Therapist 1 级 | 783 卢布（4 家最高） |
 | 6 | <img class="tk-ic" src="../assets/items/icons/544fb3364bdc2d34748b456a.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 固定夹板 | `immobilizing-splint` | 0.17 千克 | 使用时间 5 秒；可治 骨折 | 商人出售 | 4,290 卢布，需 Therapist 1 级 | 1,210 卢布（4 家最高） |
 | 7 | <img class="tk-ic" src="../assets/items/icons/6937ecf8628ee476240c07cb.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> Tigzresq 夹板 | `tigzresq-splint` | 0.22 千克 | 使用时间 3 秒；可治 骨折 | — | — | 5,478 卢布（4 家最高） |
@@ -259,4 +259,4 @@ AI-2急救组合　IFAK单兵急救包　Salewa急救包　AFAK单兵急救包�
 
 ⬆️ **[回到顶部](#top)**
 
-**最后更新**: 2026 年 11 月 ｜ **贡献者** [GTX950L](https://github.com/GTX950L) ｜ **License**: CC BY-NC-SA 4.0
+**最后更新**: 2026 年 12 月 ｜ **贡献者** [GTX950L](https://github.com/GTX950L) ｜ **License**: CC BY-NC-SA 4.0

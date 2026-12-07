@@ -1,5 +1,5 @@
 ---
-description: "情报与笔记：收录 232 件，6 个官方分类，含名称、重量、占格与商人价格"  # 自动生成
+description: "情报与笔记：收录 233 件，8 个官方分类，含名称、重量、占格与商人价格"  # 自动生成
 tags:
   - 物品
   - 速查
@@ -16,12 +16,12 @@ tags:
 
 | 项目 | 说明 |
 |------|------|
-| **收录件数** | **232 件**（全站物品图鉴共 4,998 件） |
-| **叶子分类** | 6 个官方分类：[地图](#地图)、[磁带](#磁带)、[海报传单](#海报传单)、[笔记](#笔记)、[对话物品](#对话物品)、[赛季通行证文件](#赛季通行证文件) |
-| **获取方式** | 站内收录的**固定**渠道：`商人出售` / `以物换物` / `制作`。本页 **16 / 232 件**有至少一条（商人出售 6 ｜ 以物换物 1 ｜ 制作 10）；`—` **不是「拿不到」**，只表示站内没收录它的固定渠道 —— 那类得靠搜刮或跳蚤市场，而这两样站内不给点位（判据见[战利品分布](../entries/loot.md)）|
+| **收录件数** | **233 件**（全站物品图鉴共 4,998 件） |
+| **叶子分类** | 8 个官方分类：[信息](#信息)、[地图](#地图)、[磁带](#磁带)、[海报传单](#海报传单)、[笔记](#笔记)、[对话物品](#对话物品)、[赛季通行证文件](#赛季通行证文件)、[撤离点情报](#撤离点情报) |
+| **获取方式** | 站内收录的**固定**渠道：`商人出售` / `以物换物` / `制作`。本页 **16 / 233 件**有至少一条（商人出售 6 ｜ 以物换物 1 ｜ 制作 10）；`—` **不是「拿不到」**，只表示站内没收录它的固定渠道 —— 那类得靠搜刮或跳蚤市场，而这两样站内不给点位（判据见[战利品分布](../entries/loot.md)）|
 | **数据来源** | `json.tarkov.dev` 的 `itemCategories` 树与 `items` 接口，二级来源 |
-| **数据截至** | 2026-11-03（上游 `updated` 字段的最新日期） |
-| **抓取日期** | 2026-11-03（本站缓存写入日，非数据时效） |
+| **数据截至** | 2026-12-07（上游 `updated` 字段的最新日期） |
+| **抓取日期** | 2026-12-07（本站缓存写入日，非数据时效） |
 | **配套页面** | [物品图鉴总览](index.md) ｜ [任务需求物品反查](../quests/item-lookup.md) ｜ [配方速查表](../docs/recipes.md) |
 
 ---
@@ -29,6 +29,46 @@ tags:
 ## 🔎 检索与筛选
 
 <div id="tk-catalog" data-slug="intel">本页的检索、筛选与详情面板需要 JavaScript —— **下方表格是静态生成的，不开 JS 也能读完**。</div>
+
+### 信息
+
+<a id="信息"></a>
+
+分类路径：物品 › 交换用物品
+
+<div data-search-exclude markdown>
+
+| # | 名称 | 英文名 | 重量 | 关键属性 | 获取方式 | 商人最低售价 | 商人最高回收 |
+|---|------|--------|------|----------|----------|--------------|--------------|
+| 1 | <img class="tk-ic" src="../assets/items/icons/590c392f86f77444754deb29.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 固态硬盘 | `ssd-drive` | 0.04 千克 | — | — | — | 40,800 卢布（3 家最高） |
+| 2 | <img class="tk-ic" src="../assets/items/icons/590c621186f774138d11ea29.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 加密U盘 | `secure-flash-drive` | 0.08 千克 | — | 制作 | — | 20,477 卢布（3 家最高） |
+| 3 | <img class="tk-ic" src="../assets/items/icons/660bc341c38b837877075e4c.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 解密数据文件 | `documents-with-decrypted-data` | 0.08 千克 | — | — | — | — |
+| 4 | <img class="tk-ic" src="../assets/items/icons/590c651286f7741e566b6461.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 袖珍日记 | `slim-diary` | 0.1 千克 | — | — | — | 36,210 卢布（3 家最高） |
+| 5 | <img class="tk-ic" src="../assets/items/icons/69f9d60b5de6674f08060f2a.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> Dunduk 软盘 | `dunduk-floppy-disk` | 0.14 千克 | — | — | — | 34,360 卢布（3 家最高） |
+| 6 | <img class="tk-ic" src="../assets/items/icons/62a0a16d0b9d3c46de5b6e97.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 军用闪存装置 | `military-flash-drive` | 0.14 千克 | — | 制作 | — | 30,600 卢布（3 家最高） |
+| 7 | <img class="tk-ic" src="../assets/items/icons/590c639286f774151567fa95.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 技术指导文件 | `tech-manual` | 0.2 千克 | — | — | — | 12,189 卢布（3 家最高） |
+| 8 | <img class="tk-ic" src="../assets/items/icons/590c645c86f77412b01304d9.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 日记 | `diary` | 0.2 千克 | — | — | — | 29,580 卢布（3 家最高） |
+| 9 | <img class="tk-ic" src="../assets/items/icons/590c37d286f77443be3d7827.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 串口硬盘 | `sas-drive` | 0.23 千克 | — | 制作 | — | 46,920 卢布（3 家最高） |
+| 10 | <img class="tk-ic" src="../assets/items/icons/5c12613b86f7743bbe2c3f76.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 情报文件夹 | `intelligence-folder` | 0.23 千克 | — | 以物换物 / 制作 | — | 35,190 卢布（3 家最高） |
+| 11 | <img class="tk-ic" src="../assets/items/icons/68666887df54e1190902df57.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 破译的情报文件夹 | `decrypted-intelligence-folder` | 0.23 千克 | — | 制作 | — | — |
+| 12 | <img class="tk-ic" src="../assets/items/icons/6a5f9cfcc409750b6e065592.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 黑色军团加密密钥 | `black-division-encryption-keys` | 0.23 千克 | — | — | — | 20,910 卢布（3 家最高） |
+| 13 | <img class="tk-ic" src="../assets/items/icons/62a09e73af34e73a266d932a.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> BakeEzy烹饪书 | `bakeezy-cook-book` | 0.25 千克 | — | — | — | 29,580 卢布（3 家最高） |
+| 14 | <img class="tk-ic" src="../assets/items/icons/61bf7c024770ee6f9c6b8b53.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 加密磁带盒 | `secure-magnetic-tape-cassette` | 0.25 千克 | — | 制作 | — | 73,950 卢布（3 家最高） |
+| 15 | <img class="tk-ic" src="../assets/items/icons/62a0a124de7ac81993580542.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 地形调查地图 | `topographic-survey-maps` | 0.27 千克 | — | 制作 | — | 36,720 卢布（3 家最高） |
+| 16 | <img class="tk-ic" src="../assets/items/icons/679b992329acd1f2f60985a5.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> Labrys 研发记录 | `labrys-research-notes` | 0.33 千克 | — | — | — | 382,500 卢布（3 家最高） |
+| 17 | <img class="tk-ic" src="../assets/items/icons/6389c8c5dbfd5e4b95197e6b.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> TerraGroup ”蓝色文件夹” 材料 | `terragroup-blue-folders-materials` | 0.33 千克 | — | 制作 | — | 382,500 卢布（3 家最高） |
+| 18 | <img class="tk-ic" src="../assets/items/icons/6389c92d52123d5dd17f8876.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 先进电子材料教材 | `advanced-electronic-materials-textbook` | 0.5 千克 | — | — | — | 249,900 卢布（3 家最高） |
+| 19 | <img class="tk-ic" src="../assets/items/icons/6389c8fb46b54c634724d847.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 硅基光电集成电路教材 | `silicon-optoelectronic-integrated-circuits-textbook` | 0.5 千克 | — | — | — | 255,000 卢布（3 家最高） |
+
+</div>
+
+> 本分类 **19 件**。价格取各商人中的最优价；「商人最低售价」栏附商人与等级要求，「最高回收」栏标注参与回收的商人数。
+
+<details><summary>本分类 19 件的名称一览（点开可浏览；站内搜索靠它命中物品名）</summary>
+
+固态硬盘　加密U盘　解密数据文件　袖珍日记　Dunduk 软盘　军用闪存装置　技术指导文件　日记　串口硬盘　情报文件夹　破译的情报文件夹　黑色军团加密密钥　BakeEzy烹饪书　加密磁带盒　地形调查地图　Labrys 研发记录　TerraGroup ”蓝色文件夹” 材料　先进电子材料教材　硅基光电集成电路教材
+
+</details>
 
 ### 地图
 
@@ -290,67 +330,38 @@ Leshy 的命令　关于“世界之眼”的记录　受害者的笔记　密�
 
 <a id="对话物品"></a>
 
-分类路径：物品 › 信息
+分类路径：物品 › 任务物品
 
 <div data-search-exclude markdown>
 
 | # | 名称 | 英文名 | 重量 | 关键属性 | 获取方式 | 商人最低售价 | 商人最高回收 |
 |---|------|--------|------|----------|----------|--------------|--------------|
-| 1 | <span class="tk-ic tk-ic--none" aria-hidden="true" title="上游未提供官方图标"></span> RDA-78 疫苗（复制性 DNA 弱化剂） | `rda-78-vaccine-replicative-dna-attenuator` | 0.035 千克 | — | — | — | 252,000 卢布（1 家最高） |
-| 2 | <span class="tk-ic tk-ic--none" aria-hidden="true" title="上游未提供官方图标"></span> TG-Vi-24 原型疫苗（B.1.2 毒株） | `tg-vi-24-vaccine-prototype-b12-strain` | 0.035 千克 | — | — | — | 90,000 卢布（1 家最高） |
-| 3 | <img class="tk-ic" src="../assets/items/icons/590c392f86f77444754deb29.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 固态硬盘 | `ssd-drive` | 0.04 千克 | — | — | — | 28,800 卢布（2 家最高） |
-| 4 | <img class="tk-ic" src="../assets/items/icons/68750378555049ec270cdab7.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 正式版游戏光盘 | `disk-with-release-version` | 0.04 千克 | — | — | — | — |
-| 5 | <img class="tk-ic" src="../assets/items/icons/68406efe068a2d99940c1ce3.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 硬盘 1 | `disk-drive-1` | 0.04 千克 | — | — | — | — |
-| 6 | <img class="tk-ic" src="../assets/items/icons/590c621186f774138d11ea29.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 加密U盘 | `secure-flash-drive` | 0.08 千克 | — | 制作 | — | 14,454 卢布（2 家最高） |
-| 7 | <img class="tk-ic" src="../assets/items/icons/660bbc47c38b837877075e47.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 加密U盘 | `encrypted-flash-drive` | 0.08 千克 | — | — | — | 3,600 卢布（2 家最高） |
-| 8 | <img class="tk-ic" src="../assets/items/icons/6707d13e4e617ec94f0e5631.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 装有特殊程序的U盘 | `flash-drive-with-special-software` | 0.08 千克 | — | — | — | — |
-| 9 | <img class="tk-ic" src="../assets/items/icons/660bc341c38b837877075e4c.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 解密数据文件 | `documents-with-decrypted-data` | 0.08 千克 | — | — | — | — |
-| 10 | <img class="tk-ic" src="../assets/items/icons/675aaae75a3ab8372d0b02a7.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 写有暗号“Adaptation”的纸条 | `note-with-code-word-adaptation` | 0.1 千克 | — | — | — | — |
-| 11 | <img class="tk-ic" src="../assets/items/icons/675aaaf674a7619a5304c233.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 写有暗号“Ark”的纸条 | `note-with-code-word-ark` | 0.1 千克 | — | — | — | — |
-| 12 | <img class="tk-ic" src="../assets/items/icons/675aab0d6b6addc02a08f097.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 写有暗号“Heartbeat”的纸条 | `note-with-code-word-heartbeat` | 0.1 千克 | — | — | — | — |
-| 13 | <img class="tk-ic" src="../assets/items/icons/675aaae1dcf102478202c537.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 写有暗号“Onyx”的纸条 | `note-with-code-word-onyx` | 0.1 千克 | — | — | — | — |
-| 14 | <img class="tk-ic" src="../assets/items/icons/675aaab74bca0b001d02f356.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 写有暗号“Voron”的纸条 | `note-with-code-word-voron` | 0.1 千克 | — | — | — | — |
-| 15 | <img class="tk-ic" src="../assets/items/icons/686665484c6f39163e076c3d.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 地图碎片 | `map-piece` | 0.1 千克 | — | — | — | — |
-| 16 | <span class="tk-ic tk-ic--none" aria-hidden="true" title="上游未提供官方图标"></span> 收藏家地图 | `collector-map` | 0.1 千克 | — | — | — | — |
-| 17 | <img class="tk-ic" src="../assets/items/icons/590c651286f7741e566b6461.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 袖珍日记 | `slim-diary` | 0.1 千克 | — | — | — | 25,560 卢布（2 家最高） |
-| 18 | <img class="tk-ic" src="../assets/items/icons/67c0345b354fca26a0008036.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 装有 Kerman 哈希代码的 U 盘 | `flash-drive-with-mr-kermans-hash-codes` | 0.1 千克 | — | — | — | — |
-| 19 | <img class="tk-ic" src="../assets/items/icons/67c04a9bd98287be7b0923d8.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 装有 Prapor 哈希代码的 U 盘 | `flash-drive-with-prapors-hash-codes` | 0.1 千克 | — | — | — | — |
-| 20 | <span class="tk-ic tk-ic--none" aria-hidden="true" title="上游未提供官方图标"></span> 车钥匙 | `car-keys` | 0.1 千克 | — | — | — | — |
-| 21 | <img class="tk-ic" src="../assets/items/icons/675aaa003107dac10006332f.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 雷区地图（储备站） | `minefield-map-reserve` | 0.1 千克 | — | — | — | — |
-| 22 | <img class="tk-ic" src="../assets/items/icons/675aaa9a3107dac100063331.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 雷区地图（森林） | `minefield-map-woods` | 0.1 千克 | — | — | — | — |
-| 23 | <img class="tk-ic" src="../assets/items/icons/675aaa8f7f3c962069072b27.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 雷区地图（灯塔） | `minefield-map-lighthouse` | 0.1 千克 | — | — | — | — |
-| 24 | <img class="tk-ic" src="../assets/items/icons/68f213f8ea61d1803707cf7a.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> Prapor 给港口检查点的信 | `prapors-letter-for-the-port-checkpoint` | 0.105 千克 | — | 商人出售 | 6,256,000 卢布，需 Prapor 1 级 | — |
-| 25 | <img class="tk-ic" src="../assets/items/icons/69f9d60b5de6674f08060f2a.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> Dunduk 软盘 | `dunduk-floppy-disk` | 0.14 千克 | — | — | — | 24,254 卢布（2 家最高） |
-| 26 | <img class="tk-ic" src="../assets/items/icons/6889e4cd3ff7e9cfbc0c507c.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 军用数据随身碟 | `military-thumb-drive` | 0.14 千克 | — | — | — | 3,600 卢布（2 家最高） |
-| 27 | <img class="tk-ic" src="../assets/items/icons/62a0a16d0b9d3c46de5b6e97.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 军用闪存装置 | `military-flash-drive` | 0.14 千克 | — | 制作 | — | 21,600 卢布（2 家最高） |
-| 28 | <img class="tk-ic" src="../assets/items/icons/62a09e974f842e1bd12da3f0.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 《天雷地火》录像带 | `video-cassette-with-the-cyborg-killer-movie` | 0.15 千克 | — | — | — | 35,190 卢布（3 家最高） |
-| 29 | <img class="tk-ic" src="../assets/items/icons/590c639286f774151567fa95.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 技术指导文件 | `tech-manual` | 0.2 千克 | — | — | — | 8,604 卢布（2 家最高） |
-| 30 | <img class="tk-ic" src="../assets/items/icons/590c645c86f77412b01304d9.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 日记 | `diary` | 0.2 千克 | — | — | — | 20,880 卢布（2 家最高） |
-| 31 | <img class="tk-ic" src="../assets/items/icons/6866665cdf54e1190902df55.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 程序员日志 (副本) | `programmers-diary-copy` | 0.2 千克 | — | — | — | 3,600 卢布（2 家最高） |
-| 32 | <img class="tk-ic" src="../assets/items/icons/6707d0bdaab679420007e01a.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> TG-Vi-24正版疫苗 | `tg-vi-24-true-vaccine` | 0.23 千克 | — | — | — | — |
-| 33 | <img class="tk-ic" src="../assets/items/icons/6707d0804e617ec94f0e562f.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> TG-Vi-24致命疫苗 | `tg-vi-24-lethal-vaccine` | 0.23 千克 | — | — | — | — |
-| 34 | <img class="tk-ic" src="../assets/items/icons/590c37d286f77443be3d7827.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 串口硬盘 | `sas-drive` | 0.23 千克 | — | 制作 | — | 33,120 卢布（2 家最高） |
-| 35 | <img class="tk-ic" src="../assets/items/icons/5c12613b86f7743bbe2c3f76.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 情报文件夹 | `intelligence-folder` | 0.23 千克 | — | 以物换物 / 制作 | — | 24,840 卢布（2 家最高） |
-| 36 | <img class="tk-ic" src="../assets/items/icons/68666887df54e1190902df57.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 破译的情报文件夹 | `decrypted-intelligence-folder` | 0.23 千克 | — | 制作 | — | — |
-| 37 | <img class="tk-ic" src="../assets/items/icons/6a5f9cfcc409750b6e065592.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 黑色军团加密密钥 | `black-division-encryption-keys` | 0.23 千克 | — | — | — | 14,760 卢布（2 家最高） |
-| 38 | <img class="tk-ic" src="../assets/items/icons/62a09e73af34e73a266d932a.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> BakeEzy烹饪书 | `bakeezy-cook-book` | 0.25 千克 | — | — | — | 29,580 卢布（3 家最高） |
-| 39 | <img class="tk-ic" src="../assets/items/icons/61bf7c024770ee6f9c6b8b53.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 加密磁带盒 | `secure-magnetic-tape-cassette` | 0.25 千克 | — | 制作 | — | 52,200 卢布（2 家最高） |
-| 40 | <img class="tk-ic" src="../assets/items/icons/62a0a124de7ac81993580542.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 地形调查地图 | `topographic-survey-maps` | 0.27 千克 | — | 制作 | — | 25,920 卢布（2 家最高） |
-| 41 | <img class="tk-ic" src="../assets/items/icons/6a04fab776cb0efb8f05969f.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 游荡者情报地图 | `rogue-intel-maps` | 0.27 千克 | — | — | — | 11,520 卢布（1 家最高） |
-| 42 | <img class="tk-ic" src="../assets/items/icons/6900a54ae85e475e590c96be.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 立交桥地下设施平面图 | `interchange-underground-utility-plan` | 0.3 千克 | — | — | — | — |
-| 43 | <img class="tk-ic" src="../assets/items/icons/679b992329acd1f2f60985a5.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> Labrys 研发记录 | `labrys-research-notes` | 0.33 千克 | — | — | — | 270,000 卢布（2 家最高） |
-| 44 | <img class="tk-ic" src="../assets/items/icons/6389c8c5dbfd5e4b95197e6b.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> TerraGroup ”蓝色文件夹” 材料 | `terragroup-blue-folders-materials` | 0.33 千克 | — | 制作 | — | 270,000 卢布（2 家最高） |
-| 45 | <img class="tk-ic" src="../assets/items/icons/6389c92d52123d5dd17f8876.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 先进电子材料教材 | `advanced-electronic-materials-textbook` | 0.5 千克 | — | — | — | 176,400 卢布（2 家最高） |
-| 46 | <img class="tk-ic" src="../assets/items/icons/6389c8fb46b54c634724d847.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 硅基光电集成电路教材 | `silicon-optoelectronic-integrated-circuits-textbook` | 0.5 千克 | — | — | — | 180,000 卢布（2 家最高） |
-| 47 | <img class="tk-ic" src="../assets/items/icons/68fa8e253666e2fd5b00a626.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 加固手提箱 | `armored-case-1` | 7 千克 | — | — | — | — |
+| 1 | <span class="tk-ic tk-ic--none" aria-hidden="true" title="上游未提供官方图标"></span> RDA-78 疫苗（复制性 DNA 弱化剂） | `rda-78-vaccine-replicative-dna-attenuator` | 0.035 千克 | — | — | — | — |
+| 2 | <span class="tk-ic tk-ic--none" aria-hidden="true" title="上游未提供官方图标"></span> TG-Vi-24 原型疫苗（B.1.2 毒株） | `tg-vi-24-vaccine-prototype-b12-strain` | 0.035 千克 | — | — | — | — |
+| 3 | <img class="tk-ic" src="../assets/items/icons/68750378555049ec270cdab7.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 正式版游戏光盘 | `disk-with-release-version` | 0.04 千克 | — | — | — | — |
+| 4 | <img class="tk-ic" src="../assets/items/icons/68406efe068a2d99940c1ce3.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 硬盘 1 | `disk-drive-1` | 0.04 千克 | — | — | — | — |
+| 5 | <img class="tk-ic" src="../assets/items/icons/660bbc47c38b837877075e47.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 加密U盘 | `encrypted-flash-drive` | 0.08 千克 | — | — | — | — |
+| 6 | <img class="tk-ic" src="../assets/items/icons/6707d13e4e617ec94f0e5631.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 装有特殊程序的U盘 | `flash-drive-with-special-software` | 0.08 千克 | — | — | — | — |
+| 7 | <img class="tk-ic" src="../assets/items/icons/686665484c6f39163e076c3d.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 地图碎片 | `map-piece` | 0.1 千克 | — | — | — | — |
+| 8 | <img class="tk-ic" src="../assets/items/icons/67d2c2aec4d4d19af00f9ba8.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 神圣护身符 | `sacred-amulet-1` | 0.1 千克 | — | — | — | — |
+| 9 | <img class="tk-ic" src="../assets/items/icons/67c0345b354fca26a0008036.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 装有 Kerman 哈希代码的 U 盘 | `flash-drive-with-mr-kermans-hash-codes` | 0.1 千克 | — | — | — | — |
+| 10 | <img class="tk-ic" src="../assets/items/icons/67c04a9bd98287be7b0923d8.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 装有 Prapor 哈希代码的 U 盘 | `flash-drive-with-prapors-hash-codes` | 0.1 千克 | — | — | — | — |
+| 11 | <img class="tk-ic" src="../assets/items/icons/68f213f8ea61d1803707cf7a.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> Prapor 给港口检查点的信 | `prapors-letter-for-the-port-checkpoint` | 0.105 千克 | — | 商人出售 | 6,256,000 卢布，需 Prapor 1 级 | — |
+| 12 | <img class="tk-ic" src="../assets/items/icons/6889e4cd3ff7e9cfbc0c507c.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 军用数据随身碟 | `military-thumb-drive` | 0.14 千克 | — | — | — | — |
+| 13 | <img class="tk-ic" src="../assets/items/icons/6866665cdf54e1190902df55.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 程序员日志 (副本) | `programmers-diary-copy` | 0.2 千克 | — | — | — | — |
+| 14 | <img class="tk-ic" src="../assets/items/icons/6707d0bdaab679420007e01a.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> TG-Vi-24正版疫苗 | `tg-vi-24-true-vaccine` | 0.23 千克 | — | — | — | — |
+| 15 | <img class="tk-ic" src="../assets/items/icons/6707d0804e617ec94f0e562f.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> TG-Vi-24致命疫苗 | `tg-vi-24-lethal-vaccine` | 0.23 千克 | — | — | — | — |
+| 16 | <img class="tk-ic" src="../assets/items/icons/686666db646d47fec3018925.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 包含未知数据的光盘 | `disk-with-unknown-data` | 0.25 千克 | — | — | — | — |
+| 17 | <img class="tk-ic" src="../assets/items/icons/6a04fab776cb0efb8f05969f.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 游荡者情报地图 | `rogue-intel-maps` | 0.27 千克 | — | — | — | 11,520 卢布（1 家最高） |
+| 18 | <img class="tk-ic" src="../assets/items/icons/68fa8e253666e2fd5b00a626.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 加固手提箱 | `armored-case-1` | 7 千克 | — | — | — | — |
 
 </div>
 
-> 本分类 **47 件**。价格取各商人中的最优价；「商人最低售价」栏附商人与等级要求，「最高回收」栏标注参与回收的商人数。
+> 本分类 **18 件**。价格取各商人中的最优价；「商人最低售价」栏附商人与等级要求，「最高回收」栏标注参与回收的商人数。
 
-<details><summary>本分类 47 件的名称一览（点开可浏览；站内搜索靠它命中物品名）</summary>
+<details><summary>本分类 18 件的名称一览（点开可浏览；站内搜索靠它命中物品名）</summary>
 
-RDA-78 疫苗（复制性 DNA 弱化剂）　TG-Vi-24 原型疫苗（B.1.2 毒株）　固态硬盘　正式版游戏光盘　硬盘 1　加密U盘　加密U盘　装有特殊程序的U盘　解密数据文件　写有暗号“Adaptation”的纸条　写有暗号“Ark”的纸条　写有暗号“Heartbeat”的纸条　写有暗号“Onyx”的纸条　写有暗号“Voron”的纸条　地图碎片　收藏家地图　袖珍日记　装有 Kerman 哈希代码的 U 盘　装有 Prapor 哈希代码的 U 盘　车钥匙　雷区地图（储备站）　雷区地图（森林）　雷区地图（灯塔）　Prapor 给港口检查点的信　Dunduk 软盘　军用数据随身碟　军用闪存装置　《天雷地火》录像带　技术指导文件　日记　程序员日志 (副本)　TG-Vi-24正版疫苗　TG-Vi-24致命疫苗　串口硬盘　情报文件夹　破译的情报文件夹　黑色军团加密密钥　BakeEzy烹饪书　加密磁带盒　地形调查地图　游荡者情报地图　立交桥地下设施平面图　Labrys 研发记录　TerraGroup ”蓝色文件夹” 材料　先进电子材料教材　硅基光电集成电路教材　加固手提箱
+RDA-78 疫苗（复制性 DNA 弱化剂）　TG-Vi-24 原型疫苗（B.1.2 毒株）　正式版游戏光盘　硬盘 1　加密U盘　装有特殊程序的U盘　地图碎片　神圣护身符　装有 Kerman 哈希代码的 U 盘　装有 Prapor 哈希代码的 U 盘　Prapor 给港口检查点的信　军用数据随身碟　程序员日志 (副本)　TG-Vi-24正版疫苗　TG-Vi-24致命疫苗　包含未知数据的光盘　游荡者情报地图　加固手提箱
 
 </details>
 
@@ -411,6 +422,36 @@ RDA-78 疫苗（复制性 DNA 弱化剂）　TG-Vi-24 原型疫苗（B.1.2 毒�
 
 </details>
 
+### 撤离点情报
+
+<a id="撤离点情报"></a>
+
+<div data-search-exclude markdown>
+
+| # | 名称 | 英文名 | 重量 | 关键属性 | 获取方式 | 商人最低售价 | 商人最高回收 |
+|---|------|--------|------|----------|----------|--------------|--------------|
+| 1 | <img class="tk-ic" src="../assets/items/icons/675aaae75a3ab8372d0b02a7.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 写有暗号“Adaptation”的纸条 | `note-with-code-word-adaptation` | 0.1 千克 | — | — | — | — |
+| 2 | <img class="tk-ic" src="../assets/items/icons/675aaaf674a7619a5304c233.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 写有暗号“Ark”的纸条 | `note-with-code-word-ark` | 0.1 千克 | — | — | — | — |
+| 3 | <img class="tk-ic" src="../assets/items/icons/675aab0d6b6addc02a08f097.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 写有暗号“Heartbeat”的纸条 | `note-with-code-word-heartbeat` | 0.1 千克 | — | — | — | — |
+| 4 | <img class="tk-ic" src="../assets/items/icons/675aaae1dcf102478202c537.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 写有暗号“Onyx”的纸条 | `note-with-code-word-onyx` | 0.1 千克 | — | — | — | — |
+| 5 | <img class="tk-ic" src="../assets/items/icons/675aaab74bca0b001d02f356.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 写有暗号“Voron”的纸条 | `note-with-code-word-voron` | 0.1 千克 | — | — | — | — |
+| 6 | <span class="tk-ic tk-ic--none" aria-hidden="true" title="上游未提供官方图标"></span> 收藏家地图 | `collector-map` | 0.1 千克 | — | — | — | — |
+| 7 | <span class="tk-ic tk-ic--none" aria-hidden="true" title="上游未提供官方图标"></span> 车钥匙 | `car-keys` | 0.1 千克 | — | — | — | — |
+| 8 | <img class="tk-ic" src="../assets/items/icons/675aaa003107dac10006332f.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 雷区地图（储备站） | `minefield-map-reserve` | 0.1 千克 | — | — | — | — |
+| 9 | <img class="tk-ic" src="../assets/items/icons/675aaa9a3107dac100063331.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 雷区地图（森林） | `minefield-map-woods` | 0.1 千克 | — | — | — | — |
+| 10 | <img class="tk-ic" src="../assets/items/icons/675aaa8f7f3c962069072b27.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 雷区地图（灯塔） | `minefield-map-lighthouse` | 0.1 千克 | — | — | — | — |
+| 11 | <img class="tk-ic" src="../assets/items/icons/6900a54ae85e475e590c96be.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 立交桥地下设施平面图 | `interchange-underground-utility-plan` | 0.3 千克 | — | — | — | — |
+
+</div>
+
+> 本分类 **11 件**。价格取各商人中的最优价；「商人最低售价」栏附商人与等级要求，「最高回收」栏标注参与回收的商人数。
+
+<details><summary>本分类 11 件的名称一览（点开可浏览；站内搜索靠它命中物品名）</summary>
+
+写有暗号“Adaptation”的纸条　写有暗号“Ark”的纸条　写有暗号“Heartbeat”的纸条　写有暗号“Onyx”的纸条　写有暗号“Voron”的纸条　收藏家地图　车钥匙　雷区地图（储备站）　雷区地图（森林）　雷区地图（灯塔）　立交桥地下设施平面图
+
+</details>
+
 ---
 
 ## 📚 相关页面
@@ -425,4 +466,4 @@ RDA-78 疫苗（复制性 DNA 弱化剂）　TG-Vi-24 原型疫苗（B.1.2 毒�
 
 ⬆️ **[回到顶部](#top)**
 
-**最后更新**: 2026 年 11 月 ｜ **贡献者** [GTX950L](https://github.com/GTX950L) ｜ **License**: CC BY-NC-SA 4.0
+**最后更新**: 2026 年 12 月 ｜ **贡献者** [GTX950L](https://github.com/GTX950L) ｜ **License**: CC BY-NC-SA 4.0
