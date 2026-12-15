@@ -117,3 +117,11 @@ git push origin main          # 走 PR 流程（main 是保护分支）
 - [数据口径与引用说明](citation.md) — 数值的来源分级
 - [游戏数值变更台账](value-changes.md) — 数值变了要记在这里
 - [更新日志](../CHANGELOG.md) — 每版改了什么
+
+---
+
+⬆️ **[回到顶部](#top)**
+
+**最后更新**: 2026年12月<br>
+**贡献者**: GTX950L<br>
+**License**: CC BY-NC-SA 4.0

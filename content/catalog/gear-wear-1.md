@@ -19,7 +19,7 @@ tags:
 | **收录件数** | **215 件**（全站物品图鉴共 4,998 件） |
 | **本页范围** | 第 **1** / 2 部分（[穿戴与面罩](gear-wear.md) 整类共 434 件、11 个官方分类） |
 | **叶子分类** | 5 个官方分类：[臂章](#臂章)、[帽子](#帽子)、[头盔](#头盔)、[防弹面罩](#防弹面罩)、[防毒面具](#防毒面具) |
-| **获取方式** | 站内收录的**固定**渠道：`商人出售` / `以物换物` / `制作`。本页 **119 / 215 件**有至少一条（商人出售 54 ｜ 以物换物 67 ｜ 制作 3）；`—` **不是「拿不到」**，只表示站内没收录它的固定渠道 —— 那类得靠搜刮或跳蚤市场，而这两样站内不给点位（判据见[战利品分布](../entries/loot.md)）|
+| **获取方式** | 站内收录的**固定**渠道：`商人出售` / `以物换物` / `制作`。本页 **119 / 215 件**有至少一条（商人出售 54 ｜ 以物换物 66 ｜ 制作 3）；`—` **不是「拿不到」**，只表示站内没收录它的固定渠道 —— 那类得靠搜刮或跳蚤市场，而这两样站内不给点位（判据见[战利品分布](../entries/loot.md)）|
 | **数据来源** | `json.tarkov.dev` 的 `itemCategories` 树与 `items` 接口，二级来源 |
 | **数据截至** | 2026-12-15（上游 `updated` 字段的最新日期） |
 | **抓取日期** | 2026-12-15（本站缓存写入日，非数据时效） |
@@ -334,7 +334,7 @@ Death Knight面具　Atomic Defense CQCM 防弹面具 (Stop Me)　Atomic Defense
 
 | # | 名称 | 英文名 | 重量 | 关键属性 | 获取方式 | 商人最低售价 | 商人最高回收 |
 |---|------|--------|------|----------|----------|--------------|--------------|
-| 1 | <img class="tk-ic" src="../assets/items/icons/689b404db49f27df1c0873f6.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> Gentex Ops-Core SOTR 面罩 | `gentex-ops-core-sotr-respirator` | 0.1 千克 | — | 商人出售 / 以物换物 | 44,383 卢布，需 Ragman 2 级 | 3,193 卢布（4 家最高） |
+| 1 | <img class="tk-ic" src="../assets/items/icons/689b404db49f27df1c0873f6.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> Gentex Ops-Core SOTR 面罩 | `gentex-ops-core-sotr-respirator` | 0.1 千克 | — | 商人出售 | 44,383 卢布，需 Ragman 2 级 | 3,193 卢布（4 家最高） |
 | 2 | <img class="tk-ic" src="../assets/items/icons/59e7715586f7742ee5789605.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 呼吸面罩 | `respirator` | 0.1 千克 | — | — | — | 893 卢布（4 家最高） |
 | 3 | <img class="tk-ic" src="../assets/items/icons/5b432c305acfc40019478128.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> GP-5防毒面具 | `gp-5-gas-mask` | 0.45 千克 | — | — | — | 3,193 卢布（4 家最高） |
 | 4 | <img class="tk-ic" src="../assets/items/icons/60363c0c92ec1c31037959f5.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> GP-7防毒面具 | `gp-7-gas-mask` | 0.6 千克 | — | — | — | 4,193 卢布（4 家最高） |

@@ -10,7 +10,7 @@
 
 数据源（二级来源）：json.tarkov.dev 的 regular（持久 PvP）档案。
   · crafts    —— 藏身处制作配方 214 条（设施 / 等级 / 时长 / 材料，含「工具不消耗」标记）
-  · barters   —— 商人交换配方 855 条（商人 / 忠诚度 / 数量 / 是否需任务解锁）
+  · barters   —— 商人交换配方 888 条（商人 / 忠诚度 / 数量 / 是否需任务解锁）
   · items_zh  —— 物品中文译名（键形如 `<id> Name` / `<id> ShortName`）
   · traders   —— 商人 id → 规范名
   · 设施 id → 中文名复用站内 scripts/data/hideout.json 的 stations（gen_hideout.py 的产物）
@@ -44,7 +44,10 @@ OUT_FILE = ROOT / "content" / "javascripts" / "recipe-data.js"
 
 API = "https://json.tarkov.dev/regular/"
 FETCH_DATE = date.today().isoformat()
-BASELINE = "1.1.5.1（第一赛季 KORD BREACH）· 2026 年 9 月"
+# 基线不硬编码 —— 从 citation.md 读（见 _baseline.py）：硬编码的旧基线一旦
+# 重抓就被写回数据文件，而门禁全绿、没人会发现（2026-10-11 那轮漂移就是这个形态）。
+from _baseline import baseline_label, read_baseline  # noqa: E402
+BASELINE = f"{baseline_label()} · {read_baseline()[0]}"
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (compatible; tarkov-encyclopedia/1.0)",
@@ -186,7 +189,7 @@ def build_js(d: dict) -> str:
     idx = {i: n for n, i in enumerate(ids)}
 
     # 少数物品在数据端点的译名字典（items_zh / items_en）里查不到名字 ——
-    # 实测有 6 个（情报中心「钥匙卡重编码」类配方用到的材料）。**不编名字**：
+    # 实测有 8 个（配方用到的材料）。**不编名字**：
     # 统一显示为「未收录物品」，页面说明里点名，生成日志里列出 id 供后续跟进。
     MISSING_LABEL = "未收录物品"
     missing = [i for i in ids if not names[i]]

@@ -19,6 +19,41 @@ search:
 > 门禁、体积、生成器内部实现与纯排版修正**不单独抬版本**，并入下一批；「一个版本一个 Release」的硬对应不变，Latest 仍须等于本页顶部版本。
 > 判据与理由见[贡献指南](CONTRIBUTING.md) 的「版本粒度」一节（含 `v1.47.0` 起 151 个版本 / 122 个 Release 的实测）。
 
+## 2026-12（v1.160.0）— 清单清零：赛季名、计数、漂移基线、配方重抓与巡检刷新
+
+**触发**：2026-12-16 的只读审查列出 4 项 P1 缺陷 + 流程/覆盖缺口 + 若干缓存卫生项，用户要求「全部修复」。本批把清单逐条收掉，并顺带重抓漂移的交换配方。
+
+### 一、事实与计数修复
+
+| 位置 | 旧 | 新 |
+|---|---|---|
+| `entries/arena-progress.md` 通行证行 | 第三赛季「Casus Belli」 | 第三赛季「**Morbus Imperium**」（Casus Belli 是第二赛季 0.5.0 的名称） |
+| `content/README.md` 两句索引说明 | 「92 条索引」「按篇列全 97 条」 | 均改 **98 条**；`check_entries` 增两条对应断言（换措辞不再漏网） |
+| `catalog/index.md` 不收录·枪械预配 | 写死 497 条 | 生成器按 `items_total` 反算：**464 条**（上游 5,462 − 图鉴 4,998） |
+| `docs/citation.md` 收录范围 | 497 条预配 / 接口原数 5,480 | **464 条** / 接口 **5,462 条** |
+| `llms.txt` 收录说明 | 497 条预配 | **464 条** |
+| `catalog/item.md` 配图 | 写死 5,480 件 | 生成器数图标目录实际文件：**5,534 个** |
+
+### 二、数据重抓与竞技场补记
+
+- **交换配方 855 → 888（+33）**：`gen_recipes.py --fetch` 重抓（抓取日 2026-12-16）；制作仍 **214 条**、需任务解锁仍 **66 条**、8 商人 / 8 设施分布不变；**8 种**物品无中文译名（原 6 种）。`recipes.md`、`progression.md`、`llms.txt`、生成器注释的计数与抓取日同步；生产端连带重算：图鉴「获取方式」列、藏身处工作台逐级配方（1 级 50→49 / 3 级 20→21，合计 94 不变）、`weapon_ammo` / `weapon_supply`（recipesFetched 12-16）、`recipe-data.js`。
+- **`gen_recipes.py` 的 BASELINE 不再写死**：改从 `citation.md` 读（`baseline_label()` + 快照月），与其余生成器同一来源。
+- **Arena 0.6.2 / 0.6.2.5 补记**：`arena.md` 第 8 节后段新增两段（BloodLust 10-29→11-05 活动要点；0.6.2.5 的 metascore、BlastGang 退款/补位/平衡/商店调价与物品同步）；`limited-events.md` 事件表新增 **竞技场 BloodLust** 行；`arena-progress.md` 口径行纳入 0.6.2.5；`version-history.md` Arena 线补一笔。
+
+### 三、工具与流程
+
+- **`check_drift.py` 不再手写基线**：删掉写死的 achievements 128 / items 5480 与 crafts/barters 手写兜底；成就数改读 `achievements.md` 口径行，items 站内数读 `catalog/index.md` 收录件数、上游按 `exclude_types: ["preset"]` 过滤（**4,998 ↔ 4,998**）。新增纯函数 `count_excluding_types` / `page_count` 与 4 条单测。全量实跑 7 个端点差异全 0。
+- **巡检 Issue 不再被吞**：`health-check.yml` ④ 由「已有 open issue 就 `exit 0`」改为**向已有 issue 追加评论**（含日期标题），无 open issue 才新建。Issue #53 已关闭并留言。
+- **新鲜度盲区清零**：`docs/assets.md`、`docs/rollback.md` 补「最后更新」页脚（freshness「无法巡检」2 → 0）；两页各加一个回到顶部箭头，`template.md` 图标总数 **2926 → 2928** 同批更新。
+- **缓存卫生**：`icons_missing.json` 移掉已下架预设 id（139 → 138 条）。
+- **一处复核更正**：审查提到的「bundle 10 vs 11 支脚本」经核对不成立 —— `gen_bundle.py` 的 ORDER 恰为 10 支，`build_all.py` 注释正确，未改。
+
+### 四、回归读数
+
+`check_entries` / `check_icons` / `check_promises` / `check_region_lore` / `skills_consistency` / `check_catalog_consistency` / `check_map_projection` / `check_map_floors` / `check_replicas` / `check_js_lint` **十道全绿**；`check_gen_drift` **31 支生成器两遍一致**（快照 365 个文本产物，无豁免）；`check_drift` 全量 7 端点差异 **0**；`check-freshness` 无法巡检 **0**；`pytest` **908 passed**；`zensical build` 无 issue；体积预算全过（整站 54.5 MB / 上限 128，search.json 852.7 KB / 余 47 KB）。
+
+---
+
 ## 2026-12（v1.159.0）— 对齐竞技场 0.6.3.0：匹配重做与 AI 补位；成就 134、图鉴重抓
 
 **触发**：2026-12-15 复查上游 —— 主游戏仍停在 **1.3.5.1.48982**（12-09 技术更新未换 build，tarkov-changes 未记录护甲 / 弹药 / 武器 / 价格改动）；12-07 之后真正有内容变化的是三处：**竞技场 0.6.3.0（12-10，build 49246）**重做了非排位匹配，并让 CheckPoint / Last Hero 可以带空位开局、由竞技场专属 AI 补位；**成就清单 12-08 由 131 条增至 134 条**；**图鉴 12-15 重抓**（702 行价格变动）。站内竞技场三页还停在 0.6.1.0 / 0.6.2 口径，这一版补上；顺带修掉上一版漏改的两份 README 旧基线。

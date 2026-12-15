@@ -18,7 +18,7 @@ tags:
 |------|------|
 | **收录件数** | **127 件**（全站物品图鉴共 4,998 件） |
 | **叶子分类** | 3 个官方分类：[护甲](#护甲)、[观测装置](#观测装置)、[插板](#插板) |
-| **获取方式** | 站内收录的**固定**渠道：`商人出售` / `以物换物` / `制作`。本页 **78 / 127 件**有至少一条（商人出售 31 ｜ 以物换物 50 ｜ 制作 4）；`—` **不是「拿不到」**，只表示站内没收录它的固定渠道 —— 那类得靠搜刮或跳蚤市场，而这两样站内不给点位（判据见[战利品分布](../entries/loot.md)）|
+| **获取方式** | 站内收录的**固定**渠道：`商人出售` / `以物换物` / `制作`。本页 **78 / 127 件**有至少一条（商人出售 31 ｜ 以物换物 49 ｜ 制作 4）；`—` **不是「拿不到」**，只表示站内没收录它的固定渠道 —— 那类得靠搜刮或跳蚤市场，而这两样站内不给点位（判据见[战利品分布](../entries/loot.md)）|
 | **数据来源** | `json.tarkov.dev` 的 `itemCategories` 树与 `items` 接口，二级来源 |
 | **数据截至** | 2026-12-15（上游 `updated` 字段的最新日期） |
 | **抓取日期** | 2026-12-15（本站缓存写入日，非数据时效） |
@@ -129,7 +129,7 @@ Hexatac HPC 插板背心（复合迷彩）　Hexatac HPC 插板背心（黑系�
 | 17 | <img class="tk-ic" src="../assets/items/icons/603409c80ca681766b6a0fb2.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> NPP KIASS Condor 护目镜 | `npp-klass-condor-glasses` | 0.03 千克 | 防护等级 1 级；耐久 25；钝伤防护 32%；移速惩罚 0%；转身惩罚 0%（共 7 项） | 商人出售 / 以物换物 | 21,216 卢布，需 Prapor 4 级 | 7,800 卢布（4 家最高） |
 | 18 | <img class="tk-ic" src="../assets/items/icons/69cfc77a596291dd380576e6.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> Revision ShadowStrike 战术眼镜（灰色） | `revision-shadowstrike-tactical-glasses-gray` | 0.03 千克 | 防护等级 0 级；耐久 0；钝伤防护 0%；移速惩罚 0%；转身惩罚 0%（共 7 项） | 以物换物 | — | 1,875 卢布（4 家最高） |
 | 19 | <img class="tk-ic" src="../assets/items/icons/69cfc7699aed3ea997094cce.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> Revision ShadowStrike 战术眼镜（黄褐色） | `revision-shadowstrike-tactical-glasses-tan` | 0.03 千克 | 防护等级 0 级；耐久 0；钝伤防护 0%；移速惩罚 0%；转身惩罚 0%（共 7 项） | 以物换物 | — | 1,875 卢布（4 家最高） |
-| 20 | <img class="tk-ic" src="../assets/items/icons/689b3fffa1295e322207a677.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> Gatorz Specter 军规防弹眼镜 | `gatorz-specter-milspec-ballistic-glasses` | 0.032 千克 | 防护等级 0 级；耐久 0；钝伤防护 0%；移速惩罚 0%；转身惩罚 0%（共 7 项） | 商人出售 / 以物换物 | 26,438 卢布，需 Peacekeeper 1 级 | 2,350 卢布（4 家最高） |
+| 20 | <img class="tk-ic" src="../assets/items/icons/689b3fffa1295e322207a677.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> Gatorz Specter 军规防弹眼镜 | `gatorz-specter-milspec-ballistic-glasses` | 0.032 千克 | 防护等级 0 级；耐久 0；钝伤防护 0%；移速惩罚 0%；转身惩罚 0%（共 7 项） | 商人出售 | 26,438 卢布，需 Peacekeeper 1 级 | 2,350 卢布（4 家最高） |
 | 21 | <img class="tk-ic" src="../assets/items/icons/5c1a1cc52e221602b3136e3d.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> Oakley SI M Frame 护目镜 | `oakley-si-m-frame-safety-glasses` | 0.032 千克 | 防护等级 0 级；耐久 0；钝伤防护 0%；移速惩罚 0%；转身惩罚 0%（共 7 项） | 商人出售 | 6,533 卢布，需 Ragman 4 级 | 2,350 卢布（4 家最高） |
 | 22 | <img class="tk-ic" src="../assets/items/icons/67af42942676ade5750b50e8.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> Oakley SI M Frame 护目镜（橙色镜片） | `oakley-si-m-frame-safety-glasses-orange-lenses` | 0.032 千克 | 防护等级 0 级；耐久 0；钝伤防护 0%；移速惩罚 0%；转身惩罚 0%（共 7 项） | 以物换物 | — | 2,500 卢布（3 家最高） |
 | 23 | <img class="tk-ic" src="../assets/items/icons/6a8317166a6ba231700536ce.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> Fit Viper 防护眼镜 (Actualbush) | `fit-viper-glasses-actualbush` | 0.033 千克 | 防护等级 0 级；耐久 0；钝伤防护 0%；移速惩罚 0%；转身惩罚 0%（共 7 项） | 以物换物 | — | 1,300 卢布（4 家最高） |

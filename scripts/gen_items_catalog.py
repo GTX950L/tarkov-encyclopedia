@@ -1587,7 +1587,7 @@ def leaf_anchor(s):
     return a
 
 
-def index_markdown(plan, total_items, leaves_zh) -> str:
+def index_markdown(plan, total_items, leaves_zh, presets_count) -> str:
     out = []
     out.append("---")
     out.append("tags:")
@@ -1615,7 +1615,7 @@ def index_markdown(plan, total_items, leaves_zh) -> str:
     # 「抓取日期」只作快照来源的附注，不再冒充数据时效。
     out.append(f"| **数据截至** | {DATA_ASOF}（上游 `updated` 字段的最新日期） |")
     out.append(f"| **抓取日期** | {FETCH_DATE}（本站缓存写入日，非数据时效） |")
-    out.append("| **不收录** | ① **枪械预配方案**（497 条，是同一底枪的改装组合，不是独立物品）"
+    out.append(f"| **不收录** | ① **枪械预配方案**（{presets_count} 条，是同一底枪的改装组合，不是独立物品）"
                "② **配图** —— 本图鉴以文字与表格呈现（图标只出现在任务详情与进度页） |")
     out.append("")
     out.append("---")
@@ -1897,8 +1897,9 @@ def item_page_markdown(total_items, with_desc) -> str:
     out.append("| **价格** | **商人最低售价 / 最高回收**，静态快照；**不含跳蚤价**"
                "（站内不联网、不收实时价，与[配方速查表](../docs/recipes.md)同口径） |")
     out.append("| **占地** | 宽 × 高，即游戏内的格子数（不是体积、不是重量） |")
+    icon_count = len(list((ROOT / "content" / "assets" / "items" / "icons").glob("*.webp")))
     out.append(f"| **配图** | 官方 `assets.tarkov.dev` 的 64×64 透明底原图，"
-               "全量 5,480 件，文件名即物品 ID（`assets/items/icons/<id>.webp`）；"
+               f"现有 {icon_count:,} 个图标文件，文件名即物品 ID（`assets/items/icons/<id>.webp`）；"
                "图鉴表、本页、任务页共用同一份文件 |")
     out.append("| **外部链接** | 指向官方 Wiki 的对应条目 |")
     out.append("")
@@ -2167,7 +2168,7 @@ def main() -> int:
         write_page(f, md)
         written.append(f)
     idx = OUT / "index.md"
-    idx_md = index_markdown(plan, items_total, leaves_zh)
+    idx_md = index_markdown(plan, items_total, leaves_zh, len(items) - items_total)
     anchor_errs += check_anchors(idx_md, "index")
     write_page(idx, idx_md)
     written.append(idx)
