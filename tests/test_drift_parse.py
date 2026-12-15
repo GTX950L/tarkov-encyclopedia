@@ -82,3 +82,43 @@ def test_broken_cache_is_ignored(tmp_path, monkeypatch):
     monkeypatch.setattr(check_drift, "KNOWN_BASELINE", {})
     ep = {"file": "broken.json", "field": None, "label": "x"}
     assert check_drift.baseline_for(ep) == (None, "未记录基线")
+
+
+def test_count_excluding_types_skips_presets():
+    node = {
+        "a": {"types": ["gun"]},
+        "b": {"types": ["gun", "preset"]},
+        "c": {"types": []},
+        "d": {},
+    }
+    assert check_drift.count_excluding_types(node, ["preset"]) == 3
+    assert check_drift.count_excluding_types(list(node.values()), ["preset"]) == 3
+    assert check_drift.count_excluding_types(None, ["preset"]) is None
+    assert check_drift.count_excluding_types(7, ["preset"]) is None
+
+
+def test_page_count_reads_number_and_handles_comma(tmp_path):
+    page = tmp_path / "p.md"
+    page.write_text("| **收录件数** | **4,998 件**（不含枪械预配方案） |", encoding="utf-8")
+    assert check_drift.page_count(page, check_drift.CATALOG_COUNT_RE) == 4998
+    assert check_drift.page_count(tmp_path / "missing.md", check_drift.CATALOG_COUNT_RE) is None
+    page.write_text("句子被改写了", encoding="utf-8")
+    assert check_drift.page_count(page, check_drift.CATALOG_COUNT_RE) is None
+
+
+def test_baseline_for_achievements_reads_page_not_hardcode(tmp_path, monkeypatch):
+    page = tmp_path / "achievements.md"
+    page.write_text("> **口径**：共 **134** 个成就 ｜ 来源：x", encoding="utf-8")
+    monkeypatch.setattr(check_drift, "ACHIEVEMENTS_PAGE", page)
+    ep = {"file": "quests.json", "field": None, "label": "achievements"}
+    count, source = check_drift.baseline_for(ep)
+    assert count == 134 and "achievements.md" in source
+
+
+def test_baseline_for_items_reads_catalog_page(tmp_path, monkeypatch):
+    page = tmp_path / "index.md"
+    page.write_text("| **收录件数** | **4,998 件**（不含枪械预配方案） |", encoding="utf-8")
+    monkeypatch.setattr(check_drift, "CATALOG_INDEX", page)
+    ep = {"file": None, "field": None, "label": "items"}
+    count, source = check_drift.baseline_for(ep)
+    assert count == 4998 and "catalog/index.md" in source

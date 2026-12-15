@@ -18,7 +18,7 @@ tags:
 |------|------|
 | **收录件数** | **152 件**（全站物品图鉴共 4,998 件） |
 | **叶子分类** | 3 个官方分类：[背包](#背包)、[胸挂](#胸挂)、[插板胸挂](#插板胸挂) |
-| **获取方式** | 站内收录的**固定**渠道：`商人出售` / `以物换物` / `制作`。本页 **110 / 152 件**有至少一条（商人出售 46 ｜ 以物换物 63 ｜ 制作 10）；`—` **不是「拿不到」**，只表示站内没收录它的固定渠道 —— 那类得靠搜刮或跳蚤市场，而这两样站内不给点位（判据见[战利品分布](../entries/loot.md)）|
+| **获取方式** | 站内收录的**固定**渠道：`商人出售` / `以物换物` / `制作`。本页 **110 / 152 件**有至少一条（商人出售 46 ｜ 以物换物 61 ｜ 制作 10）；`—` **不是「拿不到」**，只表示站内没收录它的固定渠道 —— 那类得靠搜刮或跳蚤市场，而这两样站内不给点位（判据见[战利品分布](../entries/loot.md)）|
 | **数据来源** | `json.tarkov.dev` 的 `itemCategories` 树与 `items` 接口，二级来源 |
 | **数据截至** | 2026-12-15（上游 `updated` 字段的最新日期） |
 | **抓取日期** | 2026-12-15（本站缓存写入日，非数据时效） |
@@ -60,7 +60,7 @@ tags:
 | 18 | <img class="tk-ic" src="../assets/items/icons/62a1b7fbc30cfa1d366af586.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> Gruppa 99 T30背包 （复合迷彩） | `gruppa-99-t30-backpack-multicam` | 1.4 千克 | 容量 30 格；移速惩罚 2%；转身惩罚 1%；人机工效惩罚 2% | 以物换物 | — | 32,438 卢布（3 家最高） |
 | 19 | <img class="tk-ic" src="../assets/items/icons/628e1ffc83ec92260c0f437f.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> Gruppa 99 T30背包（黑色） | `gruppa-99-t30-backpack-black` | 1.4 千克 | 容量 30 格；移速惩罚 2%；转身惩罚 1%；人机工效惩罚 2% | 以物换物 | — | 32,438 卢布（3 家最高） |
 | 20 | <img class="tk-ic" src="../assets/items/icons/5e997f0b86f7741ac73993e2.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> Sanitar 包 | `sanitars-bag` | 1.44 千克 | 容量 16 格；移速惩罚 4%；转身惩罚 1%；人机工效惩罚 3% | — | — | 23,037 卢布（3 家最高） |
-| 21 | <img class="tk-ic" src="../assets/items/icons/68947ab5a733b1602007e2fe.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> Mystery Ranch 2 日突击包 (黑色) | `mystery-ranch-2-day-assault-pack-black` | 1.485 千克 | 容量 30 格；移速惩罚 3%；转身惩罚 1%；人机工效惩罚 4% | 商人出售 / 以物换物 | 149,697 卢布，需 Ragman 3 级 | 63,350 卢布（3 家最高） |
+| 21 | <img class="tk-ic" src="../assets/items/icons/68947ab5a733b1602007e2fe.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> Mystery Ranch 2 日突击包 (黑色) | `mystery-ranch-2-day-assault-pack-black` | 1.485 千克 | 容量 30 格；移速惩罚 3%；转身惩罚 1%；人机工效惩罚 4% | 商人出售 | 149,697 卢布，需 Ragman 3 级 | 63,350 卢布（3 家最高） |
 | 22 | <img class="tk-ic" src="../assets/items/icons/6038d614d10cbf667352dd44.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> Hazard 4 Takedown 单肩背包（复合迷彩） | `hazard-4-takedown-sling-backpack-multicam` | 1.58 千克 | 容量 24 格；移速惩罚 3%；转身惩罚 1%；人机工效惩罚 3% | 商人出售 / 以物换物 | 37,685 卢布，需 Ragman 2 级 | 13,555 卢布（3 家最高） |
 | 23 | <img class="tk-ic" src="../assets/items/icons/6034d103ca006d2dca39b3f0.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> Hazard 4 Takedown 单肩背包（黑色） | `hazard-4-takedown-sling-backpack-black` | 1.58 千克 | 容量 24 格；移速惩罚 3%；转身惩罚 1%；人机工效惩罚 3% | 商人出售 | 37,685 卢布，需 Ragman 3 级 | 13,555 卢布（3 家最高） |
 | 24 | <img class="tk-ic" src="../assets/items/icons/5f5e467b0bc58666c37e7821.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> Eberlestock F5 弹簧刀 背包（干土色） | `eberlestock-f5-switchblade-backpack-dry-earth` | 1.632 千克 | 容量 30 格；移速惩罚 3%；转身惩罚 1%；人机工效惩罚 3% | 制作 | — | 29,475 卢布（3 家最高） |
@@ -85,7 +85,7 @@ tags:
 | 43 | <img class="tk-ic" src="../assets/items/icons/59e763f286f7742ee57895da.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> Pilgrim旅行包 | `pilgrim-tourist-backpack` | 3.48 千克 | 容量 35 格；移速惩罚 7%；转身惩罚 4%；人机工效惩罚 8% | 制作 | — | 39,499 卢布（3 家最高） |
 | 44 | <img class="tk-ic" src="../assets/items/icons/5df8a4d786f77412672a1e3b.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 6Sh118 突击背包（数码丛林迷彩） | `6sh118-raid-backpack-emr` | 3.5 千克 | 容量 48 格；移速惩罚 5%；转身惩罚 3%；人机工效惩罚 7% | 以物换物 | — | 72,000 卢布（3 家最高） |
 | 45 | <img class="tk-ic" src="../assets/items/icons/5f5e46b96bdad616ad46d613.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> Eberlestock F4 终结者 承重背包（虎纹迷彩） | `eberlestock-f4-terminator-load-bearing-backpack-tiger-stripe` | 4.194 千克 | 容量 40 格；移速惩罚 5%；转身惩罚 1%；人机工效惩罚 4% | 商人出售 / 以物换物 | 226,381 卢布，需 Ragman 4 级 | 45,240 卢布（3 家最高） |
-| 46 | <img class="tk-ic" src="../assets/items/icons/68947ad3e4bf255d1b0ca75c.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> Mystery Ranch NICE 框架式承重系统 | `mystery-ranch-nice-frame-load-sling` | 7.035 千克 | 容量 35 格；移速惩罚 4%；转身惩罚 2%；人机工效惩罚 6% | 商人出售 / 以物换物 | 237,568 卢布，需 Peacekeeper 3 级 | 63,350 卢布（3 家最高） |
+| 46 | <img class="tk-ic" src="../assets/items/icons/68947ad3e4bf255d1b0ca75c.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> Mystery Ranch NICE 框架式承重系统 | `mystery-ranch-nice-frame-load-sling` | 7.035 千克 | 容量 35 格；移速惩罚 4%；转身惩罚 2%；人机工效惩罚 6% | 商人出售 | 237,568 卢布，需 Peacekeeper 3 级 | 63,350 卢布（3 家最高） |
 | 47 | <img class="tk-ic" src="../assets/items/icons/628bc7fb408e2b2e9c0801b1.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> Mystery Ranch NICE COMM 3 BVS 稳固系统（黄褐色） | `mystery-ranch-nice-comm-3-bvs-frame-system-coyote` | 15 千克 | 容量 14 格；移速惩罚 6%；转身惩罚 1%；人机工效惩罚 5% | — | — | 90,000 卢布（3 家最高） |
 
 </div>

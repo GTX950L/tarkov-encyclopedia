@@ -18,7 +18,7 @@ tags:
 |------|------|
 | **收录件数** | **233 件**（全站物品图鉴共 4,998 件） |
 | **叶子分类** | 8 个官方分类：[信息](#信息)、[地图](#地图)、[磁带](#磁带)、[海报传单](#海报传单)、[笔记](#笔记)、[对话物品](#对话物品)、[赛季通行证文件](#赛季通行证文件)、[撤离点情报](#撤离点情报) |
-| **获取方式** | 站内收录的**固定**渠道：`商人出售` / `以物换物` / `制作`。本页 **16 / 233 件**有至少一条（商人出售 6 ｜ 以物换物 1 ｜ 制作 10）；`—` **不是「拿不到」**，只表示站内没收录它的固定渠道 —— 那类得靠搜刮或跳蚤市场，而这两样站内不给点位（判据见[战利品分布](../entries/loot.md)）|
+| **获取方式** | 站内收录的**固定**渠道：`商人出售` / `以物换物` / `制作`。本页 **17 / 233 件**有至少一条（商人出售 6 ｜ 以物换物 2 ｜ 制作 10）；`—` **不是「拿不到」**，只表示站内没收录它的固定渠道 —— 那类得靠搜刮或跳蚤市场，而这两样站内不给点位（判据见[战利品分布](../entries/loot.md)）|
 | **数据来源** | `json.tarkov.dev` 的 `itemCategories` 树与 `items` 接口，二级来源 |
 | **数据截至** | 2026-12-15（上游 `updated` 字段的最新日期） |
 | **抓取日期** | 2026-12-15（本站缓存写入日，非数据时效） |
@@ -336,7 +336,7 @@ Leshy 的命令　关于“世界之眼”的记录　受害者的笔记　密�
 
 | # | 名称 | 英文名 | 重量 | 关键属性 | 获取方式 | 商人最低售价 | 商人最高回收 |
 |---|------|--------|------|----------|----------|--------------|--------------|
-| 1 | <span class="tk-ic tk-ic--none" aria-hidden="true" title="上游未提供官方图标"></span> RDA-78 疫苗（复制性 DNA 弱化剂） | `rda-78-vaccine-replicative-dna-attenuator` | 0.035 千克 | — | — | — | — |
+| 1 | <span class="tk-ic tk-ic--none" aria-hidden="true" title="上游未提供官方图标"></span> RDA-78 疫苗（复制性 DNA 弱化剂） | `rda-78-vaccine-replicative-dna-attenuator` | 0.035 千克 | — | 以物换物 | — | — |
 | 2 | <span class="tk-ic tk-ic--none" aria-hidden="true" title="上游未提供官方图标"></span> TG-Vi-24 原型疫苗（B.1.2 毒株） | `tg-vi-24-vaccine-prototype-b12-strain` | 0.035 千克 | — | — | — | — |
 | 3 | <img class="tk-ic" src="../assets/items/icons/68750378555049ec270cdab7.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 正式版游戏光盘 | `disk-with-release-version` | 0.04 千克 | — | — | — | — |
 | 4 | <img class="tk-ic" src="../assets/items/icons/68406efe068a2d99940c1ce3.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 硬盘 1 | `disk-drive-1` | 0.04 千克 | — | — | — | — |

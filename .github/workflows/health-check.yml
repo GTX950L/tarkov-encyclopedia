@@ -110,20 +110,17 @@ jobs:
           } >> "$GITHUB_STEP_SUMMARY"
           if [ -n "$bad" ]; then echo "bad=1" >> "$GITHUB_OUTPUT"; fi
 
-      # ---- ④ 有问题才开 Issue（幂等：已有同名开着的不重复开） ----
+      # ---- ④ 有问题才开 Issue（已有同名开着的 → 追加评论刷新读数，不重复开） ----
+      # 2026-12-16 改：此前遇到 open issue 直接 exit 0，Issue #53 从 11-02 挂到 12-16
+      # 仍是旧读数、后续每周结果只留在 run summary 里 —— 等于被吞掉。现在改成追加评论。
       - name: 有问题则开 Issue
         if: steps.drift.outputs.drift == 'true' || steps.drift.outputs.blank == 'true' || steps.version.outputs.drift == 'true' || steps.version.outputs.blank == 'true' || steps.live.outputs.bad == '1'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           TITLE="定期巡检发现待处理项（$(date -u +%Y-%m-%d)）"
-          if gh issue list --state open --search "\"定期巡检发现待处理项\" in:title" --json number --jq '.[0].number' | grep -q .; then
-            echo "已有未关闭的巡检 Issue，本次只更新到 Step Summary，不重复开。"
-            exit 0
-          fi
+          EXISTING=$(gh issue list --state open --search "\"定期巡检发现待处理项\" in:title" --json number --jq '.[0].number' | head -1)
           {
-            echo "本 Issue 由 \`.github/workflows/health-check.yml\` 自动创建（每周一）。"
-            echo
             echo "**巡检只报告，不改任何文件** —— 站规：数据端点差异与版本敏感内容都需人工判断。"
             echo
             echo "### 数据端点"
@@ -160,4 +157,20 @@ jobs:
             echo
             echo "- 明细见该次 run 的 Step Summary（\`scripts/check-freshness.py\` 的输出）"
           } > body.md
-          gh issue create --title "$TITLE" --body-file body.md
+          if [ -n "$EXISTING" ]; then
+            {
+              echo "### 🔁 巡检更新（$(date -u +%Y-%m-%d)）"
+              echo
+              cat body.md
+            } > comment.md
+            gh issue comment "$EXISTING" --body-file comment.md
+            echo "已有未关闭的巡检 Issue #$EXISTING，本次结果已追加评论（不重复开）。"
+          else
+            {
+              echo "本 Issue 由 \`.github/workflows/health-check.yml\` 自动创建（每周一）。"
+              echo "未关闭之前，后续每周巡检会以**评论**形式追加到本 Issue（不再另开）。"
+              echo
+              cat body.md
+            } > issue.md
+            gh issue create --title "$TITLE" --body-file issue.md
+          fi

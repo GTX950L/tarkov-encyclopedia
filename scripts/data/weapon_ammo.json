@@ -3070,7 +3070,7 @@
     "craft": [
      {
       "st": "工作台",
-      "lv": 1
+      "lv": 3
      }
     ]
    }
@@ -4815,14 +4815,14 @@
     ],
     "barter": [
      {
-      "t": "Ref（竞技场裁判）",
-      "lv": 3,
-      "task": false
-     },
-     {
       "t": "Mechanic",
       "lv": 3,
       "task": true
+     },
+     {
+      "t": "Ref（竞技场裁判）",
+      "lv": 3,
+      "task": false
      }
     ],
     "craft": []

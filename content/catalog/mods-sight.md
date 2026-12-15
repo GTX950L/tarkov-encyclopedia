@@ -18,7 +18,7 @@ tags:
 |------|------|
 | **收录件数** | **238 件**（全站物品图鉴共 4,998 件） |
 | **叶子分类** | 7 个官方分类：[机械瞄具](#机械瞄具)、[紧凑型反射式瞄具](#紧凑型反射式瞄具)、[反射式瞄具](#反射式瞄具)、[突击瞄准镜](#突击瞄准镜)、[瞄准镜](#瞄准镜)、[夜视仪](#夜视仪)、[热成像](#热成像) |
-| **获取方式** | 站内收录的**固定**渠道：`商人出售` / `以物换物` / `制作`。本页 **214 / 238 件**有至少一条（商人出售 198 ｜ 以物换物 28 ｜ 制作 2）；`—` **不是「拿不到」**，只表示站内没收录它的固定渠道 —— 那类得靠搜刮或跳蚤市场，而这两样站内不给点位（判据见[战利品分布](../entries/loot.md)）|
+| **获取方式** | 站内收录的**固定**渠道：`商人出售` / `以物换物` / `制作`。本页 **214 / 238 件**有至少一条（商人出售 198 ｜ 以物换物 29 ｜ 制作 2）；`—` **不是「拿不到」**，只表示站内没收录它的固定渠道 —— 那类得靠搜刮或跳蚤市场，而这两样站内不给点位（判据见[战利品分布](../entries/loot.md)）|
 | **数据来源** | `json.tarkov.dev` 的 `itemCategories` 树与 `items` 接口，二级来源 |
 | **数据截至** | 2026-12-15（上游 `updated` 字段的最新日期） |
 | **抓取日期** | 2026-12-15（本站缓存写入日，非数据时效） |
@@ -402,7 +402,7 @@ L3Harris PVS-31A 夜视仪　L3Harris AN/PVS-14 单筒夜视仪　Armasight N-15
 | 4 | <img class="tk-ic" src="../assets/items/icons/5d1b5e94d7ad1a2b865a96b0.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> FLIR RS-32 2.25-9x 35毫米 60Hz热成像步枪瞄准镜 | `flir-rs-32-225-9x-35mm-60hz-thermal-riflescope` | 0.45 千克 | 人机工效 -11；瞄准距离 500 米；精度修正 0%；后坐修正 0%；归零距离 1 档（共 6 项） | 商人出售 / 以物换物 / 制作 | 844,077 卢布，需 Jaeger 4 级 | 69,501 卢布（7 家最高） |
 | 5 | <img class="tk-ic" src="../assets/items/icons/5a1eaa87fcdbcb001865f75e.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> Trijicon REAP-IR热成像步枪瞄准镜 | `trijicon-reap-ir-thermal-scope` | 0.58 千克 | 人机工效 -13；瞄准距离 500 米；精度修正 0%；后坐修正 0%；归零距离 1 档（共 6 项） | 以物换物 / 制作 | — | 170,781 卢布（7 家最高） |
 | 6 | <img class="tk-ic" src="../assets/items/icons/63fc44e2429a8a166c7f61e6.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> Armasight Zeus-Pro 640 2-8x50 30Hz热成像瞄准镜 | `armasight-zeus-pro-640-2-8x50-30hz-thermal-scope` | 0.9 千克 | 人机工效 -18；瞄准距离 500 米；精度修正 0%；后坐修正 0%；归零距离 1 档（共 6 项） | 以物换物 | — | 166,537 卢布（7 家最高） |
-| 7 | <img class="tk-ic" src="../assets/items/icons/5c110624d174af029e69734c.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> T7 热成像目镜（附夜视仪基座） | `t-7-thermal-goggles-with-a-night-vision-mount` | 0.92 千克 | — | 商人出售 | 21,693,600 卢布，需 Jaeger 4 级 | 230,400 卢布（7 家最高） |
+| 7 | <img class="tk-ic" src="../assets/items/icons/5c110624d174af029e69734c.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> T7 热成像目镜（附夜视仪基座） | `t-7-thermal-goggles-with-a-night-vision-mount` | 0.92 千克 | — | 商人出售 / 以物换物 | 21,693,600 卢布，需 Jaeger 4 级 | 230,400 卢布（7 家最高） |
 | 8 | <img class="tk-ic" src="../assets/items/icons/67641b461c2eb66ade05dba6.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> Cyclone Shakhin 3.7x 热成像瞄准镜 | `cyclone-shakhin-37x-thermal-scope` | 1.014 千克 | 人机工效 -20；瞄准距离 500 米；精度修正 0%；后坐修正 0%；归零距离 1 档（共 6 项） | 以物换物 | — | 132,210 卢布（7 家最高） |
 
 </div>

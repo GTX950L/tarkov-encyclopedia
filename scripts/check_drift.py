@@ -4,7 +4,7 @@
 为什么需要它
 ------------
 站内所有数值表（弹药 200 条 / 护甲 161 项 / 武器 172 把 / 藏身处 26 模块 /
-任务 / 配方 1069 条）都是从 `json.tarkov.dev` 抓下来、**生成脚本写进 markdown
+任务 / 配方 1,102 条）都是从 `json.tarkov.dev` 抓下来、**生成脚本写进 markdown
 的静态文本**。这套设计的前提是「上游只在补丁时变」—— 而事实是上游会**静默
 增删**（新武器、新任务、新配方），站内不会自己知道。
 
@@ -44,6 +44,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 import time
 import urllib.error
@@ -52,7 +53,14 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "scripts" / "data"
+CONTENT = ROOT / "content"
+ACHIEVEMENTS_PAGE = CONTENT / "entries" / "achievements.md"
+CATALOG_INDEX = CONTENT / "catalog" / "index.md"
 API = "https://json.tarkov.dev/regular/"
+
+# 站内那份数从**页面**读（单一来源，不手写）：页面一变，基线跟着变。
+ACHIEVEMENTS_COUNT_RE = re.compile(r"共\s*\*\*(\d+)\*\*\s*个成就")
+CATALOG_COUNT_RE = re.compile(r"\*\*收录件数\*\*\s*\|\s*\*\*([\d,]+)\s*件\*\*")
 
 # ⚠️ **别用浏览器 UA**（2026-10-17 实测，这是每周巡检「一个端点都没取到」的真正原因）。
 # json.tarkov.dev 会 403 掉 `Mozilla/...` 这类浏览器 UA（Chrome / Safari 一律 403），
@@ -91,17 +99,20 @@ ENDPOINTS: list[dict] = [
      "field": None, "used": "content/entries/traders.md"},
     {"label": "hideout", "name": "hideout", "path": "", "file": "hideout.json",
      "field": "count", "used": "content/entries/hideout-modules.md"},
+    # items 比的是「去预配后的图鉴口径」（4,998 件 = 上游 items 总数减去 types 含 preset 的条目）：
+    # 站内数来自 content/catalog/index.md 的收录件数，上游按 exclude_types 过滤后计数。
     {"label": "items", "name": "items", "path": "items", "file": None,
-     "field": None, "used": "弹药 / 护甲 / 武器 / 食物 / 医疗 等图鉴", "heavy": True},
+     "field": None, "used": "弹药 / 护甲 / 武器 / 食物 / 医疗 等图鉴", "heavy": True,
+     "exclude_types": ["preset"]},
 ]
 
 # 缓存文件里没有、或口径需另写一句的基线
+# ⚠️ 2026-12-16：删掉了 achievements(128) / items(5480) 两个手写值 —— 页面已是
+#    134 个成就 / 4,998 件图鉴，写死的数让每周巡检报出「站内 128 → 上游 134」的假读数。
+#    那一类数改从页面读（见 baseline_for），不在这张表里再留第二份。
+#    crafts / barters 只在 recipes.json 缺失时兜底，不再写死（缺失时报「未记录基线」更诚实）。
 KNOWN_BASELINE: dict[str, tuple[int, str]] = {
-    "achievements": (128, "content/entries/achievements.md 声明 128 个成就（2026-10-20 补入「灾厄侦探」）"),
-    "crafts": (214, "recipes.json -> len(crafts)"),
-    "barters": (855, "recipes.json -> len(barters)"),
     "traders": (16, "traders 端点：16 位（含 Ref / BTR Driver / Lightkeeper）"),
-    "items": (5480, "2026-10-17 抓取时 items 端点的条目数（= 图鉴 4,983 + 497 条枪械预配）"),
 }
 
 
@@ -141,6 +152,33 @@ def count_of(node) -> int | None:
     return None
 
 
+def count_excluding_types(node, excluded: list[str] | tuple[str, ...]) -> int | None:
+    """统计「types 不含 excluded 中任一值」的条目数；节点不是集合时返回 None。"""
+    if isinstance(node, dict):
+        rows = node.values()
+    elif isinstance(node, list):
+        rows = node
+    else:
+        return None
+    ex = set(excluded)
+    return sum(
+        1 for it in rows
+        if isinstance(it, dict) and not (ex & set(it.get("types") or []))
+    )
+
+
+def page_count(path: Path, pattern: re.Pattern[str]) -> int | None:
+    """从页面正文按正则取计数；文件缺失 / 句式变了返回 None（不猜）。"""
+    try:
+        text = path.read_text(encoding="utf-8")
+    except OSError:
+        return None
+    m = pattern.search(text)
+    if not m:
+        return None
+    return int(m.group(1).replace(",", ""))
+
+
 def local_cache(fn: str | None) -> dict | None:
     if not fn:
         return None
@@ -162,6 +200,14 @@ def baseline_for(ep: dict) -> tuple[int | None, str]:
         holder = cache.get(ep["label"])
         if isinstance(holder, (list, dict)) and len(holder) > 0:
             return len(holder), f"{ep['file']}.{ep['label']}（抓取日 {cache.get('fetched', '?')}）"
+    if ep["label"] == "achievements":
+        n = page_count(ACHIEVEMENTS_PAGE, ACHIEVEMENTS_COUNT_RE)
+        if n is not None:
+            return n, "content/entries/achievements.md 口径行"
+    if ep["label"] == "items":
+        n = page_count(CATALOG_INDEX, CATALOG_COUNT_RE)
+        if n is not None:
+            return n, "content/catalog/index.md 收录件数"
     known = KNOWN_BASELINE.get(ep["label"])
     if known:
         return known[0], known[1]
@@ -206,7 +252,11 @@ def main() -> int:
         payload = fetch_payload(ep["name"])
         live = None
         if payload is not None:
-            live = count_of(dig(payload, ep["path"]))
+            node = dig(payload, ep["path"])
+            if ep.get("exclude_types") and node is not None:
+                live = count_excluding_types(node, ep["exclude_types"])
+            else:
+                live = count_of(node)
             if live is None:
                 unrecognised = True
                 say(f"  ！{label}: 端点结构不认识（data.{ep['path'] or '(自身)'} 不是集合）"

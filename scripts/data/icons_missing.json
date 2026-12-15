@@ -1,6 +1,6 @@
 {
  "fetched": "2026-10-08",
- "count": 139,
+ "count": 138,
  "note": "上游只提供占位图（unknown-item）的物品。图鉴页以虚线占位块显示，不下图。",
  "rows": [
   {
@@ -671,11 +671,6 @@
   {
    "id": "6ad9d46e5301ed3de9046687",
    "name": "Mei Mei海报",
-   "baseImageLink": "https://assets.tarkov.dev/unknown-item-base-image.webp"
-  },
-  {
-   "id": "70726573657400000000002f",
-   "name": "AK-12 5.45x39 突击步枪 EXPS3-0",
    "baseImageLink": "https://assets.tarkov.dev/unknown-item-base-image.webp"
   },
   {
