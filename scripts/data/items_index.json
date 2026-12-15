@@ -2,8 +2,8 @@
  "fetched": "2026-12-07",
  "tasksTotal": 506,
  "coverage": {
-  "names": 1157,
-  "matched": 237
+  "names": 1174,
+  "matched": 253
  },
  "hideout": {
   "fetched": "2026-10-21",
@@ -218,19 +218,19 @@
    "maps": [],
    "barter": [
     {
+     "trader": "Mechanic",
+     "level": 3,
+     "task": true
+    },
+    {
+     "trader": "Mechanic",
+     "level": 3,
+     "task": true
+    },
+    {
      "trader": "Ref（竞技场裁判）",
      "level": 4,
      "task": false
-    },
-    {
-     "trader": "Mechanic",
-     "level": 3,
-     "task": true
-    },
-    {
-     "trader": "Mechanic",
-     "level": 3,
-     "task": true
     }
    ],
    "d": [
@@ -473,14 +473,24 @@
    ],
    "barter": [
     {
+     "trader": "Mechanic",
+     "level": 4,
+     "task": true
+    },
+    {
      "trader": "Skier",
      "level": 4,
      "task": false
     },
     {
-     "trader": "Mechanic",
-     "level": 4,
-     "task": true
+     "trader": "Skier",
+     "level": 1,
+     "task": false
+    },
+    {
+     "trader": "Skier",
+     "level": 1,
+     "task": false
     }
    ],
    "d": [
@@ -3356,13 +3366,13 @@
    "maps": [],
    "barter": [
     {
-     "trader": "Ref（竞技场裁判）",
-     "level": 3,
+     "trader": "Prapor",
+     "level": 2,
      "task": false
     },
     {
-     "trader": "Prapor",
-     "level": 2,
+     "trader": "Ref（竞技场裁判）",
+     "level": 3,
      "task": false
     }
    ],
@@ -6760,6 +6770,11 @@
      "trader": "Mechanic",
      "level": 2,
      "task": false
+    },
+    {
+     "trader": "Skier",
+     "level": 3,
+     "task": false
     }
    ],
    "d": [
@@ -9989,7 +10004,13 @@
    ],
    "questOnly": [],
    "maps": [],
-   "barter": [],
+   "barter": [
+    {
+     "trader": "Ragman",
+     "level": 4,
+     "task": true
+    }
+   ],
    "d": [
     [
      "5d25e44f86f77443e625e385",
@@ -10111,12 +10132,12 @@
    "maps": [],
    "barter": [
     {
-     "trader": "Ref（竞技场裁判）",
+     "trader": "Peacekeeper",
      "level": 2,
      "task": false
     },
     {
-     "trader": "Peacekeeper",
+     "trader": "Ref（竞技场裁判）",
      "level": 2,
      "task": false
     }
@@ -10557,16 +10578,6 @@
    ],
    "barter": [
     {
-     "trader": "Ref（竞技场裁判）",
-     "level": 3,
-     "task": false
-    },
-    {
-     "trader": "Skier",
-     "level": 3,
-     "task": false
-    },
-    {
      "trader": "Jaeger",
      "level": 1,
      "task": false
@@ -10574,6 +10585,16 @@
     {
      "trader": "Prapor",
      "level": 2,
+     "task": false
+    },
+    {
+     "trader": "Ref（竞技场裁判）",
+     "level": 3,
+     "task": false
+    },
+    {
+     "trader": "Skier",
+     "level": 3,
      "task": false
     }
    ],
@@ -10668,7 +10689,13 @@
    "maps": [
     "森林"
    ],
-   "barter": [],
+   "barter": [
+    {
+     "trader": "Therapist",
+     "level": 1,
+     "task": false
+    }
+   ],
    "d": [
     [
      "5d25b6be86f77444001e1b89",
@@ -11876,14 +11903,14 @@
    "maps": [],
    "barter": [
     {
-     "trader": "Ref（竞技场裁判）",
-     "level": 4,
-     "task": false
-    },
-    {
      "trader": "Peacekeeper",
      "level": 4,
      "task": true
+    },
+    {
+     "trader": "Ref（竞技场裁判）",
+     "level": 4,
+     "task": false
     }
    ],
    "d": [
@@ -16810,7 +16837,13 @@
    ],
    "questOnly": [],
    "maps": [],
-   "barter": [],
+   "barter": [
+    {
+     "trader": "Ref（竞技场裁判）",
+     "level": 4,
+     "task": false
+    }
+   ],
    "d": [
     [
      "5c112d7e86f7740d6f647486",
@@ -16860,7 +16893,13 @@
    ],
    "questOnly": [],
    "maps": [],
-   "barter": [],
+   "barter": [
+    {
+     "trader": "Ref（竞技场裁判）",
+     "level": 4,
+     "task": false
+    }
+   ],
    "d": [
     [
      "5c112d7e86f7740d6f647486",
@@ -16885,7 +16924,13 @@
    ],
    "questOnly": [],
    "maps": [],
-   "barter": [],
+   "barter": [
+    {
+     "trader": "Ref（竞技场裁判）",
+     "level": 3,
+     "task": false
+    }
+   ],
    "d": [
     [
      "5c112d7e86f7740d6f647486",
@@ -16910,7 +16955,13 @@
    ],
    "questOnly": [],
    "maps": [],
-   "barter": [],
+   "barter": [
+    {
+     "trader": "Ref（竞技场裁判）",
+     "level": 3,
+     "task": false
+    }
+   ],
    "d": [
     [
      "5c112d7e86f7740d6f647486",
@@ -16960,7 +17011,13 @@
    ],
    "questOnly": [],
    "maps": [],
-   "barter": [],
+   "barter": [
+    {
+     "trader": "Ref（竞技场裁判）",
+     "level": 3,
+     "task": false
+    }
+   ],
    "d": [
     [
      "5c112d7e86f7740d6f647486",
@@ -17010,7 +17067,13 @@
    ],
    "questOnly": [],
    "maps": [],
-   "barter": [],
+   "barter": [
+    {
+     "trader": "Ref（竞技场裁判）",
+     "level": 3,
+     "task": false
+    }
+   ],
    "d": [
     [
      "5c112d7e86f7740d6f647486",
@@ -17696,7 +17759,13 @@
    ],
    "questOnly": [],
    "maps": [],
-   "barter": [],
+   "barter": [
+    {
+     "trader": "Ref（竞技场裁判）",
+     "level": 2,
+     "task": false
+    }
+   ],
    "d": [
     [
      "5c112d7e86f7740d6f647486",
@@ -17721,7 +17790,13 @@
    ],
    "questOnly": [],
    "maps": [],
-   "barter": [],
+   "barter": [
+    {
+     "trader": "Ref（竞技场裁判）",
+     "level": 3,
+     "task": false
+    }
+   ],
    "d": [
     [
      "5c112d7e86f7740d6f647486",
@@ -17746,7 +17821,13 @@
    ],
    "questOnly": [],
    "maps": [],
-   "barter": [],
+   "barter": [
+    {
+     "trader": "Ref（竞技场裁判）",
+     "level": 2,
+     "task": false
+    }
+   ],
    "d": [
     [
      "5c112d7e86f7740d6f647486",
@@ -18639,13 +18720,7 @@
    ],
    "questOnly": [],
    "maps": [],
-   "barter": [
-    {
-     "trader": "Peacekeeper",
-     "level": 1,
-     "task": false
-    }
-   ],
+   "barter": [],
    "d": [
     [
      "5c112d7e86f7740d6f647486",
@@ -18963,7 +19038,13 @@
    ],
    "questOnly": [],
    "maps": [],
-   "barter": [],
+   "barter": [
+    {
+     "trader": "Ref（竞技场裁判）",
+     "level": 1,
+     "task": false
+    }
+   ],
    "d": [
     [
      "5c112d7e86f7740d6f647486",
@@ -18988,7 +19069,13 @@
    ],
    "questOnly": [],
    "maps": [],
-   "barter": [],
+   "barter": [
+    {
+     "trader": "Ref（竞技场裁判）",
+     "level": 1,
+     "task": false
+    }
+   ],
    "d": [
     [
      "5c112d7e86f7740d6f647486",
@@ -19013,7 +19100,13 @@
    ],
    "questOnly": [],
    "maps": [],
-   "barter": [],
+   "barter": [
+    {
+     "trader": "Ref（竞技场裁判）",
+     "level": 1,
+     "task": false
+    }
+   ],
    "d": [
     [
      "5c112d7e86f7740d6f647486",
@@ -19899,12 +19992,12 @@
    "maps": [],
    "barter": [
     {
-     "trader": "Ref（竞技场裁判）",
+     "trader": "Ragman",
      "level": 1,
      "task": false
     },
     {
-     "trader": "Ragman",
+     "trader": "Ref（竞技场裁判）",
      "level": 1,
      "task": false
     }
@@ -20183,7 +20276,13 @@
    ],
    "questOnly": [],
    "maps": [],
-   "barter": [],
+   "barter": [
+    {
+     "trader": "Ref（竞技场裁判）",
+     "level": 3,
+     "task": false
+    }
+   ],
    "d": [
     [
      "5c112d7e86f7740d6f647486",
@@ -20208,7 +20307,13 @@
    ],
    "questOnly": [],
    "maps": [],
-   "barter": [],
+   "barter": [
+    {
+     "trader": "Ref（竞技场裁判）",
+     "level": 3,
+     "task": false
+    }
+   ],
    "d": [
     [
      "5c112d7e86f7740d6f647486",
@@ -21284,7 +21389,7 @@
    "barter": [
     {
      "trader": "Peacekeeper",
-     "level": 4,
+     "level": 3,
      "task": false
     }
    ],
@@ -21377,7 +21482,7 @@
    "barter": [
     {
      "trader": "Peacekeeper",
-     "level": 4,
+     "level": 3,
      "task": false
     }
    ],
@@ -21829,12 +21934,12 @@
    ],
    "barter": [
     {
-     "trader": "Peacekeeper",
+     "trader": "Mechanic",
      "level": 2,
      "task": false
     },
     {
-     "trader": "Mechanic",
+     "trader": "Peacekeeper",
      "level": 2,
      "task": false
     }
@@ -27295,13 +27400,13 @@
    "maps": [],
    "barter": [
     {
-     "trader": "Therapist",
-     "level": 1,
+     "trader": "Prapor",
+     "level": 2,
      "task": false
     },
     {
-     "trader": "Prapor",
-     "level": 2,
+     "trader": "Therapist",
+     "level": 1,
      "task": false
     }
    ],
@@ -30024,7 +30129,18 @@
    ],
    "questOnly": [],
    "maps": [],
-   "barter": [],
+   "barter": [
+    {
+     "trader": "Peacekeeper",
+     "level": 3,
+     "task": false
+    },
+    {
+     "trader": "Ref（竞技场裁判）",
+     "level": 3,
+     "task": false
+    }
+   ],
    "d": [
     [
      "66058cbb06ef1d50a60c1f46",
@@ -31764,6 +31880,16 @@
     {
      "trader": "Therapist",
      "level": 2,
+     "task": false
+    },
+    {
+     "trader": "Therapist",
+     "level": 1,
+     "task": false
+    },
+    {
+     "trader": "Therapist",
+     "level": 1,
      "task": false
     }
    ],
