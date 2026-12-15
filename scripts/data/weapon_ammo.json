@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-07",
+ "fetched": "2026-12-15",
  "source": "items_full.json（ItemPropertiesAmmo）＋ recipes.json",
  "note": "pen 为穿深；档位 N ⇒ 穿深 ≥ (N−1)×10（与 entries/ammo.md 同口径）。",
  "ammo": {
@@ -1354,7 +1354,7 @@
      {
       "t": "Peacekeeper",
       "lv": 4,
-      "p": 2944,
+      "p": 2942,
       "task": true
      }
     ],
@@ -2353,7 +2353,7 @@
      {
       "t": "Peacekeeper",
       "lv": 3,
-      "p": 725,
+      "p": 723,
       "task": false
      }
     ],
@@ -2486,7 +2486,7 @@
      {
       "t": "Peacekeeper",
       "lv": 4,
-      "p": 1122,
+      "p": 1120,
       "task": false
      }
     ],
@@ -2618,7 +2618,7 @@
      {
       "t": "Peacekeeper",
       "lv": 2,
-      "p": 282,
+      "p": 281,
       "task": false
      }
     ],
@@ -3725,7 +3725,7 @@
      {
       "t": "Peacekeeper",
       "lv": 3,
-      "p": 52544,
+      "p": 52502,
       "task": true
      }
     ],
@@ -3776,7 +3776,7 @@
      {
       "t": "Peacekeeper",
       "lv": 4,
-      "p": 1634,
+      "p": 1633,
       "task": false
      }
     ],
@@ -3903,7 +3903,7 @@
      {
       "t": "Peacekeeper",
       "lv": 2,
-      "p": 282,
+      "p": 281,
       "task": false
      }
     ],
@@ -4809,7 +4809,7 @@
      {
       "t": "Peacekeeper",
       "lv": 4,
-      "p": 2170,
+      "p": 2168,
       "task": false
      }
     ],
@@ -4970,7 +4970,7 @@
      {
       "t": "Peacekeeper",
       "lv": 4,
-      "p": 3584,
+      "p": 3581,
       "task": true
      }
     ],
@@ -5485,7 +5485,7 @@
      {
       "t": "Peacekeeper",
       "lv": 4,
-      "p": 3566,
+      "p": 3563,
       "task": false
      }
     ],
@@ -5514,7 +5514,7 @@
      {
       "t": "Peacekeeper",
       "lv": 4,
-      "p": 3941,
+      "p": 3938,
       "task": false
      }
     ],
@@ -5543,7 +5543,7 @@
      {
       "t": "Peacekeeper",
       "lv": 4,
-      "p": 5067,
+      "p": 5063,
       "task": false
      }
     ],

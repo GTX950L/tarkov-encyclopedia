@@ -20,8 +20,8 @@ tags:
 | **叶子分类** | 11 个官方分类：[珠宝](#珠宝)、[电子产品](#电子产品)、[建筑材料](#建筑材料)、[工具](#工具)、[日常用品](#日常用品)、[医疗用品](#医疗用品)、[电池](#电池)、[其他](#其他)、[燃料](#燃料)、[Tarko 玩偶](#tarko-玩偶)、[狗牌](#狗牌) |
 | **获取方式** | 站内收录的**固定**渠道：`商人出售` / `以物换物` / `制作`。本页 **69 / 334 件**有至少一条（商人出售 1 ｜ 以物换物 18 ｜ 制作 62）；`—` **不是「拿不到」**，只表示站内没收录它的固定渠道 —— 那类得靠搜刮或跳蚤市场，而这两样站内不给点位（判据见[战利品分布](../entries/loot.md)）|
 | **数据来源** | `json.tarkov.dev` 的 `itemCategories` 树与 `items` 接口，二级来源 |
-| **数据截至** | 2026-12-07（上游 `updated` 字段的最新日期） |
-| **抓取日期** | 2026-12-07（本站缓存写入日，非数据时效） |
+| **数据截至** | 2026-12-15（上游 `updated` 字段的最新日期） |
+| **抓取日期** | 2026-12-15（本站缓存写入日，非数据时效） |
 | **配套页面** | [物品图鉴总览](index.md) ｜ [任务需求物品反查](../quests/item-lookup.md) ｜ [配方速查表](../docs/recipes.md) |
 
 ---
@@ -45,7 +45,7 @@ tags:
 | 3 | <img class="tk-ic" src="../assets/items/icons/5df8a77486f77412672a1e3f.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 圣诞树装饰球（紫） | `christmas-tree-ornament-violet` | 0.05 千克 | — | — | — | 10,200 卢布（4 家最高） |
 | 4 | <img class="tk-ic" src="../assets/items/icons/5df8a6a186f77412640e2e80.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 圣诞树装饰球（红） | `christmas-tree-ornament-red` | 0.05 千克 | — | — | — | 7,650 卢布（4 家最高） |
 | 5 | <img class="tk-ic" src="../assets/items/icons/5df8a72c86f77412640e2e83.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 圣诞树装饰球（银） | `christmas-tree-ornament-silver` | 0.05 千克 | — | — | — | 5,100 卢布（4 家最高） |
-| 6 | <img class="tk-ic" src="../assets/items/icons/59faff1d86f7746c51718c9c.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 实体比特币 | `physical-bitcoin` | 0.05 千克 | — | 以物换物 / 制作 | — | 318,663 卢布（4 家最高） |
+| 6 | <img class="tk-ic" src="../assets/items/icons/59faff1d86f7746c51718c9c.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 实体比特币 | `physical-bitcoin` | 0.05 千克 | — | 以物换物 / 制作 | — | 322,927 卢布（4 家最高） |
 | 7 | <img class="tk-ic" src="../assets/items/icons/68f119c6121d878a2303eee3.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 实体比特币的右半边 | `right-half-of-a-physical-bitcoin` | 0.05 千克 | — | — | — | 6,302 卢布（4 家最高） |
 | 8 | <img class="tk-ic" src="../assets/items/icons/68f11adfcd0babab2c0fb003.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 实体比特币的左半边 | `left-half-of-a-physical-bitcoin` | 0.05 千克 | — | 制作 | — | 6,302 卢布（4 家最高） |
 | 9 | <img class="tk-ic" src="../assets/items/icons/6937ed118715e9fd1b0f286d.webp" alt="" width="40" height="40" loading="lazy" decoding="async"> 橘子 | `tangerine` | 0.07 千克 | — | — | — | 64,830 卢布（4 家最高） |

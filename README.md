@@ -14,7 +14,7 @@
 
 > 本项目**以文字与表格为主体**——信息以文字与表格呈现；图形素材仅两类：交互地图底图（Shebuka / tarkov-dev-svg-maps，CC BY-NC-SA 4.0）与任务/物品页图标（游戏内素材，版权归 Battlestate Games，不在本站 CC 授权内）。弱网环境也可流畅阅读。
 
-> 🗓️ **版本基线**：2026 年 10 月 / 1.2.0.0（第一赛季 KORD BREACH）。版本变迁、作用与玩家反馈见[重大版本更新史](content/docs/version-history.md)。
+> 🗓️ **版本基线**：2026 年 12 月 / 1.3.5.1（第一赛季 KORD BREACH 已收官；第二赛季 UNTAR CONTROL 预计 12 月下旬）。版本变迁、作用与玩家反馈见[重大版本更新史](content/docs/version-history.md)。
 
 ## 📂 仓库结构
 
@@ -78,4 +78,4 @@
 ---
 
 **维护者**: [GTX950L](https://github.com/GTX950L)<br>
-**最后更新**: 2026年10月
+**最后更新**: 2026年12月
