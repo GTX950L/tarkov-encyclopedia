@@ -1,15 +1,15 @@
 {
- "fetched": "2026-12-07",
+ "fetched": "2026-12-27",
  "tasksTotal": 506,
  "coverage": {
-  "names": 1174,
-  "matched": 253
+  "names": 1216,
+  "matched": 242
  },
  "hideout": {
-  "fetched": "2026-10-21",
-  "stations": 26,
-  "levels": 68,
-  "items": 119
+  "fetched": "2026-12-27",
+  "stations": 27,
+  "levels": 69,
+  "items": 122
  },
  "note": "barter 字段只对「出现在 recipes.json 的 names 里」的物品有值；未命中不等于买不到，只表示不在本站收录的配方里",
  "items": {
@@ -478,18 +478,18 @@
      "task": true
     },
     {
+     "trader": "Mechanic",
+     "level": 2,
+     "task": false
+    },
+    {
      "trader": "Skier",
      "level": 4,
      "task": false
     },
     {
      "trader": "Skier",
-     "level": 1,
-     "task": false
-    },
-    {
-     "trader": "Skier",
-     "level": 1,
+     "level": 4,
      "task": false
     }
    ],
@@ -575,13 +575,7 @@
     "工厂",
     "破冰船"
    ],
-   "barter": [
-    {
-     "trader": "Mechanic",
-     "level": 1,
-     "task": false
-    }
-   ],
+   "barter": [],
    "d": [
     [
      "5ac345dc86f774288030817f",
@@ -1800,13 +1794,7 @@
    ],
    "questOnly": [],
    "maps": [],
-   "barter": [
-    {
-     "trader": "Mechanic",
-     "level": 2,
-     "task": false
-    }
-   ],
+   "barter": [],
    "d": [
     [
      "666314c10aa5c7436c00908c",
@@ -3941,6 +3929,31 @@
     ]
    ]
   },
+  "Dogtag USEC": {
+   "keep": [
+    [
+     "惩罚者 - 6",
+     "59ca2eb686f77445a80ed049"
+    ]
+   ],
+   "n": 1,
+   "traders": [
+    "Prapor"
+   ],
+   "questOnly": [],
+   "maps": [],
+   "barter": [],
+   "d": [
+    [
+     "59ca2eb686f77445a80ed049",
+     10,
+     0,
+     [
+      "giveItem"
+     ]
+    ]
+   ]
+  },
   "6-STEN-140-M军用电池": {
    "keep": [
     [
@@ -4647,13 +4660,7 @@
    "maps": [
     "森林"
    ],
-   "barter": [
-    {
-     "trader": "Ref（竞技场裁判）",
-     "level": 2,
-     "task": false
-    }
-   ],
+   "barter": [],
    "d": [
     [
      "674602307e3818d5bb069489",
@@ -6770,11 +6777,6 @@
      "trader": "Mechanic",
      "level": 2,
      "task": false
-    },
-    {
-     "trader": "Skier",
-     "level": 3,
-     "task": false
     }
    ],
    "d": [
@@ -7161,13 +7163,13 @@
    "barter": [
     {
      "trader": "Therapist",
-     "level": 2,
-     "task": true
+     "level": 3,
+     "task": false
     },
     {
      "trader": "Therapist",
-     "level": 3,
-     "task": false
+     "level": 2,
+     "task": true
     }
    ],
    "d": [
@@ -8011,11 +8013,6 @@
    "questOnly": [],
    "maps": [],
    "barter": [
-    {
-     "trader": "Jaeger",
-     "level": 1,
-     "task": false
-    },
     {
      "trader": "Therapist",
      "level": 2,
@@ -9162,11 +9159,6 @@
    "maps": [],
    "barter": [
     {
-     "trader": "Jaeger",
-     "level": 2,
-     "task": false
-    },
-    {
      "trader": "Therapist",
      "level": 4,
      "task": false
@@ -9285,13 +9277,7 @@
    ],
    "questOnly": [],
    "maps": [],
-   "barter": [
-    {
-     "trader": "Therapist",
-     "level": 1,
-     "task": false
-    }
-   ],
+   "barter": [],
    "d": [
     [
      "5d24b81486f77439c92d6ba8",
@@ -10161,7 +10147,7 @@
     ]
    ]
   },
-  "Ops-Core FAST MT 超级高切头盔（黑色）": {
+  "Ops-Core FAST XP High Cut helmet (Black)": {
    "keep": [
     [
      "垃圾佬",
@@ -15393,7 +15379,7 @@
     ]
    ]
   },
-  "Ops-Core FAST MT 超级高切 头盔（城市褐）": {
+  "Ops-Core FAST XP High Cut helmet (Urban Tan)": {
    "keep": [
     [
      "垃圾佬",
@@ -20842,13 +20828,7 @@
    ],
    "questOnly": [],
    "maps": [],
-   "barter": [
-    {
-     "trader": "Mechanic",
-     "level": 1,
-     "task": false
-    }
-   ],
+   "barter": [],
    "d": [
     [
      "5b478d0f86f7744d190d91b5",
@@ -21542,11 +21522,6 @@
    "questOnly": [],
    "maps": [],
    "barter": [
-    {
-     "trader": "Ragman",
-     "level": 1,
-     "task": false
-    },
     {
      "trader": "Ragman",
      "level": 1,
@@ -26168,13 +26143,7 @@
    ],
    "questOnly": [],
    "maps": [],
-   "barter": [
-    {
-     "trader": "Therapist",
-     "level": 1,
-     "task": false
-    }
-   ],
+   "barter": [],
    "d": [
     [
      "64f731ab83cfca080a361e42",
@@ -26231,13 +26200,7 @@
    ],
    "questOnly": [],
    "maps": [],
-   "barter": [
-    {
-     "trader": "Therapist",
-     "level": 2,
-     "task": false
-    }
-   ],
+   "barter": [],
    "d": [
     [
      "64f731ab83cfca080a361e42",
@@ -26299,11 +26262,6 @@
    "questOnly": [],
    "maps": [],
    "barter": [
-    {
-     "trader": "Jaeger",
-     "level": 2,
-     "task": false
-    },
     {
      "trader": "Therapist",
      "level": 1,
@@ -26476,13 +26434,7 @@
    ],
    "questOnly": [],
    "maps": [],
-   "barter": [
-    {
-     "trader": "Therapist",
-     "level": 3,
-     "task": false
-    }
-   ],
+   "barter": [],
    "d": [
     [
      "64f731ab83cfca080a361e42",
@@ -26696,13 +26648,7 @@
    "maps": [
     "工厂"
    ],
-   "barter": [
-    {
-     "trader": "Mechanic",
-     "level": 1,
-     "task": false
-    }
-   ],
+   "barter": [],
    "d": [
     [
      "59689ee586f7740d1570bbd5",
@@ -27400,11 +27346,6 @@
    "maps": [],
    "barter": [
     {
-     "trader": "Prapor",
-     "level": 2,
-     "task": false
-    },
-    {
      "trader": "Therapist",
      "level": 1,
      "task": false
@@ -27784,13 +27725,7 @@
    ],
    "questOnly": [],
    "maps": [],
-   "barter": [
-    {
-     "trader": "Peacekeeper",
-     "level": 3,
-     "task": false
-    }
-   ],
+   "barter": [],
    "d": [
     [
      "6179aff8f57fb279792c60a1",
@@ -28552,13 +28487,7 @@
    ],
    "questOnly": [],
    "maps": [],
-   "barter": [
-    {
-     "trader": "Therapist",
-     "level": 1,
-     "task": false
-    }
-   ],
+   "barter": [],
    "d": [
     [
      "5a0327ba86f77456b9154236",
@@ -31142,6 +31071,57 @@
     ]
    ]
   },
+  "圣诞树装饰球（紫）": {
+   "keep": [],
+   "n": 0,
+   "traders": [],
+   "questOnly": [],
+   "maps": [],
+   "barter": [],
+   "d": [],
+   "h": [
+    [
+     "圣诞树",
+     1,
+     1,
+     1
+    ]
+   ]
+  },
+  "圣诞树装饰球（红）": {
+   "keep": [],
+   "n": 0,
+   "traders": [],
+   "questOnly": [],
+   "maps": [],
+   "barter": [],
+   "d": [],
+   "h": [
+    [
+     "圣诞树",
+     1,
+     1,
+     1
+    ]
+   ]
+  },
+  "圣诞树装饰球（银）": {
+   "keep": [],
+   "n": 0,
+   "traders": [],
+   "questOnly": [],
+   "maps": [],
+   "barter": [],
+   "d": [],
+   "h": [
+    [
+     "圣诞树",
+     1,
+     1,
+     1
+    ]
+   ]
+  },
   "Xenomorph发泡密封胶": {
    "keep": [],
    "n": 0,
@@ -31881,16 +31861,6 @@
      "trader": "Therapist",
      "level": 2,
      "task": false
-    },
-    {
-     "trader": "Therapist",
-     "level": 1,
-     "task": false
-    },
-    {
-     "trader": "Therapist",
-     "level": 1,
-     "task": false
     }
    ],
    "d": [],
@@ -32244,6 +32214,10 @@
   ],
   "带有标记的 USEC 狗牌": null,
   "带有标记的 BEAR 狗牌": null,
+  "Dogtag USEC": [
+   "barter",
+   "6ab60a4d5c0779ba1e0aabad"
+  ],
   "6-STEN-140-M军用电池": [
    "barter",
    "5d03794386f77420415576f5"
@@ -32737,7 +32711,7 @@
    "gear-wear",
    "5e4bfc1586f774264f7582d3"
   ],
-  "Ops-Core FAST MT 超级高切头盔（黑色）": [
+  "Ops-Core FAST XP High Cut helmet (Black)": [
    "gear-wear",
    "5a154d5cfcdbcb001a3b00da"
   ],
@@ -33374,7 +33348,7 @@
    "gear-wear",
    "5c08f87c0db8340019124324"
   ],
-  "Ops-Core FAST MT 超级高切 头盔（城市褐）": [
+  "Ops-Core FAST XP High Cut helmet (Urban Tan)": [
    "gear-wear",
    "5ac8d6885acfc400180ae7b0"
   ],
@@ -33558,10 +33532,7 @@
    "gear-wear",
    "68a9b3ca0a9c4f9398032c46"
   ],
-  "Devtac 浪人防弹头盔（猛禽）": [
-   "gear-wear",
-   "6a84620eb9a884488e00094c"
-  ],
+  "Devtac 浪人防弹头盔（猛禽）": null,
   "Devtac 浪人防弹头盔（橄榄色）": [
    "gear-wear",
    "6a8462325494d3719f000824"
@@ -33626,10 +33597,7 @@
    "gear-wear",
    "5aa2ba71e5b5b000137b758f"
   ],
-  "Ops-Core FAST RAC 耳机": [
-   "gear-wear",
-   "5a16b9fffcdbcb0176308b34"
-  ],
+  "Ops-Core FAST RAC 耳机": null,
   "TW EXFIL Peltor ComTac V 耳机（橄榄绿）": [
    "gear-wear",
    "66b5f69ea7f72d197e70bcdb"
@@ -33866,10 +33834,7 @@
    "gear-armor",
    "68bedeedd6da72c13f03db93"
   ],
-  "Ops-Core FAST护目罩": [
-   "gear-wear",
-   "5a16b672fcdbcb001912fa83"
-  ],
+  "Ops-Core FAST护目罩": null,
   "Galvion 凯门鳄 面罩固定臂": [
    "gear-wear",
    "5f60bf4558eff926626a60f2"
@@ -35042,6 +35007,18 @@
   "金属零件": [
    "barter",
    "61bf7b6302b3924be92fa8c3"
+  ],
+  "圣诞树装饰球（紫）": [
+   "barter",
+   "5df8a77486f77412672a1e3f"
+  ],
+  "圣诞树装饰球（红）": [
+   "barter",
+   "5df8a6a186f77412640e2e80"
+  ],
+  "圣诞树装饰球（银）": [
+   "barter",
+   "5df8a72c86f77412640e2e83"
   ],
   "Xenomorph发泡密封胶": [
    "barter",
