@@ -873,3 +873,40 @@ button.tk-ops__badge:focus-visible {
   background: var(--tk-brand); border-color: var(--tk-brand); color: #fff;
 }
 [data-md-color-scheme="slate"] .tk-ops__planundo { background: #2b3140; color: #C9CCC7; }
+
+/* —— 2026-12-27 · 滤镜条对齐修复 ——
+   实测 1100px 视口下 .tk-ops__segb 被拉到 120px 高：
+   四枚按钮与 details 都变成竖向色块，文字只剩底部一行能看。
+   这里显式把分段按钮收成单行药丸高，并让「更多」与其同高。 */
+.tk-ops__seg { align-items: center; }
+.tk-ops__seg .tk-ops__segb {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1 1 0;
+  height: 1.75rem;
+  min-height: 1.75rem;
+  max-height: 1.75rem;
+  padding: 0 .35rem;
+  line-height: 1;
+  white-space: nowrap;
+}
+.tk-ops__seg .tk-ops__moreseg {
+  flex: 0 0 auto;
+  width: auto;
+  min-width: 2.6rem;
+  height: 1.75rem;
+}
+.tk-ops__seg .tk-ops__moreseg > summary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 1.75rem;
+  min-height: 1.75rem;
+  max-height: 1.75rem;
+  padding: 0 .45rem;
+  line-height: 1;
+  white-space: nowrap;
+  list-style: none;
+}
+.tk-ops__seg .tk-ops__moreseg[open] { height: auto; }

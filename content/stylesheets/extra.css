@@ -4838,9 +4838,8 @@ a.tk-qrow__name:hover { border-bottom-color: currentColor; }
   .tk-topnav__group:nth-child(n+8) { display: none; }
 }
 
-@media screen and (min-width: 89.9375em) and (max-width: 104.9375em) {
-  .tk-topnav__group:nth-child(n+7) { display: none; }
-}
+/* 2026-12-27：工具组提到第 1 组后，7 组在 76.25em 以上全部保留；
+   原「89.94–104.94em 隐藏第 7 组」的规则删除（1440 屏实测仍放得下 7 组）。 */
 
 [data-md-color-scheme="slate"] .tk-topnav__panel {
   background: #22211E;
@@ -7663,5 +7662,666 @@ a.tk-qrow__name:hover { border-bottom-color: currentColor; }
   [data-md-color-scheme="slate"] .md-typeset__table {
     background: linear-gradient(to left, rgba(255, 255, 255, .075), transparent 14px)
                 right / 14px 100% no-repeat;
+  }
+}
+
+/* ==========================================================================
+   80. 一站式入口改版（v1.162.0）：首页 Hero、三栏入口、更新速览、工具箱总览
+   --------------------------------------------------------------------------
+   设计语言沿用「军用档案纸」：
+     · 首页第一屏改为 Fiord 承色 Hero（与页头、承色块同一色）+ 纸面卡片；
+     · 三栏入口（读 / 用 / 查）与 1.4 更新速览用同一套方角卡片；
+     · 工具箱总览页把 11+ 工具按场景聚合，卡片式直达；
+     · 阅读进度条、焦点可见性、移动端字号与触控目标顺带打磨。
+   层级说明：本文件 §80.6 的移动端字号在此覆盖 §9 的 .74rem（后写生效）。
+   ========================================================================== */
+
+/* —— 80.1 首页 Hero —— */
+.tk-hero {
+  position: relative;
+  overflow: hidden;
+  margin: .15em 0 1.1em;
+  padding: 1.05rem 1.3rem 1rem;
+  border: 1px solid #33404E;
+  border-bottom: 3px solid rgba(214, 196, 159, .7);
+  border-radius: 2px;
+  background:
+    repeating-linear-gradient(90deg, rgba(245, 244, 240, .05) 0 1px, transparent 1px 40px),
+    repeating-linear-gradient(0deg, rgba(245, 244, 240, .045) 0 1px, transparent 1px 40px),
+    radial-gradient(110% 120% at 100% 0%, rgba(214, 196, 159, .2), transparent 55%),
+    linear-gradient(135deg, #2F3B49 0%, #3D4A5C 52%, #4A596C 100%);
+  color: #F5F4F0;
+  box-shadow: 0 .45rem 1.25rem rgba(27, 36, 46, .18);
+}
+
+.tk-hero::before {
+  content: "";
+  position: absolute;
+  top: .9rem;
+  right: 1rem;
+  width: 2.4rem;
+  height: 2.4rem;
+  border-top: 1px solid rgba(214, 196, 159, .45);
+  border-right: 1px solid rgba(214, 196, 159, .45);
+  pointer-events: none;
+}
+
+.tk-hero__eyebrow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .35rem .75rem;
+  margin: 0 0 .2em;
+  font-family: var(--tk-mono);
+  font-size: .6rem;
+  letter-spacing: .12em;
+  color: rgba(245, 244, 240, .62);
+}
+
+.tk-hero__kicker { color: #D6C49F; }
+
+.tk-hero__ver {
+  display: inline-flex;
+  align-items: center;
+  gap: .42em;
+  padding: .16em .55em;
+  border: 1px solid rgba(214, 196, 159, .35);
+  border-radius: 2px;
+  background: rgba(20, 26, 33, .25);
+  font-family: var(--tk-mono);
+  font-size: .57rem;
+  letter-spacing: .03em;
+  color: rgba(245, 244, 240, .86);
+  white-space: nowrap;
+}
+
+.tk-hero__dot {
+  width: .38rem;
+  height: .38rem;
+  border-radius: 50%;
+  background: #A8C07A;
+  box-shadow: 0 0 0 2px rgba(168, 192, 122, .18);
+}
+
+.md-typeset .tk-hero h1 {
+  margin: .12em 0 .18em;
+  padding: 0;
+  border: 0;
+  font-size: 2.05rem;
+  line-height: 1.22;
+  letter-spacing: .02em;
+  color: #FAF9F6;
+}
+
+.md-typeset .tk-hero h1 .headerlink { display: none; }
+
+.tk-hero__lead {
+  max-width: 47rem;
+  margin: .1em 0 .85em;
+  font-size: .82rem;
+  line-height: 1.85;
+  color: rgba(245, 244, 240, .84);
+}
+
+.tk-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: .45rem;
+  margin: 0 0 .6rem;
+}
+
+.md-typeset .tk-hero__search {
+  display: flex;
+  align-items: center;
+  gap: .55em;
+  flex: 1 1 17rem;
+  max-width: 31rem;
+  height: 2.28rem;
+  padding: 0 .78rem;
+  border: 1px solid transparent;
+  border-radius: 2px;
+  background: var(--tk-paper);
+  color: var(--tk-ink-2);
+  font: inherit;
+  font-size: .72rem;
+  text-align: left;
+  cursor: pointer;
+  box-shadow: inset 0 0 0 1px rgba(28, 26, 23, .12);
+  transition: background-color .15s linear, border-color .15s linear, box-shadow .15s linear;
+}
+
+.md-typeset .tk-hero__search svg { flex: 0 0 auto; color: var(--tk-brand); }
+
+.md-typeset .tk-hero__search:hover {
+  background: #fff;
+  border-color: var(--tk-sand);
+  color: var(--tk-ink);
+  box-shadow: 0 .15rem .55rem rgba(17, 22, 28, .18);
+}
+
+.md-typeset .tk-hero__search kbd {
+  margin-left: auto;
+  padding: .08em .42em;
+  border: 1px solid var(--tk-line-2);
+  border-bottom-width: 2px;
+  border-radius: 2px;
+  background: var(--tk-panel);
+  color: var(--tk-ink-2);
+  font-family: var(--tk-mono);
+  font-size: .58rem;
+  line-height: 1.5;
+}
+
+.md-typeset .tk-hero__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 2.28rem;
+  padding: 0 .95rem;
+  border: 1px solid rgba(245, 244, 240, .34);
+  border-radius: 2px;
+  background: rgba(245, 244, 240, .07);
+  color: #F5F4F0;
+  font-size: .7rem;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color .15s linear, border-color .15s linear, color .15s linear;
+}
+
+.md-typeset .tk-hero__btn:hover {
+  background: rgba(245, 244, 240, .16);
+  border-color: rgba(245, 244, 240, .55);
+  color: #fff;
+  text-decoration: none;
+}
+
+.md-typeset .tk-hero__btn--primary {
+  background: var(--tk-sand);
+  border-color: var(--tk-sand);
+  color: #1E252C;
+}
+
+.md-typeset .tk-hero__btn--primary:hover {
+  background: #E4D5B5;
+  border-color: #E4D5B5;
+  color: #141A20;
+}
+
+.tk-hero__hint {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .28rem .5rem;
+  margin: .65em 0 0;
+  padding-top: .55em;
+  border-top: 1px solid rgba(245, 244, 240, .16);
+  font-size: .66rem;
+  line-height: 1.6;
+  color: rgba(245, 244, 240, .62);
+}
+
+.tk-hero__hint b {
+  font-family: var(--tk-mono);
+  font-size: .58rem;
+  font-weight: 600;
+  letter-spacing: .1em;
+  color: rgba(245, 244, 240, .45);
+}
+
+.md-typeset .tk-hero__hint a {
+  padding: .06em .42em;
+  border: 1px solid rgba(245, 244, 240, .18);
+  border-radius: 2px;
+  color: rgba(245, 244, 240, .86);
+  text-decoration: none;
+}
+
+.md-typeset .tk-hero__hint a:hover {
+  background: rgba(245, 244, 240, .14);
+  border-color: rgba(245, 244, 240, .42);
+  color: #fff;
+}
+
+.tk-hero :focus-visible { outline-color: var(--tk-sand); }
+
+/* —— 80.2 三栏入口卡（读 / 用 / 查）—— */
+.tk-launch--3 { grid-template-columns: 1.02fr 1.04fr .96fr; gap: .65rem; }
+
+.tk-launch__card {
+  transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease;
+}
+
+.tk-launch__card:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 .3rem .9rem rgba(58, 70, 84, .16);
+  border-color: var(--tk-line-3);
+}
+
+.tk-launch--lookup {
+  border-top-color: var(--tk-amber);
+  background: var(--tk-panel);
+}
+
+.md-typeset a.tk-launch--lookup {
+  color: inherit;
+  text-decoration: none;
+}
+
+.md-typeset .tk-launch--lookup .tk-launch__cta { color: var(--tk-brand); }
+
+.tk-launch--lookup:hover .tk-launch__cta { background: var(--tk-paper); }
+
+/* —— 80.3 1.4.0.0 更新速览卡 —— */
+.tk-updates {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: .55rem;
+  margin: .7em 0 .5em;
+}
+
+.md-typeset a.tk-update {
+  display: flex;
+  flex-direction: column;
+  gap: .28em;
+  min-height: 7.2rem;
+  padding: .62em .75em .55em;
+  border: 1px solid var(--tk-line-2);
+  border-top: 3px solid var(--tk-fiord);
+  border-radius: 2px;
+  background: var(--tk-panel);
+  color: var(--tk-ink);
+  text-decoration: none;
+  transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease;
+}
+
+.md-typeset a.tk-update:hover {
+  color: var(--tk-ink);
+  text-decoration: none;
+}
+
+.tk-update:hover {
+  transform: translateY(-1px);
+  border-color: var(--tk-line-3);
+  box-shadow: 0 .25rem .8rem rgba(58, 70, 84, .15);
+}
+
+.tk-update--map { border-top-color: var(--tk-olive); }
+.tk-update--season { border-top-color: var(--tk-fiord); }
+.tk-update--gun { border-top-color: var(--tk-amber); }
+.tk-update--arena { border-top-color: var(--tk-red); }
+
+.tk-update__tag {
+  font-family: var(--tk-mono);
+  font-size: .56rem;
+  letter-spacing: .04em;
+  color: var(--tk-olive);
+}
+
+.tk-update b {
+  font-size: .78rem;
+  line-height: 1.45;
+  color: var(--tk-ink);
+}
+
+.tk-update > span:not([class]) {
+  flex: 1;
+  font-size: .66rem;
+  line-height: 1.65;
+  color: var(--tk-ink-2);
+}
+
+.tk-update__go {
+  font-size: .62rem;
+  font-weight: 700;
+  color: var(--tk-brand);
+}
+
+.tk-updates__more {
+  margin: .45em 0 1.1em;
+  font-size: .64rem;
+  color: var(--tk-ink-2);
+}
+
+/* —— 80.4 学习路径图：改 4 列网格（原来 9 张卡挤一行、换行参差）—— */
+.tk-path__h {
+  display: flex;
+  align-items: center;
+  gap: .55em;
+  color: var(--tk-olive);
+}
+
+.tk-path__h::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--tk-line);
+}
+
+.tk-path {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: .42rem;
+}
+
+.tk-arrow { display: none; }
+
+.tk-step {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0;
+  max-width: none;
+  padding: .46em .62em;
+  gap: .05em;
+}
+
+/* —— 80.5 工具箱总览页（content/tools.md）—— */
+.tk-tools-lead {
+  margin: .85em 0 1.05em;
+  padding: .65em .9em;
+  border: 1px solid var(--tk-line-2);
+  border-left: 4px solid var(--tk-fiord);
+  background: var(--tk-panel);
+  font-size: .78rem;
+  line-height: 1.85;
+}
+
+.tk-scene {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .5rem;
+  margin: .7em 0 1.2em;
+}
+
+.md-typeset a.tk-scene__item {
+  display: flex;
+  flex-direction: column;
+  gap: .24em;
+  padding: .58em .75em;
+  border: 1px solid var(--tk-line-2);
+  border-left: 3px solid var(--tk-sand);
+  border-radius: 2px;
+  background: var(--tk-panel);
+  color: inherit;
+  text-decoration: none;
+  transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease;
+}
+
+.md-typeset a.tk-scene__item:hover {
+  color: inherit;
+  text-decoration: none;
+  transform: translateY(-1px);
+  border-color: var(--tk-line-3);
+  box-shadow: 0 .2rem .7rem rgba(58, 70, 84, .13);
+}
+
+.tk-scene__item b { font-size: .78rem; color: var(--tk-brand-dark); }
+.tk-scene__item span { font-size: .68rem; line-height: 1.65; color: var(--tk-ink-2); }
+.tk-scene__item span b { font-size: inherit; color: var(--tk-ink); }
+
+.tk-toolgrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .55rem;
+  margin: .72em 0 1.15em;
+}
+
+.md-typeset a.tk-toolcard {
+  display: flex;
+  flex-direction: column;
+  min-height: 7.6rem;
+  padding: .62em .76em .58em;
+  border: 1px solid var(--tk-line-2);
+  border-top: 3px solid var(--tk-fiord);
+  border-radius: 2px;
+  background: var(--tk-paper);
+  color: inherit;
+  text-decoration: none;
+  transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease;
+}
+
+.md-typeset a.tk-toolcard:hover {
+  color: inherit;
+  text-decoration: none;
+  transform: translateY(-1px);
+  border-color: var(--tk-line-3);
+  box-shadow: 0 .26rem .85rem rgba(58, 70, 84, .16);
+}
+
+.tk-toolcard__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .4em;
+  min-height: 1.15rem;
+  margin-bottom: .18em;
+}
+
+.tk-toolcard__badge {
+  padding: .05em .45em;
+  border: 1px solid var(--tk-line-2);
+  border-radius: 2px;
+  background: var(--tk-panel);
+  font-family: var(--tk-mono);
+  font-size: .55rem;
+  color: var(--tk-brand);
+  letter-spacing: .02em;
+}
+
+.tk-toolcard__arrow {
+  margin-left: auto;
+  font-size: .78rem;
+  line-height: 1;
+  color: var(--tk-line-3);
+  transition: color .15s linear, transform .15s ease;
+}
+
+.tk-toolcard:hover .tk-toolcard__arrow {
+  color: var(--tk-brand);
+  transform: translateX(2px);
+}
+
+.tk-toolcard__name {
+  font-size: .82rem;
+  line-height: 1.4;
+  color: var(--tk-ink);
+}
+
+.tk-toolcard__desc {
+  flex: 1;
+  margin-top: .24em;
+  font-size: .68rem;
+  line-height: 1.68;
+  color: var(--tk-ink-2);
+}
+
+.tk-toolcard__meta {
+  margin-top: .45em;
+  padding-top: .32em;
+  border-top: 1px solid var(--tk-line);
+  font-family: var(--tk-mono);
+  font-size: .56rem;
+  color: var(--tk-olive);
+}
+
+/* —— 80.6 全站细节打磨 —— */
+::selection {
+  background: rgba(214, 196, 159, .58);
+  color: var(--tk-ink);
+}
+
+.md-typeset a:focus-visible,
+.md-typeset button:focus-visible,
+.md-typeset summary:focus-visible,
+.md-typeset input:focus-visible,
+.md-typeset select:focus-visible {
+  outline: 2px solid var(--tk-amber);
+  outline-offset: 2px;
+}
+
+.md-typeset [id] { scroll-margin-top: 3.6rem; }
+
+.md-typeset table:not([class]) tbody tr:hover {
+  background: var(--tk-panel);
+}
+
+/* 阅读进度条：由 ui-enhance.js 创建，移动端与打印自动隐藏 */
+.tk-readbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 20;
+  height: 2px;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity .2s linear;
+}
+
+.tk-readbar.is-on { opacity: 1; }
+
+.tk-readbar span {
+  display: block;
+  width: 100%;
+  height: 100%;
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+  background: linear-gradient(90deg, var(--tk-sand), #E3D3B2);
+  box-shadow: 0 0 6px rgba(214, 196, 159, .45);
+}
+
+[data-md-color-scheme="slate"] .tk-readbar span {
+  background: linear-gradient(90deg, #8E7B59, #C9B37F);
+}
+
+/* 工具箱菜单项变多后限高滚动，不遮住仓库徽标 */
+.tk-toolmenu__panel {
+  max-height: min(72vh, 36rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+/* 暗色下的新卡片：用既有暗色面板与边框色，和 §52 / §62 保持一致 */
+[data-md-color-scheme="slate"] .tk-launch--lookup,
+[data-md-color-scheme="slate"] .tk-tools-lead,
+[data-md-color-scheme="slate"] .tk-scene__item {
+  background: #232220;
+  border-color: #4A473F;
+}
+
+[data-md-color-scheme="slate"] .tk-update,
+[data-md-color-scheme="slate"] a.tk-update,
+[data-md-color-scheme="slate"] a.tk-toolcard {
+  background: #22211F;
+  border-color: #4A473F;
+}
+
+[data-md-color-scheme="slate"] .tk-update__tag { color: #C9B37F; }
+[data-md-color-scheme="slate"] .tk-toolcard__badge { background: #2C2A27; border-color: #4A473F; color: #A9B7C7; }
+[data-md-color-scheme="slate"] .tk-toolcard__meta { color: #C9B37F; }
+[data-md-color-scheme="slate"] .tk-path__h { color: #C9B37F; }
+
+/* 响应式：≤ 60em 收为两列，≤ 44.94em 收为一列 */
+@media screen and (max-width: 60em) {
+  .tk-launch--3 { grid-template-columns: 1fr; }
+  .tk-updates { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tk-toolgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tk-path { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+@media screen and (max-width: 44.9375em) {
+  .md-typeset {
+    font-size: .8rem;
+    line-height: 1.78;
+  }
+
+  .md-typeset table:not([class]) { font-size: .7rem; }
+
+  .tk-hero { padding: .9rem .85rem .85rem; }
+  .md-typeset .tk-hero h1 { font-size: 1.55rem; }
+  .tk-hero__lead { font-size: .78rem; line-height: 1.8; }
+  .md-typeset .tk-hero__search { flex: 1 1 100%; max-width: none; }
+  .md-typeset .tk-hero__btn { flex: 1 1 auto; }
+  .tk-hero__eyebrow { gap: .25rem .45rem; font-size: .55rem; }
+  .tk-hero__ver { white-space: normal; }
+
+  .tk-path { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tk-updates { grid-template-columns: 1fr; }
+  .tk-toolgrid { grid-template-columns: 1fr; }
+  .tk-scene { grid-template-columns: 1fr; }
+  .md-typeset a.tk-update,
+  .md-typeset a.tk-toolcard { min-height: 0; }
+  .tk-readbar { display: none; }
+}
+
+@media print {
+  .tk-hero { box-shadow: none; }
+  .tk-hero__actions,
+  .tk-hero__hint,
+  .tk-updates,
+  .tk-toolgrid,
+  .tk-scene,
+  .tk-readbar { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tk-launch__card,
+  .tk-update,
+  .tk-toolcard,
+  .tk-toolcard__arrow,
+  .tk-scene__item,
+  .tk-hero__search,
+  .tk-hero__btn { transition: none; }
+  .tk-launch__card:hover,
+  .tk-update:hover,
+  a.tk-toolcard:hover,
+  a.tk-scene__item:hover,
+  .tk-toolcard:hover .tk-toolcard__arrow { transform: none; }
+}
+
+/* —— 80.7 窄屏页头：把全站搜索入口留在顶栏（2026-12-27）——
+   主题在窄屏把 .md-search 整个 display:none，手机读者只能从首页 Hero 搜索；
+   但任何条目页 / 地图页都没有搜索入口。这里在窄屏保留一个 2rem 图标按钮，
+   点开仍是同一套 Material 搜索面板（搜索索引照常按需加载）。 */
+@media screen and (max-width: 76.1875em) {
+  .md-search {
+    display: block;
+    flex: 0 0 auto;
+    margin-left: .25rem;
+  }
+  .md-search__button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.1rem;
+    min-width: 2.1rem;
+    height: 1.82rem;
+    padding: 0;
+    font-size: 0;
+    overflow: hidden;
+  }
+  .md-search__button::after { display: none; }
+  .md-header__title { min-width: 0; }
+}
+
+@media screen and (max-width: 44.9375em) {
+  .md-typeset .tk-hero h1 {
+    font-size: 1.36rem;
+    line-height: 1.3;
+    letter-spacing: .01em;
+  }
+}
+
+/* 窄屏搜索按钮实宽收口：主题给它的最小宽会被伪元素撑到 ~80px，压掉标题空间 */
+@media screen and (max-width: 76.1875em) {
+  .md-search { flex: 0 0 2rem; width: 2rem; }
+  .md-search__button {
+    width: 2rem !important;
+    min-width: 2rem !important;
+    max-width: 2rem !important;
+    padding: 0 !important;
+    overflow: hidden;
   }
 }
