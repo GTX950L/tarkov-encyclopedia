@@ -1,12 +1,12 @@
 """弹药数值表（`content/entries/ammo-table.md`）的**内容级**不变量。
 
 这张表是生成物（`gen_ammo_values.py` 写 AUTO-GEN 区段），但它同时也是**唯一**
-把 200 发弹 ×7 个数值印给人看的地方。`check_gen_drift.py` 只保证「产物和生成器
+把 201 发弹 ×7 个数值印给人看的地方。`check_gen_drift.py` 只保证「产物和生成器
 一致」，不保证「产物和判据一致」—— 生成器本身算错，漂移检查照样绿。
 
 所以这里不联网、不看生成器，直接读**页面成品**验三条：
 
-1. 行数 = 200（口径写死在上游抓取日；行数变了要有人知道）；
+1. 行数 = 201（口径写死在上游抓取日；行数变了要有人知道）；
 2. 每一格的 稳/效/— 都符合 `P ≥ C×10+15 / C×10≤P<C×10+15 / P<C×10`；
 3. 「保证穿透」列 = `sure_max(P)`；同一口径内按穿深降序。
 
@@ -24,7 +24,7 @@ from gen_ammo_values import cell_for, sure_max
 
 TABLE = Path(__file__).resolve().parent.parent / "content" / "entries" / "ammo-table.md"
 HEADER = "| 口径 | 弹药 | 伤害 | 穿深 |"
-EXPECTED_ROWS = 200
+EXPECTED_ROWS = 201
 N_COLS = 15
 
 

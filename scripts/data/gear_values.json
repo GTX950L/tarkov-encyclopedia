@@ -122,6 +122,12 @@
    "dis": 0.05
   },
   {
+   "name": "RAC",
+   "thr": -20,
+   "dist": 1.1,
+   "dis": 0.05
+  },
+  {
    "name": "ComTac V",
    "thr": -23,
    "dist": 1.115,
@@ -185,6 +191,11 @@
    "name": "PVS-14",
    "inten": 2.3,
    "noise": 0.02
+  },
+  {
+   "name": "MINIE-D",
+   "inten": 2.2,
+   "noise": 0.04
   },
   {
    "name": "N-15",
@@ -312,6 +323,15 @@
    "type": "Smoke"
   },
   {
+   "name": ">9000",
+   "fuse": 3.5,
+   "rmin": 0,
+   "rmax": 0,
+   "frag": 0,
+   "cont": 0,
+   "type": "Grenade"
+  },
+  {
    "name": "M67",
    "fuse": 5,
    "rmin": 4,
@@ -395,7 +415,25 @@
    "hit": 0.5
   },
   {
+   "name": "杀人鲸",
+   "slash": 24,
+   "stab": 39,
+   "hit": 0.5
+  },
+  {
+   "name": "KM2000",
+   "slash": 35,
+   "stab": 37,
+   "hit": 0.5
+  },
+  {
    "name": "USMC",
+   "slash": 34,
+   "stab": 35,
+   "hit": 0.4
+  },
+  {
+   "name": "Wing-Tactic",
    "slash": 34,
    "stab": 35,
    "hit": 0.4
@@ -450,6 +488,18 @@
   },
   {
    "name": "Jagdkommando",
+   "slash": 24,
+   "stab": 31,
+   "hit": 0.4
+  },
+  {
+   "name": "芬卡",
+   "slash": 24,
+   "stab": 31,
+   "hit": 0.4
+  },
+  {
+   "name": "Killer",
    "slash": 24,
    "stab": 31,
    "hit": 0.4

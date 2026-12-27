@@ -7,7 +7,7 @@ tags:
 
 # Prapor 的任务 (Quest Catalog)
 
-> 版本基线：2026 年 12 月 ｜ 1.3.5.1（第一赛季 KORD BREACH） ｜ 数据来源：tarkov.dev（二级）
+> 版本基线：2026 年 12 月 ｜ 1.4.0.0（第二赛季 UNTAR Control） ｜ 数据来源：tarkov.dev（二级）
 > 本页数值随版本调整，引用时请附加「以当前版本为准」。
 
 <a id="top"></a>
@@ -24,7 +24,7 @@ tags:
 | **🎯 这个人是谁** | 本页只写**他给什么任务**。他原来是谁、在卖什么、和谁有过节 → [人物与组织](../entries/characters.md)（商人 11 / Boss 15 / 剧情人物 18 / 组织 14）｜ [商人群像](../entries/trader-profiles.md)（逐个的立场、要价与彼此关系） |
 | **📖 剧情里的角色** | 十章里，他是这几章的**主导商人**：[Boreas](../story/boreas.md)（与 Skier 并列） ｜ [陨落星辰](../story/falling-skies.md)（12 个目标涉及他）。⚠️ **这些章节不列在本栏目**——剧情线的任务不来自本页用的常规端点（`regular` 档案里搜不到），按章读见[剧情章节与主线任务](../entries/story-chapters.md) |
 | **💬 商人台词** | **每个任务都有** —— 点明细块里的「💬 商人台词 →」，看商人接取时说的话与任务完成对话，另外还能顺着**前置／后续任务**（可点击）走任务链 |
-| **数据口径** | 官方任务数据（二级），**持久 PvP**，2026-12-07 抓取；**不含坐标**，字段判读见[任务图鉴总览](index.md)；台词为**三级来源**（玩家维基），见[任务详情](quest.md) 的口径表 |
+| **数据口径** | 官方任务数据（二级），**持久 PvP**，2026-12-27 抓取；**不含坐标**，字段判读见[任务图鉴总览](index.md)；台词为**三级来源**（玩家维基），见[任务详情](quest.md) 的口径表 |
 
 ---
 
@@ -36,7 +36,7 @@ tags:
 
 | # | 任务 | 门槛 | 地图 | 标记 |
 |---|------|------|------|------|
-| 1 | <a href="#q01">一信之缘</a> | Lv0 | 塔科夫街区 | — |
+| 1 | <a href="#q01">一信之缘</a> | Lv0 | 塔科夫街区 | 仅 USEC |
 | 2 | <a href="#q02">半满半空</a> | Lv0 | — | **必须战局内找到** |
 | 3 | <a href="#q03">占有者</a> | Lv0 | 工厂 | — |
 | 4 | <a href="#q04">地区巡逻</a> | Lv0 | 塔科夫街区 | — |
@@ -70,7 +70,7 @@ tags:
 | 32 | <a href="#q32">货运延误 - 1</a> | Lv0 | 森林 | — |
 | 33 | <a href="#q33">踩点行动</a> | Lv0 | 灯塔 | — |
 | 34 | <a href="#q34">邮递员派特 - 1</a> | Lv0 | 工厂 | — |
-| 35 | <a href="#q35">铁证如山</a> | Lv0 | — | **必须战局内找到** |
+| 35 | <a href="#q35">铁证如山</a> | Lv0 | — | **必须战局内找到** · 仅 USEC |
 | 36 | <a href="#q36">首秀</a> | Lv0 | — | — |
 | 37 | <a href="#q37">麻醉</a> | Lv0 | 海岸线 | **需自备物品** |
 | 38 | <a href="#q38">打靶训练</a> | Lv1 | 中心区 | — |
@@ -113,11 +113,11 @@ tags:
 
 <h3 id="q01" data-qid="6391359b9444fb141f4e6ee6">一信之缘<a class="headerlink" href="#q01" title="Permanent link">&para;</a></h3>
 
-**Prapor** ｜ 需 **Lv0** ｜ **无前置** ｜ 英文名 **Youve Got Mail**
+**Prapor** ｜ 需 **Lv0** ｜ **无前置** ｜ 英文名 **Youve Got Mail Usec**
 
 <a href="quest.md?id=6391359b9444fb141f4e6ee6">💬 商人台词 →</a>
 
-`地图：塔科夫街区`
+`地图：塔科夫街区` ｜ `仅限 **USEC**`
 
 **要求**
 
@@ -802,9 +802,11 @@ tags:
 
 <h3 id="q35" data-qid="59ca1a6286f774509a270942">铁证如山<a class="headerlink" href="#q35" title="Permanent link">&para;</a></h3>
 
-**Prapor** ｜ 需 **Lv0** ｜ **无前置** ｜ 英文名 **Ironclad Proof**
+**Prapor** ｜ 需 **Lv0** ｜ **无前置** ｜ 英文名 **Ironclad Proof Usec**
 
 <a href="quest.md?id=59ca1a6286f774509a270942">💬 商人台词 →</a>
+
+`仅限 **USEC**`
 
 **接取条件**
 
@@ -1397,7 +1399,7 @@ tags:
 
 - **击杀／射击** **击杀** ｜ 目标：任意PMC干员 ｜ **×30** ｜ 限定武器：德拉贡诺夫 SVDS 7.62x54R 半自动狙击步枪／KBP 9A-91 9x39紧凑型突击步枪／KBP VSK-94 9x39步枪／SR-3M 9x39紧凑型突击步枪 —— 使用指定类型武器在灯塔、海岸线、储备站、中心区或实验室消灭 PMC 行动人员
 - **击杀／射击** **击杀** ｜ 目标：Kaban／Reshala／黑色军团／Glukhar／Killa／Vengeful Killa／Knight／Shturman／Kollontay／Sanitar／bossStormtrooper／Tagilla／Shadow of Tagilla／The Wedge／The Wedge (Labs)／Big Pipe／Birdeye／黑色军团 保镖／保镖／Infected Tagilla ｜ **×5** —— 找到并消灭任意 Boss
-- **交物品** **BEAR 狗牌**／**BEAR 狗牌**／**BEAR 狗牌**／**BEAR 狗牌**／**BEAR 狗牌**／**BEAR 狗牌**／**BEAR 狗牌**／**BEAR 狗牌** 等 **56** 种 ｜ **×10** —— 上交战局中找到物品：BEAR 或 USEC 狗牌
+- **交物品** **BEAR 狗牌**／**BEAR 狗牌**／**BEAR 狗牌**／**BEAR 狗牌**／**BEAR 狗牌**／**BEAR 狗牌**／**BEAR 狗牌**／**BEAR 狗牌** 等 **57** 种 ｜ **×10** —— 上交战局中找到物品：BEAR 或 USEC 狗牌
 
 - **完成奖励**：经验 **28,000** ｜ **9x39mm SP-6 弹药包（20发装）** ×5 ｜ **SR-3M 9x39紧凑型突击步枪 默认** ×1 ｜ **Epsilon 安全箱** ×1
   - 解锁购买：**SR-3M 9x39紧凑型突击步枪 默认（Prapor LL4）**

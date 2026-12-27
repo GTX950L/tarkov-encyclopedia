@@ -146,6 +146,15 @@
    "pen": "-3% / -2% / -2%"
   },
   {
+   "name": "Gladiator-S",
+   "class": 5,
+   "dur": 345,
+   "mat": "芳纶",
+   "type": "轻型",
+   "blunt": 0.2853,
+   "pen": "-3% / -2% / -2%"
+  },
+  {
    "name": "Gen4高机动型",
    "class": 5,
    "dur": 320,
@@ -333,6 +342,15 @@
    "type": "轻型",
    "blunt": 0.2853,
    "pen": "0% / 0% / -1%"
+  },
+  {
+   "name": "UNTAR",
+   "class": 3,
+   "dur": 224,
+   "mat": "芳纶",
+   "type": "轻型",
+   "blunt": 0.2376,
+   "pen": "-1% / -1% / -1%"
   },
   {
    "name": "6B23-1 EMR",
@@ -562,7 +580,7 @@
    "pen": "-1% / -2% / -1%"
   },
   {
-   "name": "Ronin Respirator",
+   "name": "浪人面罩",
    "class": 4,
    "dur": 180,
    "mat": "复合材料",
@@ -769,12 +787,21 @@
    "pen": "0% / -2% / 0%"
   },
   {
-   "name": "EXFIL",
+   "name": "Sentry",
    "class": 4,
-   "dur": 54,
+   "dur": 62,
    "mat": "复合材料",
-   "type": "重型",
-   "blunt": 0.1548,
+   "type": "轻型",
+   "blunt": 0.1431,
+   "pen": "0% / -1% / -1%"
+  },
+  {
+   "name": "Sentry",
+   "class": 4,
+   "dur": 62,
+   "mat": "复合材料",
+   "type": "轻型",
+   "blunt": 0.1431,
    "pen": "0% / -1% / -1%"
   },
   {
@@ -794,6 +821,24 @@
    "type": "重型",
    "blunt": 0.1548,
    "pen": "0% / -1% / -1%"
+  },
+  {
+   "name": "EXFIL",
+   "class": 4,
+   "dur": 54,
+   "mat": "复合材料",
+   "type": "重型",
+   "blunt": 0.1548,
+   "pen": "0% / -1% / -1%"
+  },
+  {
+   "name": "FÉLIN",
+   "class": 4,
+   "dur": 54,
+   "mat": "芳纶",
+   "type": "轻型",
+   "blunt": 0.217,
+   "pen": "-1% / -1% / -2%"
   },
   {
    "name": "BAC Bastion",
@@ -841,7 +886,7 @@
    "pen": "0% / 0% / 0%"
   },
   {
-   "name": "FAST MT",
+   "name": "FAST XP",
    "class": 4,
    "dur": 48,
    "mat": "复合材料",
@@ -850,7 +895,7 @@
    "pen": "0% / -1% / -1%"
   },
   {
-   "name": "FAST MT",
+   "name": "FAST XP",
    "class": 4,
    "dur": 48,
    "mat": "复合材料",
@@ -967,13 +1012,40 @@
    "pen": "0% / 0% / -2%"
   },
   {
-   "name": "Titan Aramid",
+   "name": "Titan",
    "class": 4,
    "dur": 48,
    "mat": "复合材料",
    "type": "轻型",
    "blunt": 0.131,
    "pen": "0% / 0% / -2%"
+  },
+  {
+   "name": "FAST XP",
+   "class": 4,
+   "dur": 48,
+   "mat": "复合材料",
+   "type": "轻型",
+   "blunt": 0.1431,
+   "pen": "0% / -1% / -1%"
+  },
+  {
+   "name": "FAST XP",
+   "class": 4,
+   "dur": 48,
+   "mat": "复合材料",
+   "type": "轻型",
+   "blunt": 0.1431,
+   "pen": "0% / -1% / -1%"
+  },
+  {
+   "name": "FAST XP",
+   "class": 4,
+   "dur": 48,
+   "mat": "复合材料",
+   "type": "轻型",
+   "blunt": 0.1431,
+   "pen": "0% / -1% / -1%"
   },
   {
    "name": "STRIKE",
@@ -1000,6 +1072,51 @@
    "mat": "复合材料",
    "type": "轻型",
    "blunt": 0,
+   "pen": "0% / -1% / -1%"
+  },
+  {
+   "name": "FAST MT",
+   "class": 4,
+   "dur": 40,
+   "mat": "复合材料",
+   "type": "轻型",
+   "blunt": 0.1431,
+   "pen": "0% / -1% / -1%"
+  },
+  {
+   "name": "FAST MT",
+   "class": 4,
+   "dur": 40,
+   "mat": "复合材料",
+   "type": "轻型",
+   "blunt": 0.1431,
+   "pen": "0% / -1% / -1%"
+  },
+  {
+   "name": "FAST MT",
+   "class": 4,
+   "dur": 40,
+   "mat": "复合材料",
+   "type": "轻型",
+   "blunt": 0.1431,
+   "pen": "0% / -1% / -1%"
+  },
+  {
+   "name": "FAST MT",
+   "class": 4,
+   "dur": 40,
+   "mat": "复合材料",
+   "type": "轻型",
+   "blunt": 0.1431,
+   "pen": "0% / -1% / -1%"
+  },
+  {
+   "name": "FAST MT",
+   "class": 4,
+   "dur": 40,
+   "mat": "复合材料",
+   "type": "轻型",
+   "blunt": 0.1431,
    "pen": "0% / -1% / -1%"
   },
   {
@@ -1057,7 +1174,7 @@
    "pen": "0% / -2% / -1%"
   },
   {
-   "name": "Ronin",
+   "name": "浪人",
    "class": 3,
    "dur": 180,
    "mat": "芳纶",
@@ -1066,7 +1183,7 @@
    "pen": "0% / 0% / -1%"
   },
   {
-   "name": "Ronin",
+   "name": "浪人",
    "class": 3,
    "dur": 180,
    "mat": "芳纶",
@@ -1075,7 +1192,7 @@
    "pen": "0% / 0% / -1%"
   },
   {
-   "name": "Ronin",
+   "name": "浪人",
    "class": 3,
    "dur": 180,
    "mat": "芳纶",
@@ -1084,7 +1201,7 @@
    "pen": "0% / 0% / -1%"
   },
   {
-   "name": "Ronin",
+   "name": "浪人",
    "class": 3,
    "dur": 180,
    "mat": "芳纶",
@@ -1093,7 +1210,16 @@
    "pen": "0% / 0% / -1%"
   },
   {
-   "name": "Ronin",
+   "name": "浪人",
+   "class": 3,
+   "dur": 180,
+   "mat": "芳纶",
+   "type": "轻型",
+   "blunt": 0.22,
+   "pen": "0% / 0% / -1%"
+  },
+  {
+   "name": "浪人",
    "class": 3,
    "dur": 180,
    "mat": "芳纶",
@@ -1217,6 +1343,24 @@
    "type": "轻型",
    "blunt": 0.2376,
    "pen": "0% / -1% / -1%"
+  },
+  {
+   "name": "PASGT",
+   "class": 3,
+   "dur": 45,
+   "mat": "芳纶",
+   "type": "轻型",
+   "blunt": 0.238,
+   "pen": "0% / -2% / -1%"
+  },
+  {
+   "name": "PASGT",
+   "class": 3,
+   "dur": 45,
+   "mat": "复合材料",
+   "type": "轻型",
+   "blunt": 0.1548,
+   "pen": "0% / -2% / -1%"
   },
   {
    "name": "LZSh",
@@ -1361,6 +1505,15 @@
    "type": "轻型",
    "blunt": 0.9,
    "pen": "-1% / -3% / -2%"
+  },
+  {
+   "name": "PASGT HC",
+   "class": 3,
+   "dur": 30,
+   "mat": "芳纶",
+   "type": "轻型",
+   "blunt": 0.1431,
+   "pen": "0% / -1% / -0.5%"
   },
   {
    "name": "Djeta",
@@ -1680,7 +1833,7 @@
    "pen": "-2% / -1.5% / -1%"
   },
   {
-   "name": "Altyn FS",
+   "name": "Altyn面罩",
    "class": 5,
    "dur": 50,
    "mat": "复合材料",
@@ -1716,13 +1869,40 @@
    "pen": "-1% / -0.5% / -1%"
   },
   {
-   "name": "护颈",
+   "name": "LShZ护颈",
    "class": 5,
    "dur": 35,
    "mat": "复合材料",
    "type": "—",
    "blunt": 0.0396,
    "pen": "0% / -15% / -4%"
+  },
+  {
+   "name": "SLAAP",
+   "class": 5,
+   "dur": 30,
+   "mat": "超高分子量聚乙烯",
+   "type": "—",
+   "blunt": 0.0792,
+   "pen": "0% / -8% / -7%"
+  },
+  {
+   "name": "SLAAP",
+   "class": 5,
+   "dur": 30,
+   "mat": "超高分子量聚乙烯",
+   "type": "—",
+   "blunt": 0.0792,
+   "pen": "0% / -8% / -7%"
+  },
+  {
+   "name": "SLAAP",
+   "class": 5,
+   "dur": 30,
+   "mat": "超高分子量聚乙烯",
+   "type": "—",
+   "blunt": 0.0792,
+   "pen": "0% / -8% / -7%"
   },
   {
    "name": "SLAAP",
@@ -1759,6 +1939,24 @@
    "type": "—",
    "blunt": 0.0792,
    "pen": "0% / -5% / -2%"
+  },
+  {
+   "name": "Vigard-N3A",
+   "class": 4,
+   "dur": 70,
+   "mat": "玻璃",
+   "type": "—",
+   "blunt": 0.079,
+   "pen": "0% / -5% / -3%"
+  },
+  {
+   "name": "Vigard-N3A",
+   "class": 4,
+   "dur": 70,
+   "mat": "玻璃",
+   "type": "—",
+   "blunt": 0.079,
+   "pen": "0% / -5% / -3%"
   },
   {
    "name": "KA Titan",
@@ -1824,7 +2022,7 @@
    "pen": "-1% / 0% / -1.5%"
   },
   {
-   "name": "NST三级",
+   "name": "NST III级",
    "class": 4,
    "dur": 45,
    "mat": "铝",
@@ -1878,7 +2076,7 @@
    "pen": "0% / -6% / -6%"
   },
   {
-   "name": "Ronin M2",
+   "name": "浪人M2",
    "class": 4,
    "dur": 21,
    "mat": "芳纶",
@@ -1887,7 +2085,7 @@
    "pen": "0% / -1% / -1%"
   },
   {
-   "name": "Ronin M2",
+   "name": "浪人M2",
    "class": 4,
    "dur": 21,
    "mat": "芳纶",
@@ -1896,7 +2094,7 @@
    "pen": "0% / -1% / -1%"
   },
   {
-   "name": "Ronin M2",
+   "name": "浪人M2",
    "class": 4,
    "dur": 21,
    "mat": "芳纶",
@@ -1905,7 +2103,7 @@
    "pen": "0% / -1% / -1%"
   },
   {
-   "name": "Ronin M2",
+   "name": "浪人M2",
    "class": 4,
    "dur": 21,
    "mat": "芳纶",
@@ -1914,7 +2112,16 @@
    "pen": "0% / -1% / -1%"
   },
   {
-   "name": "Ronin M2",
+   "name": "浪人M2",
+   "class": 4,
+   "dur": 21,
+   "mat": "芳纶",
+   "type": "—",
+   "blunt": 0.22,
+   "pen": "0% / -1% / -1%"
+  },
+  {
+   "name": "浪人M2",
    "class": 4,
    "dur": 21,
    "mat": "芳纶",
@@ -1941,7 +2148,7 @@
    "pen": "0% / -6% / -6%"
   },
   {
-   "name": "Ronin F2",
+   "name": "浪人F2",
    "class": 4,
    "dur": 14,
    "mat": "芳纶",
@@ -1950,7 +2157,7 @@
    "pen": "-1% / 0% / 0%"
   },
   {
-   "name": "Ronin F2",
+   "name": "浪人F2",
    "class": 4,
    "dur": 14,
    "mat": "芳纶",
@@ -1959,7 +2166,7 @@
    "pen": "-1% / 0% / 0%"
   },
   {
-   "name": "Ronin F2",
+   "name": "浪人F2",
    "class": 4,
    "dur": 14,
    "mat": "芳纶",
@@ -1977,7 +2184,16 @@
    "pen": "-1% / 0% / 0%"
   },
   {
-   "name": "Ronin F2",
+   "name": "浪人F2",
+   "class": 4,
+   "dur": 14,
+   "mat": "芳纶",
+   "type": "—",
+   "blunt": 0.22,
+   "pen": "-1% / 0% / 0%"
+  },
+  {
+   "name": "浪人F2",
    "class": 4,
    "dur": 14,
    "mat": "芳纶",
@@ -2019,7 +2235,7 @@
    "mat": "玻璃",
    "type": "—",
    "blunt": 0.1188,
-   "pen": "0% / -10% / -6%"
+   "pen": "0% / -4% / -6%"
   },
   {
    "name": "EXFIL面罩",
@@ -2028,7 +2244,7 @@
    "mat": "玻璃",
    "type": "—",
    "blunt": 0.1188,
-   "pen": "0% / -10% / -6%"
+   "pen": "0% / -4% / -6%"
   },
   {
    "name": "AR500 LP",
@@ -2040,13 +2256,22 @@
    "pen": "-2% / -1% / -1%"
   },
   {
+   "name": "FÉLIN BFS",
+   "class": 3,
+   "dur": 42,
+   "mat": "玻璃",
+   "type": "—",
+   "blunt": 0.119,
+   "pen": "0% / -4% / -5%"
+  },
+  {
    "name": "FAST面罩",
    "class": 3,
    "dur": 40,
    "mat": "玻璃",
    "type": "—",
    "blunt": 0.1485,
-   "pen": "0% / -8% / -6%"
+   "pen": "0% / -4% / -6%"
   },
   {
    "name": "Kiver面罩",
@@ -2067,7 +2292,7 @@
    "pen": "-2% / -1.5% / -1%"
   },
   {
-   "name": "EXFIL Mandible",
+   "name": "EXFIL护颚",
    "class": 3,
    "dur": 36,
    "mat": "超高分子量聚乙烯",
@@ -2076,7 +2301,7 @@
    "pen": "0% / -0.5% / -1.5%"
   },
   {
-   "name": "EXFIL Mandible",
+   "name": "EXFIL护颚",
    "class": 3,
    "dur": 36,
    "mat": "超高分子量聚乙烯",
@@ -2085,7 +2310,7 @@
    "pen": "-1% / 0% / -2%"
   },
   {
-   "name": "EXFIL Mandible",
+   "name": "EXFIL护颚",
    "class": 3,
    "dur": 36,
    "mat": "超高分子量聚乙烯",
@@ -2137,6 +2362,15 @@
    "type": "—",
    "blunt": 0.1188,
    "pen": "0% / -3% / -4%"
+  },
+  {
+   "name": "AF护颚",
+   "class": 3,
+   "dur": 30,
+   "mat": "铝",
+   "type": "—",
+   "blunt": 0.1485,
+   "pen": "0% / -1% / -1%"
   },
   {
    "name": "AF护颚",
@@ -2229,6 +2463,15 @@
    "pen": "0% / 0% / 0%"
   },
   {
+   "name": "AF护耳",
+   "class": 3,
+   "dur": 27,
+   "mat": "铝",
+   "type": "—",
+   "blunt": 0.1485,
+   "pen": "0% / 0% / 0%"
+  },
+  {
    "name": "AF Ears",
    "class": 3,
    "dur": 27,
@@ -2274,7 +2517,88 @@
    "pen": "-1% / 0% / -2%"
   },
   {
-   "name": "Ronin M1",
+   "name": "侧甲",
+   "class": 3,
+   "dur": 25,
+   "mat": "铝",
+   "type": "—",
+   "blunt": 0.1485,
+   "pen": "0% / 0% / 0%"
+  },
+  {
+   "name": "侧甲",
+   "class": 3,
+   "dur": 25,
+   "mat": "铝",
+   "type": "—",
+   "blunt": 0.1485,
+   "pen": "0% / 0% / 0%"
+  },
+  {
+   "name": "侧甲",
+   "class": 3,
+   "dur": 25,
+   "mat": "铝",
+   "type": "—",
+   "blunt": 0.1485,
+   "pen": "0% / 0% / 0%"
+  },
+  {
+   "name": "侧甲",
+   "class": 3,
+   "dur": 25,
+   "mat": "铝",
+   "type": "—",
+   "blunt": 0.1485,
+   "pen": "0% / 0% / 0%"
+  },
+  {
+   "name": "侧甲",
+   "class": 3,
+   "dur": 25,
+   "mat": "铝",
+   "type": "—",
+   "blunt": 0.1485,
+   "pen": "0% / 0% / 0%"
+  },
+  {
+   "name": "侧甲",
+   "class": 3,
+   "dur": 25,
+   "mat": "铝",
+   "type": "—",
+   "blunt": 0.1485,
+   "pen": "0% / 0% / 0%"
+  },
+  {
+   "name": "侧甲",
+   "class": 3,
+   "dur": 25,
+   "mat": "铝",
+   "type": "—",
+   "blunt": 0.1485,
+   "pen": "0% / 0% / 0%"
+  },
+  {
+   "name": "浪人M1",
+   "class": 3,
+   "dur": 21,
+   "mat": "芳纶",
+   "type": "—",
+   "blunt": 0.22,
+   "pen": "0% / 0% / -1%"
+  },
+  {
+   "name": "浪人M1",
+   "class": 3,
+   "dur": 21,
+   "mat": "芳纶",
+   "type": "—",
+   "blunt": 0.22,
+   "pen": "0% / 0% / -1%"
+  },
+  {
+   "name": "浪人M1",
    "class": 3,
    "dur": 21,
    "mat": "芳纶",
@@ -2292,7 +2616,16 @@
    "pen": "0% / 0% / -1%"
   },
   {
-   "name": "Ronin M1",
+   "name": "浪人M1",
+   "class": 3,
+   "dur": 21,
+   "mat": "芳纶",
+   "type": "—",
+   "blunt": 0.22,
+   "pen": "0% / 0% / -1%"
+  },
+  {
+   "name": "浪人M1",
    "class": 3,
    "dur": 21,
    "mat": "芳纶",
@@ -2310,25 +2643,7 @@
    "pen": "0% / 0% / -1%"
   },
   {
-   "name": "Ronin M1",
-   "class": 3,
-   "dur": 21,
-   "mat": "芳纶",
-   "type": "—",
-   "blunt": 0.22,
-   "pen": "0% / 0% / -1%"
-  },
-  {
-   "name": "Ronin M1",
-   "class": 3,
-   "dur": 21,
-   "mat": "芳纶",
-   "type": "—",
-   "blunt": 0.22,
-   "pen": "0% / 0% / -1%"
-  },
-  {
-   "name": "NovaSteel Mandible",
+   "name": "NovaSteel护颚",
    "class": 3,
    "dur": 20,
    "mat": "ArmoredSteel",
@@ -2337,7 +2652,7 @@
    "pen": "0% / 0% / -1.2%"
   },
   {
-   "name": "NovaSteel Mandible",
+   "name": "NovaSteel护颚",
    "class": 3,
    "dur": 20,
    "mat": "ArmoredSteel",
@@ -2346,7 +2661,7 @@
    "pen": "-1% / 0% / -2%"
   },
   {
-   "name": "NovaSteel Mandible",
+   "name": "NovaSteel护颚",
    "class": 3,
    "dur": 20,
    "mat": "ArmoredSteel",
@@ -2364,7 +2679,25 @@
    "pen": "0% / -2% / 0%"
   },
   {
-   "name": "Ronin F1",
+   "name": "浪人F1",
+   "class": 3,
+   "dur": 14,
+   "mat": "芳纶",
+   "type": "—",
+   "blunt": 0.22,
+   "pen": "-1% / 0% / 0%"
+  },
+  {
+   "name": "浪人F1",
+   "class": 3,
+   "dur": 14,
+   "mat": "芳纶",
+   "type": "—",
+   "blunt": 0.22,
+   "pen": "-1% / 0% / 0%"
+  },
+  {
+   "name": "浪人F1",
    "class": 3,
    "dur": 14,
    "mat": "芳纶",
@@ -2382,7 +2715,7 @@
    "pen": "-1% / 0% / 0%"
   },
   {
-   "name": "Ronin F1",
+   "name": "浪人F1",
    "class": 3,
    "dur": 14,
    "mat": "芳纶",
@@ -2391,16 +2724,7 @@
    "pen": "-1% / 0% / 0%"
   },
   {
-   "name": "Ronin F1",
-   "class": 3,
-   "dur": 14,
-   "mat": "芳纶",
-   "type": "—",
-   "blunt": 0.22,
-   "pen": "-1% / 0% / 0%"
-  },
-  {
-   "name": "Ronin F1",
+   "name": "浪人F1",
    "class": 3,
    "dur": 14,
    "mat": "芳纶",
@@ -2425,6 +2749,42 @@
    "type": "—",
    "blunt": 0.099,
    "pen": "0% / -2% / -5%"
+  },
+  {
+   "name": "护颚",
+   "class": 2,
+   "dur": 45,
+   "mat": "芳纶",
+   "type": "—",
+   "blunt": 0.198,
+   "pen": "0% / 0% / -3%"
+  },
+  {
+   "name": "护颚",
+   "class": 2,
+   "dur": 45,
+   "mat": "芳纶",
+   "type": "—",
+   "blunt": 0.198,
+   "pen": "0% / 0% / -3%"
+  },
+  {
+   "name": "护颚",
+   "class": 2,
+   "dur": 45,
+   "mat": "芳纶",
+   "type": "—",
+   "blunt": 0.198,
+   "pen": "0% / 0% / -3%"
+  },
+  {
+   "name": "FÉLIN FS",
+   "class": 2,
+   "dur": 36,
+   "mat": "玻璃",
+   "type": "—",
+   "blunt": 0.1485,
+   "pen": "0% / 0% / -3%"
   },
   {
    "name": "Kolpak面罩",
@@ -2496,6 +2856,24 @@
    "mat": "芳纶",
    "type": "—",
    "blunt": 0.72,
+   "pen": "0% / 0% / -2%"
+  },
+  {
+   "name": "F护目罩",
+   "class": 2,
+   "dur": 20,
+   "mat": "玻璃",
+   "type": "—",
+   "blunt": 0.1485,
+   "pen": "0% / 0% / 0%"
+  },
+  {
+   "name": "FÉLIN MG",
+   "class": 2,
+   "dur": 20,
+   "mat": "芳纶",
+   "type": "—",
+   "blunt": 0.198,
    "pen": "0% / 0% / -2%"
   },
   {

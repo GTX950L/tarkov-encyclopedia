@@ -1,6 +1,6 @@
 {
  "fetched": "2026-10-06",
- "count": 200,
+ "count": 201,
  "rows": [
   {
    "name": "7N39",
@@ -721,8 +721,8 @@
    "name": "7N31",
    "cal": "Caliber9x19PARA",
    "damage": 44,
-   "pen": 39,
-   "armor": 55,
+   "pen": 41,
+   "armor": 67,
    "frag": 0.05,
    "rico": 0.2,
    "speed": 560,
@@ -940,9 +940,9 @@
   {
    "name": "SS190",
    "cal": "Caliber57x28",
-   "damage": 49,
-   "pen": 37,
-   "armor": 43,
+   "damage": 47,
+   "pen": 42,
+   "armor": 45,
    "frag": 0.2,
    "rico": 0.6,
    "speed": 715,
@@ -951,8 +951,8 @@
   {
    "name": "L191",
    "cal": "Caliber57x28",
-   "damage": 53,
-   "pen": 33,
+   "damage": 51,
+   "pen": 38,
    "armor": 41,
    "frag": 0.2,
    "rico": 0.6,
@@ -960,11 +960,22 @@
    "pellets": 1
   },
   {
+   "name": "SS201",
+   "cal": "Caliber57x28",
+   "damage": 55,
+   "pen": 30,
+   "armor": 35,
+   "frag": 0.2,
+   "rico": 0.4,
+   "speed": 650,
+   "pellets": 1
+  },
+  {
    "name": "SB193",
    "cal": "Caliber57x28",
-   "damage": 59,
-   "pen": 27,
-   "armor": 37,
+   "damage": 52,
+   "pen": 24,
+   "armor": 30,
    "frag": 0.35,
    "rico": 0.3,
    "speed": 299,
@@ -973,10 +984,10 @@
   {
    "name": "SS197SR",
    "cal": "Caliber57x28",
-   "damage": 62,
-   "pen": 25,
+   "damage": 64,
+   "pen": 20,
    "armor": 22,
-   "frag": 0.5,
+   "frag": 0.6,
    "rico": 0.05,
    "speed": 594,
    "pellets": 1
@@ -995,10 +1006,10 @@
   {
    "name": "R37.X",
    "cal": "Caliber57x28",
-   "damage": 81,
-   "pen": 11,
-   "armor": 9,
-   "frag": 0.7,
+   "damage": 78,
+   "pen": 14,
+   "armor": 12,
+   "frag": 0.5,
    "rico": 0.1,
    "speed": 724,
    "pellets": 1

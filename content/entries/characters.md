@@ -9,7 +9,7 @@ tags:
 
 <div class="tk-ver" data-search-exclude markdown>
 
-> 版本基线：2026 年 12 月 ｜ 1.3.5.1（第一赛季 KORD BREACH）｜ 数据来源：游戏内文本与物品描述（一级）、英文 EFT Wiki 与 tarkov.dev（二级）、社区剧情综述（三级，逐条标注）
+> 版本基线：2026 年 12 月 ｜ 1.4.0.0（第二赛季 UNTAR Control）｜ 数据来源：游戏内文本与物品描述（一级）、英文 EFT Wiki 与 tarkov.dev（二级）、社区剧情综述（三级，逐条标注）
 > 本页数值随版本调整，引用时请附加「以当前版本为准」。
 > 本页是**索引**，不重复各页正文；人名、绰号与译名以本页为准。
 > 本页只做「谁是谁」，**不写打法、血量、刷新率**——那些在各自的页里。
@@ -19,7 +19,7 @@ tags:
 <a id="top"></a>
 
 - 这座城里有四类人：**卖你东西的**（商人）、**挡你路的**（Boss）、**只出现在文件里的**（剧情人物）、**有名字却没脸的**（组织）。前两类你能打，后两类你打不到——但他们才是故事的主谋。
-- **本页是总入口**：商人 11 位、Boss 15 个（含 1 个尚未实装）、剧情人物 18 位、组织 14 个，一条一句，全部可跳转。
+- **本页是总入口**：商人 11 位、Boss 15 个、剧情人物 18 位、组织 14 个，一条一句，全部可跳转。
 - 找不到人时先看[§怎么找一个人](#how-to-find)，那里给了三条检索路径。
 
 ---
@@ -30,11 +30,11 @@ tags:
 
 | 项目 | 信息 |
 |------|------|
-| **收录规模** | 商人 **11**（8 位常规 + 3 位非常规）｜Boss **15**（实装 14 + 未实装 1）｜剧情人物 **18** 条（含 Bogatyr 三名队员，实为 20 人）｜组织与势力 **14** |
+| **收录规模** | 商人 **11**（8 位常规 + 3 位非常规）｜Boss **15**（已全部实装，含 1.4.0.0 上线的 Povodyr）｜剧情人物 **18** 条（含 Bogatyr 三名队员，实为 20 人）｜组织与势力 **14** |
 | **分类依据** | 按「你怎么遇到他」分四类，不按阵营分——阵营是设定，遭遇方式是体验 |
 | **深挖页** | [商人群像](trader-profiles.md)、[Boss 图鉴](bosses.md)、[剧情人物志](story-cast.md)、[组织与势力](factions.md) |
 | **证据强度** | 商人最厚（有一手台词）、Boss 中等（有出场与掉落，少来历）、剧情人物最薄（多为一份文件署名） |
-| **版本基线** | 1.3.5.1 |
+| **版本基线** | 1.4.0.0 |
 
 </div>
 
@@ -82,7 +82,7 @@ tags:
 | 1 | **Prapor** | 脱下军装还没放下纪律的军官 | **军方通道**——狗牌是硬通货 | [§2](trader-profiles.md) | [任务 →](../quests/prapor.md) |
 | 2 | **Therapist** | 城里最后的专业医生，先救城市再谈钱 | **行政**——她能把钱变成通行 | [§3](trader-profiles.md) | [任务 →](../quests/therapist.md) |
 | 3 | **Skier** | 海关的地头蛇，明码标价的情报贩子 | **灰色中介**——他认识黑帮，也认识记者 | [§4](trader-profiles.md) | [任务 →](../quests/skier.md) |
-| 4 | **Peacekeeper** | 蓝盔旗号下的西方利益 | **外汇**——只收美元 | [§5](trader-profiles.md) | [任务 →](../quests/peacekeeper.md) |
+| 4 | **Peacekeeper** | 蓝盔旗号下的西方利益 | **外汇**——1.4.0.0 起主用欧元 | [§5](trader-profiles.md) | [任务 →](../quests/peacekeeper.md) |
 | 5 | **Mechanic** | 被集团伤过的前工头 | **解释权**——所有看不懂但重要的东西都过他手 | [§6](trader-profiles.md) | [任务 →](../quests/mechanic.md) |
 | 6 | **Ragman** | 把战争当市场调研的商人 | **人脉**——他不卖路，他卖人 | [§7](trader-profiles.md) | [任务 →](../quests/ragman.md) |
 | 7 | **Jaeger** | 守林的老猎人 | **替死者说话**——要的不是钱，是死者的遗言 | [§8](trader-profiles.md) | [任务 →](../quests/jaeger.md) |
@@ -102,7 +102,7 @@ tags:
 
 ---
 
-## 🗂️ 二、Boss：15 个（实装 14）
+## 🗂️ 二、Boss：15 个
 
 <a id="bosses"></a>
 
@@ -122,7 +122,7 @@ tags:
 | **Partisan** | 布陷阱的人，**全游戏唯一由玩家业力决定的 Boss** | 森林为主 | [图鉴](boss-lore.md#boss-partisan) |
 | **Tagilla 之影** | 迷宫里那位，与 Tagilla 同源 | 迷宫 | [图鉴](boss-lore.md#boss-shadow) |
 | **The Wedge** | 黑师指挥官，破冰船上的最高强度目标 | 破冰船 | [图鉴](boss-lore.md#boss-wedge) |
-| **Povodyr** | **尚未实装**（路线图公布） | — | [人物志](boss-lore.md#boss-povodyr) |
+| **Povodyr** | 前 GRU 干员，在尽头地堡上层率领 PMC 老兵教团「追随者」 | 尽头（End of the Line，1.4.0.0） | [人物志](boss-lore.md#boss-povodyr) |
 
 <div class="tk-note tk-note--key" markdown>
 
@@ -247,7 +247,7 @@ tags:
 
 ## 📚 所有条目
 
-📖 [查看全部 98 个条目](index.md)
+📖 [查看全部 99 个条目](index.md)
 
 ⬆️ **[回到顶部](#top)**
 

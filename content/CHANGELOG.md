@@ -19,6 +19,57 @@ search:
 > 门禁、体积、生成器内部实现与纯排版修正**不单独抬版本**，并入下一批；「一个版本一个 Release」的硬对应不变，Latest 仍须等于本页顶部版本。
 > 判据与理由见[贡献指南](CONTRIBUTING.md) 的「版本粒度」一节（含 `v1.47.0` 起 151 个版本 / 122 个 Release 的实测）。
 
+## 2026-12（v1.161.0）— 对齐 1.4.0.0 与竞技场 0.7.0.0：第二赛季、尽头地堡、Povodyr 与全量重抓
+
+**触发**：2026-12-26《逃离塔科夫》发布 **1.4.0.0**（第二赛季 UNTAR Control、新地图 End of the Line、Boss Povodyr、FAMAS G2 / HK G3 / HK 417A2、GPS 与多项 QoL），竞技场同日更新 **0.7.0.0**；12-27 巡检发现站内基线仍停在 **1.3.5.1**，build 落后为 `1.4.0.0.49581`，上游物品分类树与成就清单也有增改。
+
+### 一、版本基线与口径
+
+| 项 | 旧 | 新 |
+|---|---|---|
+| 全站基线版本 | 1.3.5.1（第一赛季 KORD BREACH） | **1.4.0.0（第二赛季 UNTAR Control）** |
+| 线上客户端 build | 1.3.5.1.48982（2026-12-15 核对） | **1.4.0.0.49581**（2026-12-27 核对） |
+| 当前赛季 | 第一赛季已收官，第二赛季预计 12 月下旬 | **第二赛季 UNTAR Control 已开启（2026-12-26）** |
+| 未决项 | A / B 两类共 25 项（含 A8 Povodyr 尚未实装） | **24 项**：A8 随 Povodyr 实装结案（移出表格与 `check_promises.py` 断言） |
+
+- `citation.md` 第二节新增 **1.4.0.0 已落地**行（6 项全局 / 23 项新个人修正 / 11 页通行证 / 新地图与 Boss / 新枪 / 组队 4 人 / QoL / 赛季 UNTAR 规则），删除「已预告未落地」旧行；全站 **150+ 文件**的页眉、版本表与引用示例同步抬到 `1.4.0.0（第二赛季 UNTAR Control）`。
+- **生成器写死旧赛季排查**：`gen_items_catalog.py` 四处页眉原写死「第一赛季 KORD BREACH」、`release.py` 发布说明写死 1.3.5.1，均改为读 `citation.md` 基线或更新文本；`gen_boss_values.py` 把上游 `bossPovadyr` 显示名统一为 **Povodyr**。
+
+### 二、内容更新：1.4.0.0
+
+- **第二赛季 UNTAR Control**（[赛季与修改器](entries/seasons.md)、[逐项修改器](entries/season-modifiers.md)）：第 6/7 节由「预览」改写为**已上线**——6 项全局修正、新增 23 项个人修正（12 正 / 11 负、第一季多数重做、随机按钮）、11 页通行证与 TerraGroup 文档 / Classified Documents、档案通行证切换、UNTAR 士兵四兵种与警告 / 敌对规则、UNTAR 电台、封锁区、阻门器、物资箱、空投、迫击炮炮击、撤离点新规与欧元载具撤离；逐卡点数不抄，标明以游戏内面板为准。
+- **重大版本更新史**（[version-history](docs/version-history.md)）：补 **1.4.0.0（2026-12-26）** 与 **竞技场 0.7.0.0** 段落，更新当前版本 / 赛季 / 路线图（并注明路线图预告的「友方倒地与救治 / 装备预设容器」未出现在 1.4.0.0 补丁说明）。
+- **Boss 与人物**：[Boss 图鉴](entries/bosses.md) Povodyr 行改为已实装（必刷 100%、2 名护卫、990 血、地堡上层居住区）；[Boss 人物志](entries/boss-lore.md) 补前 GRU 出身、Followers 教团、战斗特征与掉落相关物品，A8 口径作废；[人物索引](entries/characters.md) Boss 数改为 15 个全部实装。
+- **新条目 [尽头（End of the Line）](entries/end-of-the-line.md)**：新增（第二篇终局图，第 99 篇），写清 Jaeger LL2 + Tour 章节对讲机开启 The Guiding Hand 的进入链、三层空间结构、Povodyr 与追随者的打法、模式差异（PvP / PvE / 赛季均开放）与交互地图尚未覆盖说明。
+- **数值与规则页**：[天气](entries/weather.md) 冬季已上线、[组队](entries/squads.md) 上限 4 人、[商人](entries/traders.md) / [商人档案](entries/trader-profiles.md) / [任务线](entries/trader-questlines.md) / [成长路线](docs/progression.md) Peacekeeper 改欧元（部分新报价美元）、[数值变更台账](docs/value-changes.md) 补 4 条 1.4.0.0 行、[限时事件](entries/limited-events.md) 补冬季节日与 GunGame 两行。
+
+### 三、竞技场 0.7.0.0（2026-12-26）
+
+- [竞技场总览](entries/arena.md) 新增第 9 节：Gate（CheckPoint，机场旧国际航站楼）、Floor 52（Last Hero，首个双层场地）、限时 GunGame（12-27 → 2027-01-14）、Expansion Hub 与两游戏共享 TarCoin、中心区战术地图免费、7 把武器新任务与编号铭牌、RenderStack 光照；场地数 **14 → 16**。
+- [模式与场地](entries/arena-modes.md) 场地表补 Gate / Floor 52 与两张新图的支持模式；[段位与通行证](entries/arena-progress.md) 版本口径补 0.7.0.0，任务节补 Expansion Hub 与武器任务两条。
+
+### 四、数据全量重抓（2026-12-27）
+
+| 数据 | 变化 |
+|---|---|
+| 物品图鉴 | **4,998 → 5,304 件**（含 475 条预配；上游 5,779 条）；叶子分类 **86 → 107**；内容页 **25 → 27**（新增 `containers-1/-2` 两个分册，nav 29 页）；新增 `G P S` 叶子分类与 GPS 导航仪、UNTAR 电台、Season 2 文档 / 公文包、FAMAS / G3 / HK 417A2 及配件 |
+| 图鉴归并适配 | `gen_items_catalog.py` 补 `chest-rig` / `random-loot-container` 跨叶规则、`special-item` 补 UNTAR radio / GPS，「G P S」纳入特殊物品页 |
+| 任务图鉴 | 506 条不变；目标里新增地图别名 `End of the Line` —— 在 `_map_links.py` 登记为**已知未覆盖**（上游暂无底图，不硬塞进已有图） |
+| 配方 | 制作 **214 → 243**、交换 **888 → 856**（抓取 2026-12-27；藏身处多出「圣诞树」站点，制作 27 站 / 69 级） |
+| 成就 | **134 → 162**（普通 28 / 稀有 28 / 传说 69 / 活动 37；隐藏 25）；成就页汇总与全表同步 |
+| 数值缓存 | 弹药 **201** 条、护甲 51 甲 / 127 盔 / 142 附加、武器 **175** 把、Boss **18** 条（含 Santa Claus）、食物 46、医疗与装备缓存同步；单测弹药行数断言 200 → 201 |
+| 地图 Boss 刷新率 | 刷新率表随上游更新（Partisan 15% → 25%、新增 End of the Line 与 Santa Claus 行），The Wedge 血量按上游拆为基础 750 与 Labs 880 两条 |
+
+- **图鉴页数口径**：README / 内容首页 / `llms.txt` / `citation.md` / `roadmap.md` 的「25 个内容页 / nav 27 页 / 4,998 件 / 86 个分类 / 5,462 接口条数」统一改为新值；`mkdocs.yml` 为 `containers-1/-2` 补上导航分组（此前生成器新增页面但 nav 未加，会导致 sitemap 缺页）。
+- 清理 1 个上游已移除物品对应的孤儿图标；`tags.md` 重算物品 / 索引 / 速查 / 地图 / 任务 / 后期等行；`template.md` 图标统计刷新为 **196 个 md / 2944 处**。
+- `assets.md` / `rollback.md` 补 `<a id="top"></a>`，消除构建的两条 anchor 警告。
+
+### 五、回归读数
+
+`build_all --no-build` 全部校验通过（②–⑤f）；`pytest` **908 passed**；`zensical build` **No issues found**（No issues found）；`check_client_version` 由漂移转为对齐 1.4.0.0.49581；新增条目后 `check_entries` / `check_icons` / `check_promises` / `check_catalog_consistency` / `check_map_projection` / `check_gen_drift` 全绿。
+
+---
+
 ## 2026-12（v1.160.0）— 清单清零：赛季名、计数、漂移基线、配方重抓与巡检刷新
 
 **触发**：2026-12-16 的只读审查列出 4 项 P1 缺陷 + 流程/覆盖缺口 + 若干缓存卫生项，用户要求「全部修复」。本批把清单逐条收掉，并顺带重抓漂移的交换配方。

@@ -1312,9 +1312,9 @@ function siteRoot() {
    content/entries/story-chapters.md 同源（storylines.json 手维护、与剧情页对账），
    重抓数据或改动上述页面后，要按脚本头部写的顺序重跑。 */
 window.TARKOV_PROGRESS_MANIFEST = {
-  "generated": "2026-12-07",
+  "generated": "2026-12-27",
   "source": "scripts/data/quests.json（json.tarkov.dev/regular，持久 PvP） + scripts/data/hideout.json（同源，含 hideout_zh / items_zh 译名） + scripts/data/storylines.json（手维护，与剧情页对账）",
-  "baseline": "2026-12-07",
+  "baseline": "2026-12-27",
   "total": 506,
   "traders": [
     {
@@ -2084,11 +2084,11 @@ window.TARKOV_PROGRESS_MANIFEST = {
     ]
   },
   "hideout": {
-    "total": 26,
-    "levelCount": 68,
-    "itemCount": 317,
+    "total": 27,
+    "levelCount": 69,
+    "itemCount": 320,
     "source": "json.tarkov.dev/regular（官方数据端点，二级）+ hideout_zh / items_zh（同一套译名）",
-    "baseline": "2026-10-21",
+    "baseline": "2026-12-27",
     "note": "「材料」是该等级需要的建材与数量；「战局中」标记的必须自己带出，跳蚤市场买的不算数。",
     "list": [
       {
@@ -4244,6 +4244,43 @@ window.TARKOV_PROGRESS_MANIFEST = {
                 "name": "Leatherman多功能工具钳",
                 "count": 1,
                 "fir": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "en": "christmas-tree",
+        "name": "圣诞树",
+        "layer": null,
+        "alias": null,
+        "levels": [
+          {
+            "level": 1,
+            "time": 0,
+            "stations": [
+              {
+                "level": 1,
+                "name": "发电机",
+                "en": "generator"
+              }
+            ],
+            "skills": [],
+            "items": [
+              {
+                "name": "圣诞树装饰球（紫）",
+                "count": 1,
+                "fir": true
+              },
+              {
+                "name": "圣诞树装饰球（红）",
+                "count": 1,
+                "fir": true
+              },
+              {
+                "name": "圣诞树装饰球（银）",
+                "count": 1,
+                "fir": true
               }
             ]
           }

@@ -154,7 +154,7 @@
    "hp": null,
    "per": null,
    "time": 2,
-   "uses": 1,
+   "uses": null,
    "cures": "疼痛 / 挫伤",
    "eff": "—"
   },
@@ -168,7 +168,7 @@
    "eff": "回血 / 技能成长 / 抗手抖 / 特殊"
   },
   {
-   "name": "SJ1 TGLabs",
+   "name": "SJ1",
    "hp": null,
    "per": null,
    "time": 2,
@@ -177,7 +177,7 @@
    "eff": "技能成长 / 能量恢复 / 水分恢复"
   },
   {
-   "name": "SJ6 TGLabs",
+   "name": "SJ6",
    "hp": null,
    "per": null,
    "time": 2,

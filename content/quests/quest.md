@@ -7,7 +7,7 @@ tags:
 
 # 任务详情（Quest Detail）
 
-> 版本基线：2026 年 12 月 ｜ 1.3.5.1（第一赛季 KORD BREACH） ｜ 数据来源：tarkov.dev（二级）
+> 版本基线：2026 年 12 月 ｜ 1.4.0.0（第二赛季 UNTAR Control） ｜ 数据来源：tarkov.dev（二级）
 > 单个任务的完整页面。数值随版本调整，引用时请附「以当前版本为准」。
 
 <a id="top"></a>

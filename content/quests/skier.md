@@ -7,7 +7,7 @@ tags:
 
 # Skier 的任务 (Quest Catalog)
 
-> 版本基线：2026 年 12 月 ｜ 1.3.5.1（第一赛季 KORD BREACH） ｜ 数据来源：tarkov.dev（二级）
+> 版本基线：2026 年 12 月 ｜ 1.4.0.0（第二赛季 UNTAR Control） ｜ 数据来源：tarkov.dev（二级）
 > 本页数值随版本调整，引用时请附加「以当前版本为准」。
 
 <a id="top"></a>
@@ -24,7 +24,7 @@ tags:
 | **🎯 这个人是谁** | 本页只写**他给什么任务**。他原来是谁、在卖什么、和谁有过节 → [人物与组织](../entries/characters.md)（商人 11 / Boss 15 / 剧情人物 18 / 组织 14）｜ [商人群像](../entries/trader-profiles.md)（逐个的立场、要价与彼此关系） |
 | **📖 剧情里的角色** | 十章里，他是这几章的**主导商人**：[意外证人](../story/accidental-witness.md)（6 处） ｜ [塔科夫之旅](../story/tour.md)（收费链）。⚠️ **这些章节不列在本栏目**——剧情线的任务不来自本页用的常规端点（`regular` 档案里搜不到），按章读见[剧情章节与主线任务](../entries/story-chapters.md) |
 | **💬 商人台词** | **每个任务都有** —— 点明细块里的「💬 商人台词 →」，看商人接取时说的话与任务完成对话，另外还能顺着**前置／后续任务**（可点击）走任务链 |
-| **数据口径** | 官方任务数据（二级），**持久 PvP**，2026-12-07 抓取；**不含坐标**，字段判读见[任务图鉴总览](index.md)；台词为**三级来源**（玩家维基），见[任务详情](quest.md) 的口径表 |
+| **数据口径** | 官方任务数据（二级），**持久 PvP**，2026-12-27 抓取；**不含坐标**，字段判读见[任务图鉴总览](index.md)；台词为**三级来源**（玩家维基），见[任务详情](quest.md) 的口径表 |
 
 ---
 
@@ -99,12 +99,12 @@ tags:
 | 61 | <a href="#q61">公道价 - 1</a> | Lv45 | — | — |
 | 62 | <a href="#q62">公道价 - 2</a> | Lv45 | 森林 | — |
 | 63 | <a href="#q63">安慰奖</a> | Lv46 | 实验室 | — |
-| 64 | <a href="#q64">人生之课</a> | Lv50 | — | — |
-| 65 | <a href="#q65">利润保留</a> | Lv50 | — | — |
-| 66 | <a href="#q66">学无止境</a> | Lv50 | — | — |
-| 67 | <a href="#q67">安全保障</a> | Lv50 | — | — |
-| 68 | <a href="#q68">有利可图的生意</a> | Lv50 | — | — |
-| 69 | <a href="#q69">站稳脚跟</a> | Lv50 | — | — |
+| 64 | <a href="#q64">人生之课</a> | Lv50 | — | 仅 BEAR |
+| 65 | <a href="#q65">利润保留</a> | Lv50 | — | 仅 BEAR |
+| 66 | <a href="#q66">学无止境</a> | Lv50 | — | 仅 USEC |
+| 67 | <a href="#q67">安全保障</a> | Lv50 | — | 仅 BEAR |
+| 68 | <a href="#q68">有利可图的生意</a> | Lv50 | — | 仅 USEC |
+| 69 | <a href="#q69">站稳脚跟</a> | Lv50 | — | 仅 USEC |
 
 </details>
 
@@ -1616,9 +1616,11 @@ tags:
 
 <h3 id="q64" data-qid="67af4c1cc0e59d55e2010b97">人生之课<a class="headerlink" href="#q64" title="Permanent link">&para;</a></h3>
 
-**Skier** ｜ 需 **Lv50** ｜ 前置 **1** 个 ｜ 英文名 **A Life Lesson**
+**Skier** ｜ 需 **Lv50** ｜ 前置 **1** 个 ｜ 英文名 **A Life Lesson Bear**
 
 <a href="quest.md?id=67af4c1cc0e59d55e2010b97">💬 商人台词 →</a>
+
+`仅限 **BEAR**`
 
 **接取条件**
 
@@ -1643,9 +1645,11 @@ tags:
 
 <h3 id="q65" data-qid="67af4c1a6c3ebfd8e6034916">利润保留<a class="headerlink" href="#q65" title="Permanent link">&para;</a></h3>
 
-**Skier** ｜ 需 **Lv50** ｜ 前置 **1** 个 ｜ 英文名 **Profit Retention**
+**Skier** ｜ 需 **Lv50** ｜ 前置 **1** 个 ｜ 英文名 **Profit Retention Bear**
 
 <a href="quest.md?id=67af4c1a6c3ebfd8e6034916">💬 商人台词 →</a>
+
+`仅限 **BEAR**`
 
 **接取条件**
 
@@ -1670,9 +1674,11 @@ tags:
 
 <h3 id="q66" data-qid="67af4c17f4f1fb58a907f8f6">学无止境<a class="headerlink" href="#q66" title="Permanent link">&para;</a></h3>
 
-**Skier** ｜ 需 **Lv50** ｜ 前置 **1** 个 ｜ 英文名 **Never Too Late to Learn**
+**Skier** ｜ 需 **Lv50** ｜ 前置 **1** 个 ｜ 英文名 **Never Too Late to Learn Usec**
 
 <a href="quest.md?id=67af4c17f4f1fb58a907f8f6">💬 商人台词 →</a>
+
+`仅限 **USEC**`
 
 **接取条件**
 
@@ -1697,9 +1703,11 @@ tags:
 
 <h3 id="q67" data-qid="67af4c169d95ad16e004fd86">安全保障<a class="headerlink" href="#q67" title="Permanent link">&para;</a></h3>
 
-**Skier** ｜ 需 **Lv50** ｜ **无前置** ｜ 英文名 **Safety Guarantee**
+**Skier** ｜ 需 **Lv50** ｜ **无前置** ｜ 英文名 **Safety Guarantee Bear**
 
 <a href="quest.md?id=67af4c169d95ad16e004fd86">💬 商人台词 →</a>
+
+`仅限 **BEAR**`
 
 **接取条件**
 
@@ -1724,9 +1732,11 @@ tags:
 
 <h3 id="q68" data-qid="67af4c1405c58dc6f7056667">有利可图的生意<a class="headerlink" href="#q68" title="Permanent link">&para;</a></h3>
 
-**Skier** ｜ 需 **Lv50** ｜ **无前置** ｜ 英文名 **Profitable Venture**
+**Skier** ｜ 需 **Lv50** ｜ **无前置** ｜ 英文名 **Profitable Venture Usec**
 
 <a href="quest.md?id=67af4c1405c58dc6f7056667">💬 商人台词 →</a>
+
+`仅限 **USEC**`
 
 **接取条件**
 
@@ -1749,9 +1759,11 @@ tags:
 
 <h3 id="q69" data-qid="67af4c1991ee75c6d7060a16">站稳脚跟<a class="headerlink" href="#q69" title="Permanent link">&para;</a></h3>
 
-**Skier** ｜ 需 **Lv50** ｜ 前置 **1** 个 ｜ 英文名 **Get a Foothold**
+**Skier** ｜ 需 **Lv50** ｜ 前置 **1** 个 ｜ 英文名 **Get a Foothold Usec**
 
 <a href="quest.md?id=67af4c1991ee75c6d7060a16">💬 商人台词 →</a>
+
+`仅限 **USEC**`
 
 **接取条件**
 

@@ -7,7 +7,7 @@ tags:
 
 # Peacekeeper 的任务 (Quest Catalog)
 
-> 版本基线：2026 年 12 月 ｜ 1.3.5.1（第一赛季 KORD BREACH） ｜ 数据来源：tarkov.dev（二级）
+> 版本基线：2026 年 12 月 ｜ 1.4.0.0（第二赛季 UNTAR Control） ｜ 数据来源：tarkov.dev（二级）
 > 本页数值随版本调整，引用时请附加「以当前版本为准」。
 
 <a id="top"></a>
@@ -24,7 +24,7 @@ tags:
 | **🎯 这个人是谁** | 本页只写**他给什么任务**。他原来是谁、在卖什么、和谁有过节 → [人物与组织](../entries/characters.md)（商人 11 / Boss 15 / 剧情人物 18 / 组织 14）｜ [商人群像](../entries/trader-profiles.md)（逐个的立场、要价与彼此关系） |
 | **📖 剧情里的角色** | 十章剧情任务线里**没有他主导的章节**——他的任务全在常规线上。这不是漏写，章节与商人的分工见[剧情章节与主线任务](../entries/story-chapters.md) |
 | **💬 商人台词** | **每个任务都有** —— 点明细块里的「💬 商人台词 →」，看商人接取时说的话与任务完成对话，另外还能顺着**前置／后续任务**（可点击）走任务链 |
-| **数据口径** | 官方任务数据（二级），**持久 PvP**，2026-12-07 抓取；**不含坐标**，字段判读见[任务图鉴总览](index.md)；台词为**三级来源**（玩家维基），见[任务详情](quest.md) 的口径表 |
+| **数据口径** | 官方任务数据（二级），**持久 PvP**，2026-12-27 抓取；**不含坐标**，字段判读见[任务图鉴总览](index.md)；台词为**三级来源**（玩家维基），见[任务详情](quest.md) 的口径表 |
 
 ---
 
@@ -46,11 +46,11 @@ tags:
 | 8 | <a href="#q08">化学实验</a> | Lv0 | 海关 | **需自备物品** |
 | 9 | <a href="#q09">反抗</a> | Lv0 | 灯塔 | **必须战局内找到** · 仅 USEC |
 | 10 | <a href="#q10">和平原子</a> | Lv0 | 破冰船 | — |
-| 11 | <a href="#q11">彻夜难眠</a> | Lv0 | — | — |
+| 11 | <a href="#q11">彻夜难眠</a> | Lv0 | — | 仅 BEAR |
 | 12 | <a href="#q12">徒步旅行</a> | Lv0 | 森林 | — |
 | 13 | <a href="#q13">悬结已解</a> | Lv0 | — | 有失败条件 |
 | 14 | <a href="#q14">战利品</a> | Lv0 | — | — |
-| 15 | <a href="#q15">新路线，新机遇</a> | Lv0 | — | — |
+| 15 | <a href="#q15">新路线，新机遇</a> | Lv0 | — | 仅 BEAR |
 | 16 | <a href="#q16">无中生有 - 塔科夫街区</a> | Lv0 | 塔科夫街区 | **需自备物品** |
 | 17 | <a href="#q17">来自塔科夫的礼物</a> | Lv0 | 灯塔 | **需自备物品** |
 | 18 | <a href="#q18">此路不通</a> | Lv0 | 塔科夫街区 | 仅 USEC |
@@ -58,8 +58,8 @@ tags:
 | 20 | <a href="#q20">清洁工</a> | Lv0 | 储备站 | — |
 | 21 | <a href="#q21">燃料短缺</a> | Lv0 | — | **必须战局内找到** |
 | 22 | <a href="#q22">特殊装备</a> | Lv0 | — | **必须战局内找到** |
-| 23 | <a href="#q23">猎虎行动</a> | Lv0 | 海关 | **需自备物品** |
-| 24 | <a href="#q24">破铜烂铁</a> | Lv0 | 海岸线 | **需自备物品** |
+| 23 | <a href="#q23">猎虎行动</a> | Lv0 | 海关 | **需自备物品** · 仅 USEC |
+| 24 | <a href="#q24">破铜烂铁</a> | Lv0 | 海岸线 | **需自备物品** · 仅 BEAR |
 | 25 | <a href="#q25">神秘货物</a> | Lv0 | 海岸线 | 需钥匙 |
 | 26 | <a href="#q26">秘密消息</a> | Lv0 | 塔科夫街区 | — |
 | 27 | <a href="#q27">窃听风暴</a> | Lv0 | 破冰船 | **需自备物品** |
@@ -337,9 +337,11 @@ tags:
 
 <h3 id="q11" data-qid="5c0bd01e86f7747cdd799e56">彻夜难眠<a class="headerlink" href="#q11" title="Permanent link">&para;</a></h3>
 
-**Peacekeeper** ｜ 需 **Lv0** ｜ **无前置** ｜ 英文名 **Insomnia**
+**Peacekeeper** ｜ 需 **Lv0** ｜ **无前置** ｜ 英文名 **Insomnia Bear**
 
 <a href="quest.md?id=5c0bd01e86f7747cdd799e56">💬 商人台词 →</a>
+
+`仅限 **BEAR**`
 
 **接取条件**
 
@@ -428,9 +430,11 @@ tags:
 
 <h3 id="q15" data-qid="66aa58245ab22944110db6e9">新路线，新机遇<a class="headerlink" href="#q15" title="Permanent link">&para;</a></h3>
 
-**Peacekeeper** ｜ 需 **Lv0** ｜ **无前置** ｜ 英文名 **New Paths**
+**Peacekeeper** ｜ 需 **Lv0** ｜ **无前置** ｜ 英文名 **New Paths Bear**
 
 <a href="quest.md?id=66aa58245ab22944110db6e9">💬 商人台词 →</a>
+
+`仅限 **BEAR**`
 
 **接取条件**
 
@@ -613,11 +617,11 @@ tags:
 
 <h3 id="q23" data-qid="5a27b7a786f774579c3eb376">猎虎行动<a class="headerlink" href="#q23" title="Permanent link">&para;</a></h3>
 
-**Peacekeeper** ｜ 需 **Lv0** ｜ **无前置** ｜ 英文名 **Tigr Safari**
+**Peacekeeper** ｜ 需 **Lv0** ｜ **无前置** ｜ 英文名 **Tigr Safari Usec**
 
 <a href="quest.md?id=5a27b7a786f774579c3eb376">💬 商人台词 →</a>
 
-`地图：海关`
+`地图：海关` ｜ `仅限 **USEC**`
 
 **出发前必带**
 
@@ -638,11 +642,11 @@ tags:
 
 <h3 id="q24" data-qid="5a27b7d686f77460d847e6a6">破铜烂铁<a class="headerlink" href="#q24" title="Permanent link">&para;</a></h3>
 
-**Peacekeeper** ｜ 需 **Lv0** ｜ **无前置** ｜ 英文名 **Scrap Metal**
+**Peacekeeper** ｜ 需 **Lv0** ｜ **无前置** ｜ 英文名 **Scrap Metal Bear**
 
 <a href="quest.md?id=5a27b7d686f77460d847e6a6">💬 商人台词 →</a>
 
-`地图：海岸线`
+`地图：海岸线` ｜ `仅限 **BEAR**`
 
 **出发前必带**
 
@@ -1292,9 +1296,9 @@ tags:
 - **找物品** **3-(b-TG) 兴奋剂注射器** ｜ **必须战局内找到** —— 在战局中找到物品：3-(b-TG) 兴奋剂注射器
 - **交物品** **3-(b-TG) 兴奋剂注射器** ｜ **必须战局内找到** —— 上交注射器
 
-- **完成奖励**：经验 **65,000** ｜ **美元** ×2,750 ｜ **Ops-Core FAST MT 超级高切 头盔（城市褐） 护颚** ×1 ｜ **Ops-Core FAST MT 超级高切头盔（黑色） RAC** ×1
+- **完成奖励**：经验 **65,000** ｜ **美元** ×2,750 ｜ **Ops-Core FAST XP High Cut helmet (Urban Tan) 护颚** ×1 ｜ **Ops-Core FAST MT 超级高切头盔（黑色） RAC** ×1
   - 声望：**Peacekeeper** +1.5
-  - 解锁购买：**Ops-Core FAST MT 超级高切 头盔（城市褐）（Peacekeeper LL4）**／**Ops-Core FAST头盔多重打击防弹面罩（Peacekeeper LL4）**
+  - 解锁购买：**Ops-Core FAST XP High Cut helmet (Urban Tan)（Peacekeeper LL4）**／**Ops-Core FAST头盔多重打击防弹面罩（Peacekeeper LL4）**
 
 <h3 id="q51" data-qid="5a27bc6986f7741c7358402b">湿活 - 5<a class="headerlink" href="#q51" title="Permanent link">&para;</a></h3>
 

@@ -1,6 +1,6 @@
 {
  "fetched": "2026-10-06",
- "count": 172,
+ "count": 175,
  "rows": [
   {
    "name": "NL545 GP",
@@ -165,6 +165,17 @@
    "rv": 100,
    "rh": 277,
    "dist": 650,
+   "dur": 100
+  },
+  {
+   "name": "FAMAS G2",
+   "cal": "Caliber556x45NATO",
+   "modes": "单发 / 点射 / 全自动",
+   "rate": 1050,
+   "ergo": 48,
+   "rv": 103,
+   "rh": 285,
+   "dist": 500,
    "dur": 100
   },
   {
@@ -649,6 +660,28 @@
    "rv": 200,
    "rh": 505,
    "dist": 500,
+   "dur": 100
+  },
+  {
+   "name": "G3",
+   "cal": "Caliber762x51",
+   "modes": "单发 / 全自动",
+   "rate": 600,
+   "ergo": 39,
+   "rv": 199,
+   "rh": 295,
+   "dist": 900,
+   "dur": 100
+  },
+  {
+   "name": "HK 417A2",
+   "cal": "Caliber762x51",
+   "modes": "单发 / 全自动",
+   "rate": 600,
+   "ergo": 53,
+   "rv": 141,
+   "rh": 395,
+   "dist": 900,
    "dur": 100
   },
   {
@@ -1202,7 +1235,7 @@
    "dur": 100
   },
   {
-   "name": "P90 Scourge",
+   "name": "P90 灾厄",
    "cal": "Caliber57x28",
    "modes": "单发 / 全自动",
    "rate": 910,

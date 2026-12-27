@@ -185,6 +185,7 @@ nav:
               - 终点站: entries/terminal.md
               - 破冰船: entries/icebreaker.md
               - 迷宫: entries/labyrinth.md
+              - 尽头: entries/end-of-the-line.md
           - 转场与 BTR: entries/transit.md
       - 第三篇 · 装备与枪械:
           - 弹药与穿深等级: entries/ammo.md
@@ -343,7 +344,10 @@ nav:
               - 耳机与头部穿戴: catalog/gear-wear-1.md
               - 面罩与臂章: catalog/gear-wear-2.md
           - 背包与胸挂: catalog/carriers.md
-          - 储藏容器: catalog/containers.md
+          - 储藏容器:
+              - 总览: catalog/containers.md
+              - 便携式储藏箱与活动容器: catalog/containers-1.md
+              - 促销容器与竞技场容器: catalog/containers-2.md
           - 弹药与弹药箱:
               - 总览: catalog/ammo.md
               - 弹药箱: catalog/ammo-1.md

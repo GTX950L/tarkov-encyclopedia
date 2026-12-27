@@ -1,10 +1,10 @@
 {
- "fetched": "2026-10-21",
+ "fetched": "2026-12-27",
  "source": "json.tarkov.dev/regular（官方数据端点，二级）+ hideout_zh / items_zh（同一套译名）",
  "gameMode": "regular（持久 PvP）",
- "count": 26,
- "levelCount": 68,
- "itemCount": 317,
+ "count": 27,
+ "levelCount": 69,
+ "itemCount": 320,
  "bonusCount": 80,
  "stations": [
   {
@@ -312,6 +312,45 @@
        "name": "金属零件",
        "count": 5,
        "fir": false
+      }
+     ],
+     "bonuses": []
+    }
+   ]
+  },
+  {
+   "id": "5df8a81f8f77747fcf5f5702",
+   "en": "christmas-tree",
+   "name": "圣诞树",
+   "areaType": 21,
+   "levels": [
+    {
+     "level": 1,
+     "time": 0,
+     "desc": "用花环和圣诞树装饰你扎眼的藏身处。让您的家在这个困难时刻的塔科显得更舒适，更喜庆。",
+     "stations": [
+      {
+       "level": 1,
+       "name": "发电机",
+       "en": "generator"
+      }
+     ],
+     "skills": [],
+     "items": [
+      {
+       "name": "圣诞树装饰球（紫）",
+       "count": 1,
+       "fir": true
+      },
+      {
+       "name": "圣诞树装饰球（红）",
+       "count": 1,
+       "fir": true
+      },
+      {
+       "name": "圣诞树装饰球（银）",
+       "count": 1,
+       "fir": true
       }
      ],
      "bonuses": []

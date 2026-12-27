@@ -88,9 +88,6 @@ ASSERTIONS: dict[str, list[tuple[str, str, bool, str]]] = {
     "A7": [
         ("entries/night-vision.md", r"代际不是型号", True, "逐型号说明、不按系列批量归类"),
     ],
-    "A8": [
-        ("entries/bosses.md", r"尚未实装", True, "Povodyr 标记尚未实装"),
-    ],
     "A10": [
         ("entries/combat-medical.md", r"16 / 20 秒", True,
          "并列第一说：中文 Wiki 物品表的 CMS 16 秒 / Surv12 20 秒"),

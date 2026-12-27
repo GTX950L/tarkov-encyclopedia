@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-15",
+ "fetched": "2026-12-27",
  "source": "items_full.json（ItemPropertiesAmmo）＋ recipes.json",
  "note": "pen 为穿深；档位 N ⇒ 穿深 ≥ (N−1)×10（与 entries/ammo.md 同口径）。",
  "ammo": {
@@ -24,7 +24,7 @@
      {
       "t": "Peacekeeper",
       "lv": 3,
-      "p": 338,
+      "p": 355,
       "task": false
      }
     ],
@@ -384,16 +384,10 @@
    "ftf": 0.01,
    "recoilMod": 0.03,
    "accMod": -0.02,
-   "tier": "barter",
+   "tier": "craft",
    "supply": {
     "buy": [],
-    "barter": [
-     {
-      "t": "Ref（竞技场裁判）",
-      "lv": 2,
-      "task": false
-     }
-    ],
+    "barter": [],
     "craft": [
      {
       "st": "工作台",
@@ -1263,7 +1257,7 @@
      {
       "t": "Peacekeeper",
       "lv": 1,
-      "p": 105,
+      "p": 110,
       "task": false
      }
     ],
@@ -1354,7 +1348,7 @@
      {
       "t": "Peacekeeper",
       "lv": 4,
-      "p": 2942,
+      "p": 3100,
       "task": true
      }
     ],
@@ -1596,7 +1590,7 @@
      {
       "t": "Peacekeeper",
       "lv": 1,
-      "p": 206,
+      "p": 217,
       "task": false
      }
     ],
@@ -1625,7 +1619,7 @@
      {
       "t": "Peacekeeper",
       "lv": 4,
-      "p": 1038,
+      "p": 1093,
       "task": false
      }
     ],
@@ -1676,7 +1670,7 @@
      {
       "t": "Peacekeeper",
       "lv": 1,
-      "p": 169,
+      "p": 178,
       "task": false
      }
     ],
@@ -1705,7 +1699,7 @@
      {
       "t": "Peacekeeper",
       "lv": 2,
-      "p": 159,
+      "p": 167,
       "task": false
      }
     ],
@@ -2185,13 +2179,7 @@
       "task": false
      }
     ],
-    "barter": [
-     {
-      "t": "Skier",
-      "lv": 2,
-      "task": true
-     }
-    ],
+    "barter": [],
     "craft": []
    }
   },
@@ -2216,7 +2204,7 @@
      {
       "t": "Peacekeeper",
       "lv": 2,
-      "p": 243,
+      "p": 258,
       "task": false
      }
     ],
@@ -2266,18 +2254,12 @@
     "buy": [
      {
       "t": "Prapor",
-      "lv": 4,
+      "lv": 3,
       "p": 599,
       "task": false
      }
     ],
-    "barter": [
-     {
-      "t": "Prapor",
-      "lv": 3,
-      "task": false
-     }
-    ],
+    "barter": [],
     "craft": []
    }
   },
@@ -2353,7 +2335,7 @@
      {
       "t": "Peacekeeper",
       "lv": 3,
-      "p": 723,
+      "p": 762,
       "task": false
      }
     ],
@@ -2471,9 +2453,9 @@
    "full": "5.7x28毫米 SS190",
    "cal": "Caliber57x28",
    "calZh": "5.7x28",
-   "dmg": 49,
-   "pen": 37,
-   "armor": 43,
+   "dmg": 47,
+   "pen": 42,
+   "armor": 45,
    "speed": 715,
    "frag": 0.2,
    "misfire": 0.175,
@@ -2486,7 +2468,7 @@
      {
       "t": "Peacekeeper",
       "lv": 4,
-      "p": 1120,
+      "p": 966,
       "task": false
      }
     ],
@@ -2511,8 +2493,8 @@
    "full": "5.7x28毫米 L191",
    "cal": "Caliber57x28",
    "calZh": "5.7x28",
-   "dmg": 53,
-   "pen": 33,
+   "dmg": 51,
+   "pen": 38,
    "armor": 41,
    "speed": 715,
    "frag": 0.2,
@@ -2526,7 +2508,7 @@
      {
       "t": "Peacekeeper",
       "lv": 3,
-      "p": 581,
+      "p": 679,
       "task": false
      }
     ],
@@ -2545,9 +2527,9 @@
    "full": "5.7x28毫米 SB193",
    "cal": "Caliber57x28",
    "calZh": "5.7x28",
-   "dmg": 59,
-   "pen": 27,
-   "armor": 37,
+   "dmg": 52,
+   "pen": 24,
+   "armor": 30,
    "speed": 299,
    "frag": 0.35,
    "misfire": 0.14,
@@ -2560,7 +2542,7 @@
      {
       "t": "Peacekeeper",
       "lv": 2,
-      "p": 507,
+      "p": 333,
       "task": false
      }
     ],
@@ -2589,7 +2571,7 @@
      {
       "t": "Peacekeeper",
       "lv": 1,
-      "p": 150,
+      "p": 158,
       "task": false
      }
     ],
@@ -2603,11 +2585,11 @@
    "full": "5.7x28毫米 SS197SR",
    "cal": "Caliber57x28",
    "calZh": "5.7x28",
-   "dmg": 62,
-   "pen": 25,
+   "dmg": 64,
+   "pen": 20,
    "armor": 22,
    "speed": 594,
-   "frag": 0.5,
+   "frag": 0.6,
    "misfire": 0.175,
    "ftf": 0.02,
    "recoilMod": 0,
@@ -2618,7 +2600,7 @@
      {
       "t": "Peacekeeper",
       "lv": 2,
-      "p": 281,
+      "p": 296,
       "task": false
      }
     ],
@@ -2667,22 +2649,22 @@
    "full": "5.7x28毫米 R37.X",
    "cal": "Caliber57x28",
    "calZh": "5.7x28",
-   "dmg": 81,
-   "pen": 11,
-   "armor": 9,
+   "dmg": 78,
+   "pen": 14,
+   "armor": 12,
    "speed": 724,
-   "frag": 0.7,
+   "frag": 0.5,
    "misfire": 0.175,
-   "ftf": 0.01,
+   "ftf": 0.087,
    "recoilMod": 0,
-   "accMod": -0.05,
+   "accMod": 0,
    "tier": "buy",
    "supply": {
     "buy": [
      {
       "t": "Mechanic",
       "lv": 2,
-      "p": 275,
+      "p": 267,
       "task": false
      }
     ],
@@ -3481,7 +3463,7 @@
      {
       "t": "Peacekeeper",
       "lv": 1,
-      "p": 176,
+      "p": 186,
       "task": false
      }
     ],
@@ -3725,7 +3707,7 @@
      {
       "t": "Peacekeeper",
       "lv": 3,
-      "p": 52502,
+      "p": 55316,
       "task": true
      }
     ],
@@ -3776,7 +3758,7 @@
      {
       "t": "Peacekeeper",
       "lv": 4,
-      "p": 1633,
+      "p": 1720,
       "task": false
      }
     ],
@@ -3816,7 +3798,7 @@
      {
       "t": "Peacekeeper",
       "lv": 1,
-      "p": 100,
+      "p": 105,
       "task": false
      }
     ],
@@ -3831,8 +3813,8 @@
    "cal": "Caliber9x19PARA",
    "calZh": "9x19",
    "dmg": 44,
-   "pen": 39,
-   "armor": 55,
+   "pen": 41,
+   "armor": 67,
    "speed": 560,
    "frag": 0.05,
    "misfire": 0.21,
@@ -3845,7 +3827,7 @@
      {
       "t": "Prapor",
       "lv": 4,
-      "p": 1725,
+      "p": 1024,
       "task": false
      }
     ],
@@ -3874,7 +3856,7 @@
      {
       "t": "Peacekeeper",
       "lv": 4,
-      "p": 563,
+      "p": 592,
       "task": false
      }
     ],
@@ -3903,7 +3885,7 @@
      {
       "t": "Peacekeeper",
       "lv": 2,
-      "p": 281,
+      "p": 296,
       "task": false
      }
     ],
@@ -4524,13 +4506,13 @@
     "buy": [],
     "barter": [
      {
-      "t": "Ref（竞技场裁判）",
-      "lv": 1,
+      "t": "Jaeger",
+      "lv": 2,
       "task": false
      },
      {
-      "t": "Jaeger",
-      "lv": 2,
+      "t": "Ref（竞技场裁判）",
+      "lv": 1,
       "task": false
      }
     ],
@@ -4780,7 +4762,7 @@
      {
       "t": "Peacekeeper",
       "lv": 1,
-      "p": 225,
+      "p": 237,
       "task": false
      }
     ],
@@ -4809,7 +4791,7 @@
      {
       "t": "Peacekeeper",
       "lv": 4,
-      "p": 2168,
+      "p": 2283,
       "task": false
      }
     ],
@@ -4970,7 +4952,7 @@
      {
       "t": "Peacekeeper",
       "lv": 4,
-      "p": 3581,
+      "p": 3774,
       "task": true
      }
     ],
@@ -4999,7 +4981,7 @@
      {
       "t": "Peacekeeper",
       "lv": 3,
-      "p": 992,
+      "p": 1045,
       "task": false
      }
     ],
@@ -5485,7 +5467,7 @@
      {
       "t": "Peacekeeper",
       "lv": 4,
-      "p": 3563,
+      "p": 3754,
       "task": false
      }
     ],
@@ -5514,7 +5496,7 @@
      {
       "t": "Peacekeeper",
       "lv": 4,
-      "p": 3938,
+      "p": 4149,
       "task": false
      }
     ],
@@ -5543,7 +5525,7 @@
      {
       "t": "Peacekeeper",
       "lv": 4,
-      "p": 5063,
+      "p": 5334,
       "task": false
      }
     ],
@@ -5854,6 +5836,41 @@
    "supply": {
     "buy": [],
     "barter": [],
+    "craft": []
+   }
+  },
+  "6b1fb529d53f2e7531055d06": {
+   "id": "6b1fb529d53f2e7531055d06",
+   "name": "SS201",
+   "full": "5.7x28mm SS201",
+   "cal": "Caliber57x28",
+   "calZh": "5.7x28",
+   "dmg": 55,
+   "pen": 30,
+   "armor": 35,
+   "speed": 650,
+   "frag": 0.2,
+   "misfire": 0.175,
+   "ftf": 0.02,
+   "recoilMod": 0,
+   "accMod": 0,
+   "tier": "buy",
+   "supply": {
+    "buy": [
+     {
+      "t": "Peacekeeper",
+      "lv": 2,
+      "p": 381,
+      "task": false
+     }
+    ],
+    "barter": [
+     {
+      "t": "Peacekeeper",
+      "lv": 1,
+      "task": false
+     }
+    ],
     "craft": []
    }
   }

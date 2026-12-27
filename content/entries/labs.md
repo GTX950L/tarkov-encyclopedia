@@ -10,7 +10,7 @@ tags:
 
 <div class="tk-ver" data-search-exclude markdown>
 
-> 版本基线：2026 年 12 月 ｜ 1.3.5.1（第一赛季 KORD BREACH）｜ 数据来源：官方补丁说明（一级）、英文 EFT Wiki 与 tarkov.dev（二级）  
+> 版本基线：2026 年 12 月 ｜ 1.4.0.0（第二赛季 UNTAR Control）｜ 数据来源：官方补丁说明（一级）、英文 EFT Wiki 与 tarkov.dev（二级）  
 > 本页数值随版本调整，引用时请附加「以当前版本为准」。
 > ⚠️ 本页含未决项：**B9** —— 见[引用说明第三节](../docs/citation.md)
 
@@ -252,7 +252,7 @@ Raiders 会**拉枪线、会包抄、会补枪**——他们的战术素养接�
 
 ## 📚 所有条目
 
-📖 [查看全部 98 个条目](index.md)
+📖 [查看全部 99 个条目](index.md)
 
 ⬆️ **[回到顶部](#top)**
 
