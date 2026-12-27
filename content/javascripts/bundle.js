@@ -950,14 +950,16 @@ function siteRoot() {
        实测 1280 宽只能容 7 个下拉，第 8 个起被 CSS 裁掉、连悬停都点不到
        （2026-10-22 用无头浏览器在 1280 / 1440 两档截图核对）。
        放不下的三篇（战局 6 页 / 赛季 10 页 / 世界 2 页）仍在左侧抽屉里，
-       「进抽屉的路径一条不减」这条边界不破。 */
+       「进抽屉的路径一条不减」这条边界不破。
+       2026-12-27：工具提到第一组（一站式入口），参考移出页头（仍在侧栏）；
+       宽度 1439–1679px 时 CSS 只留前六组，工具组不会因此被藏掉。 */
+    { nav: "用 · 工具箱", label: "工具" },
     { nav: "第十篇 · 任务图鉴", label: "任务", index: "总览" },
     { nav: "第九篇 · 物品图鉴", label: "物品", index: "总览与检索" },
     { nav: "第二篇 · 地图", label: "地图" },
     { nav: "第三篇 · 装备与枪械", label: "装备" },
     { nav: "第四篇 · 经济与成长", label: "成长" },
-    { nav: "第五篇 · 进阶战斗机制", label: "战斗" },
-    { nav: "第十一篇 · 参考", label: "参考" }
+    { nav: "第五篇 · 进阶战斗机制", label: "战斗" }
   ];
 
   /* 导航树里某一级的标题与链接。
@@ -1302,6 +1304,118 @@ function siteRoot() {
     document.addEventListener("DOMContentLoaded", mount);
   } else {
     mount();
+  }
+})();
+
+/* ==== 源文件：ui-enhance.js ==== */
+/* ==========================================================================
+   界面增强（v1.162.0）：首页搜索入口、全局「/」快捷键、阅读进度条
+   --------------------------------------------------------------------------
+   三件事都只依赖站内已有的 DOM / 主题搜索按钮，不改主题结构与数据：
+
+     1. `[data-tk-search]`（首页 Hero 的搜索框）→ 触发页头搜索按钮；
+        Material 的搜索面板由主题脚本接管，这里只负责「点一下按钮」。
+     2. 全局 `/` 快捷键 → 同上；正在输入框 / 可编辑区域里时不拦截，
+        避免读者在搜索框或进度输入里打斜杠时被抢走。
+     3. 阅读进度条（`.tk-readbar`）→ 吸附在视口顶部 2px；内容不足一屏时
+        隐藏，首页与短页不显示。用 rAF 节流，滚动时只写 transform。
+
+   三条约束：
+     · 只在 `document$` 导航后重置进度，不重建监听器（一次性委托）；
+     · 不读 localStorage、不发请求 —— 只是视觉与入口；
+     · 尊重 `prefers-reduced-motion`：进度条不做过渡，只更新宽度。
+   ========================================================================== */
+
+(function () {
+  "use strict";
+
+  var bar = null;
+  var barFill = null;
+  var ticking = false;
+  var listening = false;
+
+  function searchButton() {
+    return document.querySelector(".md-search__button");
+  }
+
+  function openSearch() {
+    var btn = searchButton();
+    if (!btn) return;
+    btn.click();
+  }
+
+  function isEditable(el) {
+    if (!el) return false;
+    var tag = el.tagName;
+    return tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT" || el.isContentEditable;
+  }
+
+  function onKeydown(e) {
+    if (e.key !== "/" || e.ctrlKey || e.metaKey || e.altKey) return;
+    if (isEditable(e.target)) return;
+    var btn = searchButton();
+    if (!btn) return;
+    e.preventDefault();
+    btn.click();
+  }
+
+  function onClick(e) {
+    var trigger = e.target && e.target.closest ? e.target.closest("[data-tk-search]") : null;
+    if (!trigger) return;
+    e.preventDefault();
+    openSearch();
+  }
+
+  function ensureBar() {
+    if (bar && document.body.contains(bar)) return;
+    bar = document.createElement("div");
+    bar.className = "tk-readbar";
+    bar.setAttribute("aria-hidden", "true");
+    barFill = document.createElement("span");
+    bar.appendChild(barFill);
+    document.body.appendChild(bar);
+  }
+
+  function updateProgress() {
+    ticking = false;
+    if (!bar) return;
+    var doc = document.documentElement;
+    var max = doc.scrollHeight - window.innerHeight;
+    if (max < 240) {
+      bar.classList.remove("is-on");
+      return;
+    }
+    var y = window.scrollY || doc.scrollTop || 0;
+    var ratio = Math.max(0, Math.min(1, y / max));
+    barFill.style.transform = "scaleX(" + ratio.toFixed(4) + ")";
+    if (ratio > 0.004 && ratio < 0.996) bar.classList.add("is-on");
+    else bar.classList.remove("is-on");
+  }
+
+  function requestProgress() {
+    if (ticking) return;
+    ticking = true;
+    window.requestAnimationFrame(updateProgress);
+  }
+
+  function init() {
+    ensureBar();
+    updateProgress();
+    if (!listening) {
+      listening = true;
+      document.addEventListener("keydown", onKeydown);
+      document.addEventListener("click", onClick);
+      window.addEventListener("scroll", requestProgress, { passive: true });
+      window.addEventListener("resize", requestProgress, { passive: true });
+    }
+  }
+
+  if (window.document$ && typeof window.document$.subscribe === "function") {
+    window.document$.subscribe(init);
+  } else if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init);
+  } else {
+    init();
   }
 })();
 
@@ -7162,9 +7276,12 @@ function siteRoot() {
      为了一个装饰性标记去走那道流程不划算。工具箱的语义由页头那个 🧰 承担，
      行内只留「粗体名称 + 灰色说明」，反而更好扫。 */
   var TOOLS = [
+    { slug: "tools/", name: "工具箱总览", desc: "全部工具按场景一站直达" },
+    { slug: "ops/", name: "作战台", desc: "选图 → 剩余任务 → 勾目标 → 定位" },
     { slug: "quests/progress/", name: "我的进度", desc: "任务 · 剧情 · 物品 · 藏身处，任务按前置反推" },
     { slug: "quests/", name: "任务图鉴", desc: "逐条要求与奖励，可按条件筛选" },
     { slug: "maps/", name: "交互地图", desc: "矢量底图 + 任务目标区域，可读「我的进度」筛只看未完成" },
+    { slug: "quests/item-lookup/", name: "物品反查", desc: "一次判一批：手上这个要不要留" },
     { slug: "entries/season-modifiers/", name: "赛季特质模拟器", desc: "点选构筑，互斥与点数当场校验" },
     { slug: "catalog/", name: "物品图鉴", desc: "全站物品检索、属性与商人价" },
     { slug: "docs/recipes/", name: "配方速查", desc: "制作与交换配方查询" },

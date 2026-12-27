@@ -69,6 +69,7 @@ ORDER: list[str] = [
     "search-ready.js",
     "breadcrumb.js",
     "nav-top.js",
+    "ui-enhance.js",
     "progress-manifest.js",
     "progress.js",
     "quest-needs.js",

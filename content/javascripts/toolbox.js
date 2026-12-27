@@ -59,9 +59,12 @@
      为了一个装饰性标记去走那道流程不划算。工具箱的语义由页头那个 🧰 承担，
      行内只留「粗体名称 + 灰色说明」，反而更好扫。 */
   var TOOLS = [
+    { slug: "tools/", name: "工具箱总览", desc: "全部工具按场景一站直达" },
+    { slug: "ops/", name: "作战台", desc: "选图 → 剩余任务 → 勾目标 → 定位" },
     { slug: "quests/progress/", name: "我的进度", desc: "任务 · 剧情 · 物品 · 藏身处，任务按前置反推" },
     { slug: "quests/", name: "任务图鉴", desc: "逐条要求与奖励，可按条件筛选" },
     { slug: "maps/", name: "交互地图", desc: "矢量底图 + 任务目标区域，可读「我的进度」筛只看未完成" },
+    { slug: "quests/item-lookup/", name: "物品反查", desc: "一次判一批：手上这个要不要留" },
     { slug: "entries/season-modifiers/", name: "赛季特质模拟器", desc: "点选构筑，互斥与点数当场校验" },
     { slug: "catalog/", name: "物品图鉴", desc: "全站物品检索、属性与商人价" },
     { slug: "docs/recipes/", name: "配方速查", desc: "制作与交换配方查询" },
