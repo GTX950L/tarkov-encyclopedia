@@ -60,6 +60,12 @@ MAP_KEY_BY_CN: dict[str, str] = {
     "实验室 (Dark)": "the-lab",
 }
 
+# 已知但站内尚无交互底图的地图别名（2026-12-27）：
+# 1.4.0.0 新地图 End of the Line（尽头）在上游 maps.json 里还没有 SVG / 瓦片，
+# 交互地图栏目（13 张）暂不收录；任务目标里的这个别名是真实存在的，
+# 不能硬塞进某个已有地图 key，故显式登记为「已知未覆盖」而不是当它不存在。
+KNOWN_UNMAPPED_MAP_CN: set[str] = {"End of the Line"}
+
 # 上游地图 id → 本站 maps.json 的 key。
 # 多版本图（工厂日/夜、中心区三个版本）**归到同一把 key** ——
 # 点位落在同一个底图坐标系里，分开反而会让读者找不到。

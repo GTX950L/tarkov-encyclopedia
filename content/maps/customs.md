@@ -7,7 +7,7 @@ tags:
 ---
 # 海关 · 交互地图
 
-> 版本基线：2026 年 12 月 ｜ 1.3.5.1（第一赛季 KORD BREACH） ｜ 底图来源：社区开源项目 the-hideout/tarkov-dev-svg-maps（作者 Shebuka，[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh)，与本站正文同许可）
+> 版本基线：2026 年 12 月 ｜ 1.4.0.0（第二赛季 UNTAR Control） ｜ 底图来源：社区开源项目 the-hideout/tarkov-dev-svg-maps（作者 Shebuka，[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh)，与本站正文同许可）
 
 <a id="top"></a>
 
@@ -162,7 +162,7 @@ tags:
 
 ## 📚 所有条目
 
-📖 [查看全部 98 个条目](../entries/index.md)
+📖 [查看全部 99 个条目](../entries/index.md)
 
 ⬆️ **[回到顶部](#top)**
 

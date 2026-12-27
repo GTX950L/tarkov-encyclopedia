@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""生成「物品图鉴」栏目：86 个叶子分类按大类归并成页 + 静态全量表格 + 站内检索。
+"""生成「物品图鉴」栏目：107 个叶子分类按大类归并成页 + 静态全量表格 + 站内检索。
 
 数据源
 ------
@@ -8,7 +8,7 @@
 
 为什么分类轴用 ``itemCategories`` 而不是 ``handbookCategories``
 ---------------------------------------------------------------
-``handbookCategories`` 有 88 个分类，但**中文名一个都没有**（实测 0/88）——
+``handbookCategories`` 有 88 个分类，但**中文名一个都没有**（实测 0/173）——
 数据端点没给译文。``itemCategories`` 有 112 个、**112/112 全部有中文译名**，
 且带完整父子层级。所以本站以 ``itemCategories`` 为准。
 其中 34 个分类客户端本身就没汉化（译名就是英文原文），由 ``ZH_FIX`` 补站内译名。
@@ -128,7 +128,7 @@ def _max_updated(payload) -> str:
 #    **对的** —— 它的数据是 2026-09-30 抓的，那时基线确实是 1.1.5.1。
 #    换句话说：**基线跟着抓取日走，不跟着「站点当前最新版」走**。本栏目抓取日是
 #    2026-10-08，晚于 1.2.0.0 的发布日，所以写 1.2.0.0。
-from _baseline import baseline_ver, read_baseline  # noqa: E402
+from _baseline import baseline_label, baseline_ver, read_baseline  # noqa: E402
 
 BASE_MONTH = read_baseline()[0]
 # 图鉴数据的**抓取日**对应的客户端版本，**不是**站点当前基线。
@@ -207,6 +207,7 @@ PAGES = [
         "特殊物品/维修套件", "特殊物品/邪教徒护符", "特殊物品/录音机",
         "特殊物品/多功能工具", "特殊物品/指南针", "特殊物品/便携测距仪",
         "特殊物品/无线电发报器", "特殊物品/「听而不闻者」标记", "特殊物品/种植工具包",
+        "特殊物品/G P S",
     ]),
     ("misc", "零散物品", ["刀", "可堆叠物品/钱"]),
 ]
@@ -219,6 +220,16 @@ PAGES = [
 # 所以规则是「先看名称关键词，再退回 propertiesType」，且**按顺序首次命中即返回**。
 # 关键词按「越长越具体」排列，避免「瞄具」抢走「夜视瞄具」。
 CROSS_RULES = {
+    # 2026-12 二次细分：胸挂拆成「插板胸挂 / 胸挂」两叶；「Chest Rig」是胸挂类而非插板类
+    "chest-rig": [
+        (("plate carrier", "plate", "插板"), "插板胸挂"),
+        (("chest rig", "胸挂", "胸甲"), "胸挂"),
+    ],
+    # 2026-12 新增：第二赛季通行证文件公文包上游只挂了父类 Random Loot Container，
+    # 与第一赛季的同类物品一致归「活动容器」
+    "random-loot-container": [
+        (("公文包", "briefcase"), "活动容器"),
+    ],
     "armored-equipment": [
         # 2026-12：上游把「面罩 / 头部穿戴 / 耳机 / 护甲插板」各拆成了子类，
         # 这里返回的必须是可以精确命中的**叶子显示名**。
@@ -236,6 +247,8 @@ CROSS_RULES = {
         (("护甲", "背心", "软甲"), "护甲"),
     ],
     "special-item": [
+        (("untar radio", "无线电发报", "radio"), "无线电发报器"),  # 1.4.0.0 UNTAR 对讲机
+        (("gps", "g p s", "navigator", "定位"), "G P S"),          # 1.4.0.0 便携 GPS
         (("炸药", "炸药包"), "维修套件"),   # SZ-1 炸药是任务用爆炸物，走「特殊物品」而非弹药
         (("维修", "修理", "修复", "工具包"), "维修套件"),
         (("多功",), "多功能工具"),
@@ -1188,7 +1201,7 @@ def hub_markdown(page, leaves, total_items) -> str:
     out.append("")
     # ⚠️ 这一对页眉行是 check_entries 认「图鉴页」的判据（规范见 citation.md）。
     #    总览页少写了它，第一次跑就被判「页眉缺失」—— 别省。
-    out.append(f"> 版本基线：{BASE_MONTH} ｜ {BASE_VER}（第一赛季 KORD BREACH）｜ 数据来源：tarkov.dev（二级）")
+    out.append(f"> 版本基线：{BASE_MONTH} ｜ {baseline_label()}｜ 数据来源：tarkov.dev（二级）")
     out.append("> 本页为**生成页**，数值随版本调整，引用时请附「以游戏内为准」。")
     out.append("")
     out.append('<a id="top"></a>')
@@ -1401,7 +1414,7 @@ def page_markdown(page, leaves, buckets, total_items, kl_stat=None) -> str:
     out.append("")
     out.append(f"# {page['title']}（Item Catalog）")
     out.append("")
-    out.append(f"> 版本基线：{BASE_MONTH} ｜ {BASE_VER}（第一赛季 KORD BREACH）｜ 数据来源：tarkov.dev（二级）")
+    out.append(f"> 版本基线：{BASE_MONTH} ｜ {baseline_label()}｜ 数据来源：tarkov.dev（二级）")
     out.append("> 本页为**生成页**，数值随版本调整，引用时请附「以游戏内为准」。")
     out.append("")
     out.append('<a id="top"></a>')
@@ -1597,7 +1610,7 @@ def index_markdown(plan, total_items, leaves_zh, presets_count) -> str:
     out.append("")
     out.append("# 物品图鉴（Item Catalog）")
     out.append("")
-    out.append(f"> 版本基线：{BASE_MONTH} ｜ {BASE_VER}（第一赛季 KORD BREACH）｜ 数据来源：tarkov.dev（二级）")
+    out.append(f"> 版本基线：{BASE_MONTH} ｜ {baseline_label()}｜ 数据来源：tarkov.dev（二级）")
     out.append("> 全站物品的分类检索入口。数值随版本调整，引用时请附「以游戏内为准」。")
     out.append("")
     out.append('<a id="top"></a>')
@@ -1860,7 +1873,7 @@ def item_page_markdown(total_items, with_desc) -> str:
     out.append("")
     out.append("# 物品详情（Item Detail）")
     out.append("")
-    out.append(f"> 版本基线：{BASE_MONTH} ｜ {BASE_VER}（第一赛季 KORD BREACH）"
+    out.append(f"> 版本基线：{BASE_MONTH} ｜ {baseline_label()}"
                "｜ 数据来源：tarkov.dev（二级）")
     out.append("> 单件物品的完整页面。数值随版本调整，引用时请附「以游戏内为准」。")
     out.append("")

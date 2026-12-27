@@ -43,7 +43,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from gen_maps import project  # noqa: E402  全站唯一坐标换算，被检对象本身
-from _map_links import MAP_ID_TO_KEY, map_key_of_cn  # noqa: E402
+from _map_links import KNOWN_UNMAPPED_MAP_CN, MAP_ID_TO_KEY, map_key_of_cn  # noqa: E402
 
 TOL = 0.11  # 入库 round(...,1) 的容差
 SCALE_TOL = 0.03   # 定位 ↔ 测距自洽容差
@@ -318,7 +318,7 @@ def main() -> int:
     for t in (qj.get("tasks") or []):
         for o in t.get("objectives") or []:
             for cn in (o.get("maps") or []):
-                if not map_key_of_cn(cn):
+                if not map_key_of_cn(cn) and cn not in KNOWN_UNMAPPED_MAP_CN:
                     alias.add(cn)
     for cn in sorted(alias):
         problems.append(f"未登记的地图别名「{cn}」—— 归到 _map_links.MAP_KEY_BY_CN，否则漏算")

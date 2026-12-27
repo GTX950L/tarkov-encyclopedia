@@ -9,7 +9,7 @@ tags:
 
 <div class="tk-ver" data-search-exclude markdown>
 
-> 版本基线：2026 年 12 月 ｜ 1.3.5.1（第一赛季 KORD BREACH）｜ 数据来源：官方补丁说明（一级）、英文 EFT Wiki 与 tarkov.dev（二级）  
+> 版本基线：2026 年 12 月 ｜ 1.4.0.0（第二赛季 UNTAR Control）｜ 数据来源：官方补丁说明（一级）、英文 EFT Wiki 与 tarkov.dev（二级）  
 > 本页数值随版本调整，引用时请附加「以当前版本为准」。
 
 </div>
@@ -26,8 +26,8 @@ tags:
 |------|------|
 | **类型** | 长期目标系统 |
 | **引入版本** | **0.14**（与护甲重构同期上线） |
-| **总量级** | **134 个**（含 **26 个隐藏成就**）—— 逐个列见下方[成就全表](#ach-table) |
-| **稀有度分层** | **四档**：普通 29 / 稀有 24 / 传说 67 / 活动 14 |
+| **总量级** | **162 个**（含 **25 个隐藏成就**）—— 逐个列见下方[成就全表](#ach-table) |
+| **稀有度分层** | **四档**：普通 28 / 稀有 28 / 传说 69 / 活动 37 |
 | **战利品形态** | 部分成就有实物奖励，以藏身处装饰与外观为主 |
 | **跨档规则** | 成就本身跨角色重置保留；**进行中的进度不保留** |
 | **是否影响战力** | 不影响。没有属性加成、没有解锁装备 |
@@ -101,7 +101,7 @@ tags:
 
 ## 📊 成就全表
 
-> **口径**：共 **134** 个成就 ｜ 来源：`json.tarkov.dev`（**二级**）的成就清单 ＋ 中文译名字典 ｜ 与站内基线同步
+> **口径**：共 **162** 个成就 ｜ 来源：`json.tarkov.dev`（**二级**）的成就清单 ＋ 中文译名字典 ｜ 与站内基线同步
 >
 > **不收录完成率**：那是随玩家行为实时变动的数，收录即过期。**也不给奖励**：奖励按版本调整，且以游戏内为准。
 
@@ -109,18 +109,20 @@ tags:
 
 | 稀有度 | 个数 | ｜ | 阵营 | 个数 |
 |--------|------|----|------|------|
-| 普通 | 29 | ｜ | PMC | 67 |
-| 稀有 | 24 | ｜ | 不限 | 66 |
-| 传说 | 67 | ｜ | Scav | 1 |
-| 活动 | 14 | ｜ | — | — |
+| 普通 | 28 | ｜ | PMC | 94 |
+| 稀有 | 28 | ｜ | 不限 | 67 |
+| 传说 | 69 | ｜ | Scav | 1 |
+| 活动 | 37 | ｜ | — | — |
 
-> **可见性**：其中 **26** 个是**隐藏成就** —— 在游戏里解锁前列表不可见。下表把它们一并列出（这正是社区清单的价值所在），并在末列标注。
+> **可见性**：其中 **25** 个是**隐藏成就** —— 在游戏里解锁前列表不可见。下表把它们一并列出（这正是社区清单的价值所在），并在末列标注。
 
-### 普通（29 个）
+### 普通（28 个）
 
 | 成就 | 如何获取 | 阵营 | 可见性 |
 |------|----------|------|--------|
+| On the Edge | Survive and extract from any location with each of the listed negative effects either separately or combined as a PMC | PMC | 可见 |
 | PMC挚友 | 作为PMC，从立交桥的Scav合作撤离点撤离 | PMC | 可见 |
+| You Think Darkness is Your Ally? | Neutralize Povodyr for the first time as a PMC | PMC | 可见 |
 | “熊”心壮志 | 击杀50个BEAR PMC干员 | PMC | 可见 |
 | 三人成虎！ | 作为PMC，第一次在同一个战局中击杀Knight、Birdeye和Big Pipe | PMC | 可见 |
 | 初露锋芒 | 第一次以幸存（非匆匆逃离）状态成功撤离 | PMC | **隐藏** |
@@ -134,27 +136,28 @@ tags:
 | 旅行家 | 作为PMC，从塔科夫的每个地区撤离 | PMC | 可见 |
 | 无声锯木厂 | 作为PMC，第一次击杀Shturman | PMC | 可见 |
 | 时尚领主 | 作为PMC，第一次击杀Killa | PMC | 可见 |
-| 是不是忘了点啥？ | 不携带任何武器进入战局 | PMC | **隐藏** |
 | 欢迎来到塔科夫！ | 第一次在塔科夫阵亡 | PMC | **隐藏** |
 | 正义执行 | 作为PMC，第一次击杀Kollontay | PMC | 可见 |
 | 滑稽守墓人 | 作为PMC，第一次击杀Kaban | PMC | 可见 |
 | 现在谁是大哥？ | 作为PMC，第一次击杀Tagilla | PMC | 可见 |
 | 瓮中捉鳖 | 作为PMC，第一次击杀Glukhar | PMC | 可见 |
-| 生存大师 | 作为PMC，在受到所有种类负面效果（一次性或多次累计）的情况下，从任意地点撤离 | PMC | 可见 |
 | 疾速追杀 | 作为PMC，在同一战局内使用手枪爆头击杀4个PMC干员 | PMC | **隐藏** |
 | 自食其“刃” | 作为PMC，使用邪教徒的刀在夜间击杀邪教徒 | PMC | **隐藏** |
 | 花盆剑圣 | 作为PMC，使用近战武器击杀30个PMC干员 | PMC | 可见 |
-| 花粉季节 | 选择“过敏体质”修正效果后，在单场战局中承受所有过敏效应带来的负面效果 | PMC | 可见 |
 | 蒙眼守望者 | 作为PMC，第一次击杀Zryachiy | PMC | **隐藏** |
 | 谈判失败 | 作为PMC，第一次击杀Reshala | PMC | 可见 |
 | 迷航无归 | 作为PMC，在森林找到坠毁的飞机 | PMC | **隐藏** |
 | 酒壮人胆 | 作为PMC，在受到醉酒效果影响时爆头击杀PMC干员 | PMC | **隐藏** |
 
-### 稀有（24 个）
+### 稀有（28 个）
 
 | 成就 | 如何获取 | 阵营 | 可见性 |
 |------|----------|------|--------|
+| ...You're Locked in Here with Me! | Neutralize Povodyr 15 times as a PMC | PMC | 可见 |
 | 7号杀手 | 作为PMC，在同一战局内击杀7个PMC干员 | PMC | **隐藏** |
+| Clear Mind | Neutralize Povodyr without falling for his tricks | PMC | 可见 |
+| Expedition | Help Prapor send an expedition to the Rosrezerv Storage Complex | PMC | 可见 |
+| I Am the Danger | Neutralize Povodyr using his own weapon | PMC | 可见 |
 | PMC | 作为PMC，幸存300次 | PMC | 可见 |
 | 中门对狙 | 作为PMC，击杀Zryachiy 15次 | PMC | **隐藏** |
 | 从容不迫 | 作为PMC，连续幸存10次 | PMC | 可见 |
@@ -179,12 +182,14 @@ tags:
 | 锯木厂之王 | 作为PMC，击杀Shturman 15次 | PMC | 可见 |
 | 集大成者 | 完成枪匠任务线 | 不限 | 可见 |
 
-### 传说（67 个）
+### 传说（69 个）
 
 | 成就 | 如何获取 | 阵营 | 可见性 |
 |------|----------|------|--------|
 | 5+ | 抵达转生 5 级 | 不限 | 可见 |
 | Kappa之路 | 获得Kappa安全箱 | 不限 | 可见 |
+| May Atom’s Light Shine | Complete The Guiding Hand task line and learn everything about the NODE-3 facility | PMC | 可见 |
+| New Year Standard | Complete the Black Division New Year's challenge (Eliminate any 30 targets while wearing an AVON M53A1 gas mask and a Santa hat) and celebrate the New Year with vodka and Olivier salad | 不限 | 可见 |
 | ULTRA霸主 | 作为PMC，击杀Killa 100次 | PMC | 可见 |
 | 一诺千金 | 坚持到底、完成所有交给你的任务 | 不限 | **隐藏** |
 | 一路奔向危险地带 | 完成2024“炮击来袭”活动任务 | 不限 | 可见 |
@@ -251,10 +256,33 @@ tags:
 | 马拉松 | 作为PMC，在一次战局内周游全部地图 | PMC | 可见 |
 | 高端竞赛 | 在军备竞赛活动中，选择自己的阵营并完成任务 | PMC | 可见 |
 
-### 活动（14 个）
+### 活动（37 个）
 
 | 成就 | 如何获取 | 阵营 | 可见性 |
 |------|----------|------|--------|
+| A Season's Journey | Complete The Ticket story chapter with at least 4 positive and at least 4 negative modifiers selected | PMC | 可见 |
+| Against All Odds | Have 20,000,000 RUB, 50,000 USD, and 50,000 EUR simultaneously without selling anything to traders except Bitcoins, with the following modifiers selected: Unlucky, Street Tax, No Flea Market, Kleptomaniac, Personality Vacuum | PMC | 可见 |
+| Arena Champion | Fully upgrade your Hideout, eliminate 1,000 targets in raids, and complete all of Ref's tasks during the season with the following modifiers selected: Average, Ref's Builders | PMC | 可见 |
+| Benefit of the Doubt | Take part in preparing a joint UNTAR and Emercom operation and complete the UNTAR Control task line | PMC | 可见 |
+| Easy Start | Reach level 30 with your seasonal character with the following modifiers selected: The Tarkov Shooter, Tap Rack Roll, Fast Crafting, Kleptomaniac, Hercules | PMC | 可见 |
+| Finders Keepers | Find a LEDX, Graphics card, or any colored keycard in a raid and die in that same raid while carrying a secure container, with the Enhanced Secure Container modifier selected | PMC | 可见 |
+| Fit for Duty | Obtain Secure Container Kappa through the Collector task with any 5 of the following modifiers selected: Coagulopathy, Three-Fingered, Schizo, Hemophilia, Osteoporosis, Polydipsia, Chronic Fatigue Syndrome | PMC | 可见 |
+| Hunter of Justice | Eliminate 100 UNTAR soldiers while wearing UNTAR gear | PMC | 可见 |
+| I Feel Quite Hungry | Consume every type of food and drink with the following modifiers selected: Allergic, Diet | PMC | 可见 |
+| I Like Your Funny Words | Reach level 30 with your seasonal character with the Loose Tongue modifier selected | PMC | 可见 |
+| I Will Survive | Survive 200 raids with the Schizo modifier selected | PMC | 可见 |
+| In Search of an Allergy | Use every item from the Drug and Stimulant categories with the Allergic modifier selected | PMC | 可见 |
+| Injured Hands | Reach level 30 with your seasonal character with the following modifiers selected: Three-Fingered, Shaky Aim | PMC | 可见 |
+| Keymaster | Have 128 mechanical keys with Found in Raid status in your stash with the following modifiers selected: Safecracker, Lockpicker | PMC | 可见 |
+| Lone Wolf | Obtain Secure Container Kappa through the Collector task with the following modifiers selected: Heavyweight, Introvert, Tap Rack Roll, Hercules | PMC | 可见 |
+| Peace Market | Assist Peacekeeper in reopening the Flea Market in Tarkov | PMC | 可见 |
+| Predator | Locate and neutralize all bosses except Wedge and Shadow of Tagilla at night-time with the Cold-Blooded modifier selected | PMC | 可见 |
+| Resourceful | Have at least 5 T H I C C cases in your inventory at the same time with the Kleptomaniac modifier selected | PMC | 可见 |
+| Rise from the Bottom | Reach 6.0 or higher Fence reputation with the following modifiers selected: No Love from Fence, Zero to Hero | PMC | 可见 |
+| Sniper School Dropout | Eliminate 50 targets with bolt-action rifles from over 200 meters away with the following modifiers selected: Shaky Aim, The Tarkov Shooter | PMC | 可见 |
+| Speedrun | Complete The Ticket story chapter within 30 days with the Deadline modifier selected | PMC | 可见 |
+| True Hardcore | Complete The Ticket story chapter with zero positive modifiers selected and the following negative modifiers selected: Zero to Hero, No Scav Runs, No Flea Market, Broken Secure Container, No Repairs | PMC | 可见 |
+| Vaulting Ambition | Uncover Peacekeeper's motives and complete the To the Light task line | PMC | 可见 |
 | 信徒 | 使用赛季角色达到 30 级 | PMC | 可见 |
 | 冒名顶替 | 穿着黑色军团系列装备，消灭 100 名黑色军团干员 | PMC | 可见 |
 | 利益压倒原则 | 在第 1 赛季“KORD BREACH”完成 Fence 任务线，将未知设施取回的笔记本交给 Mechanic 或 Fence | 不限 | 可见 |
@@ -318,7 +346,7 @@ tags:
 
 ## 📚 所有条目
 
-📖 [查看全部 98 个条目](index.md)
+📖 [查看全部 99 个条目](index.md)
 
 ⬆️ **[回到顶部](#top)**
 

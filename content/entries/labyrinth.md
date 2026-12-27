@@ -9,7 +9,7 @@ tags:
 
 <div class="tk-ver" data-search-exclude markdown>
 
-> 版本基线：2026 年 12 月 ｜ 1.3.5.1（第一赛季 KORD BREACH）｜ 数据来源：官方补丁说明（一级）、英文 EFT Wiki 与 tarkov.dev（二级）  
+> 版本基线：2026 年 12 月 ｜ 1.4.0.0（第二赛季 UNTAR Control）｜ 数据来源：官方补丁说明（一级）、英文 EFT Wiki 与 tarkov.dev（二级）  
 > 本页数值随版本调整，引用时请附加「以当前版本为准」。
 
 </div>
@@ -213,7 +213,7 @@ Boss **Tagilla 之影**是 Tagilla 的变体，在本图**必定刷新**：
 
 ## 📚 所有条目
 
-📖 [查看全部 98 个条目](index.md)
+📖 [查看全部 99 个条目](index.md)
 
 ⬆️ **[回到顶部](#top)**
 

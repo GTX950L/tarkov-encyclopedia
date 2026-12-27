@@ -7,7 +7,7 @@ tags:
 
 # Jaeger 的任务 (Quest Catalog)
 
-> 版本基线：2026 年 12 月 ｜ 1.3.5.1（第一赛季 KORD BREACH） ｜ 数据来源：tarkov.dev（二级）
+> 版本基线：2026 年 12 月 ｜ 1.4.0.0（第二赛季 UNTAR Control） ｜ 数据来源：tarkov.dev（二级）
 > 本页数值随版本调整，引用时请附加「以当前版本为准」。
 
 <a id="top"></a>
@@ -24,7 +24,7 @@ tags:
 | **🎯 这个人是谁** | 本页只写**他给什么任务**。他原来是谁、在卖什么、和谁有过节 → [人物与组织](../entries/characters.md)（商人 11 / Boss 15 / 剧情人物 18 / 组织 14）｜ [商人群像](../entries/trader-profiles.md)（逐个的立场、要价与彼此关系） |
 | **📖 剧情里的角色** | 十章里，他是这几章的**主导商人**：[Batya](../story/batya.md)（唯一肯讲的人） ｜ [探秘「迷宫」](../story/labyrinth.md)（唯一中间人）。⚠️ **这些章节不列在本栏目**——剧情线的任务不来自本页用的常规端点（`regular` 档案里搜不到），按章读见[剧情章节与主线任务](../entries/story-chapters.md) |
 | **💬 商人台词** | **每个任务都有** —— 点明细块里的「💬 商人台词 →」，看商人接取时说的话与任务完成对话，另外还能顺着**前置／后续任务**（可点击）走任务链 |
-| **数据口径** | 官方任务数据（二级），**持久 PvP**，2026-12-07 抓取；**不含坐标**，字段判读见[任务图鉴总览](index.md)；台词为**三级来源**（玩家维基），见[任务详情](quest.md) 的口径表 |
+| **数据口径** | 官方任务数据（二级），**持久 PvP**，2026-12-27 抓取；**不含坐标**，字段判读见[任务图鉴总览](index.md)；台词为**三级来源**（玩家维基），见[任务详情](quest.md) 的口径表 |
 
 ---
 
@@ -559,8 +559,8 @@ tags:
 **要求**
 
 - **击杀／射击** **击杀** ｜ 目标：Glukhar —— 找到并消灭Glukhar
-- **交物品** **Altyn 突击头盔（橄榄绿）**／**Vulkan-5 (火神) LShZ-5 重型防弹头盔 (黑色)**／**HighCom Striker ULACH IIIA 头盔（沙漠黄）**／**HighCom Striker ULACH IIIA 头盔（黑色）**／**MSA Gallet TC 800 High Cut 作战头盔**／**Ops-Core FAST MT 超级高切头盔（黑色）**／**BNTI LShZ-2DTM 头盔（黑色）**／**Maska-1SCh 防弹头盔（橄榄绿）** 等 **14** 种 ｜ **×2** ｜ **必须战局内找到** —— 上交在战局中找到的 Glukhar 保镖的头盔
-- **找物品** **Altyn 突击头盔（橄榄绿）**／**Vulkan-5 (火神) LShZ-5 重型防弹头盔 (黑色)**／**HighCom Striker ULACH IIIA 头盔（黑色）**／**HighCom Striker ULACH IIIA 头盔（沙漠黄）**／**MSA Gallet TC 800 High Cut 作战头盔**／**Ops-Core FAST MT 超级高切头盔（黑色）**／**BNTI LShZ-2DTM 头盔（黑色）**／**Maska-1SCh 防弹头盔（橄榄绿）** 等 **14** 种 ｜ **×2** ｜ **必须战局内找到** —— 搜索 Glukhar 保镖的尸体，搜集保镖佩戴的头盔（防护等级四级以上）　（**可选**）
+- **交物品** **Altyn 突击头盔（橄榄绿）**／**Vulkan-5 (火神) LShZ-5 重型防弹头盔 (黑色)**／**HighCom Striker ULACH IIIA 头盔（沙漠黄）**／**HighCom Striker ULACH IIIA 头盔（黑色）**／**MSA Gallet TC 800 High Cut 作战头盔**／**Ops-Core FAST XP High Cut helmet (Black)**／**BNTI LShZ-2DTM 头盔（黑色）**／**Maska-1SCh 防弹头盔（橄榄绿）** 等 **14** 种 ｜ **×2** ｜ **必须战局内找到** —— 上交在战局中找到的 Glukhar 保镖的头盔
+- **找物品** **Altyn 突击头盔（橄榄绿）**／**Vulkan-5 (火神) LShZ-5 重型防弹头盔 (黑色)**／**HighCom Striker ULACH IIIA 头盔（黑色）**／**HighCom Striker ULACH IIIA 头盔（沙漠黄）**／**MSA Gallet TC 800 High Cut 作战头盔**／**Ops-Core FAST XP High Cut helmet (Black)**／**BNTI LShZ-2DTM 头盔（黑色）**／**Maska-1SCh 防弹头盔（橄榄绿）** 等 **14** 种 ｜ **×2** ｜ **必须战局内找到** —— 搜索 Glukhar 保镖的尸体，搜集保镖佩戴的头盔（防护等级四级以上）　（**可选**）
 
 - **完成奖励**：经验 **28,000** ｜ **卢布** ×275,000
   - 声望：**Jaeger** +0.75

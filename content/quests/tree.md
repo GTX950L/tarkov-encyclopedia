@@ -6,7 +6,7 @@ tags:
 ---
 # 任务全景图 (Quest Tree)
 
-> 版本基线：2026 年 12 月 ｜ 1.3.5.1（第一赛季 KORD BREACH）｜ 数据来源：tarkov.dev（二级）
+> 版本基线：2026 年 12 月 ｜ 1.4.0.0（第二赛季 UNTAR Control）｜ 数据来源：tarkov.dev（二级）
 
 <a id="top"></a>
 

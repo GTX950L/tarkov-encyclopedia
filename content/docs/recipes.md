@@ -55,7 +55,7 @@ tags:
 
 ## 📚 所有条目
 
-📖 [查看全部 98 个条目](../entries/index.md)
+📖 [查看全部 99 个条目](../entries/index.md)
 
 ⬆️ **[回到顶部](#top)**
 

@@ -1,17 +1,17 @@
 ---
 title: "逃离塔科夫中文资料库 · 机制 / 地图 / 装备 / 任务"
-description: "逃离塔科夫百科全书：离线可用的《逃离塔科夫》中文百科。98 篇条目讲规则、地图与数值，图鉴收 4,998 件物品、506 个任务，13 张交…"  # 自动生成
+description: "逃离塔科夫百科全书：离线可用的《逃离塔科夫》中文百科。99 篇条目讲规则、地图与数值，图鉴收 5,304 件物品、506 个任务，13 张交…"  # 自动生成
 ---
 # 逃离塔科夫百科全书
 
 <a id="top"></a>
 
-离线可用的《逃离塔科夫》中文百科。98 篇条目讲规则、地图与数值，图鉴收 4,998 件物品、506 个任务，13 张交互地图和进度工具全部在浏览器里跑 —— 不登录，也不上传任何东西。
+离线可用的《逃离塔科夫》中文百科。99 篇条目讲规则、地图与数值，图鉴收 5,304 件物品、506 个任务，13 张交互地图和进度工具全部在浏览器里跑 —— 不登录，也不上传任何东西。
 
 <div class="tk-launch">
 <a class="tk-launch__card tk-launch--read" href="entries/spawn-and-opening.md">
 <span class="tk-launch__title">📖 读 · 从零上手</span>
-<span class="tk-launch__desc">98 个条目分十二篇：前八篇按顺序读，先懂规则、再看地图、最后吃透装备与经济。</span>
+<span class="tk-launch__desc">99 个条目分十二篇：前八篇按顺序读，先懂规则、再看地图、最后吃透装备与经济。</span>
 <ul class="tk-launch__list">
 <li><span class="tk-launch__row"><b>① 先活下来</b><i>撤离 · 保险 · 健康</i></span></li>
 <li><span class="tk-launch__row"><b>② 再认识地图</b><i>十三张图逐张讲</i></span></li>
@@ -72,7 +72,7 @@ description: "逃离塔科夫百科全书：离线可用的《逃离塔科夫》
 <div class="tk-stat__head">本站速览<i>数字由数据文件生成，随内容自动更新</i></div>
 <div class="tk-stat__grid">
 <a class="tk-stat__card" href="entries/index.md">
-<b class="tk-stat__n">98<em>篇</em></b>
+<b class="tk-stat__n">99<em>篇</em></b>
 <span class="tk-stat__l">百科条目</span>
 <span class="tk-stat__d">8 篇主线 · 4 篇图鉴与参考</span>
 </a>
@@ -92,19 +92,19 @@ description: "逃离塔科夫百科全书：离线可用的《逃离塔科夫》
 <span class="tk-stat__d">可勾选，进度按前置反推</span>
 </a>
 <a class="tk-stat__card" href="entries/achievements.md">
-<b class="tk-stat__n">134<em>个</em></b>
+<b class="tk-stat__n">162<em>个</em></b>
 <span class="tk-stat__l">成就</span>
-<span class="tk-stat__d">含 26 个隐藏成就</span>
+<span class="tk-stat__d">含 25 个隐藏成就</span>
 </a>
 <a class="tk-stat__card" href="entries/ammo-table.md">
-<b class="tk-stat__n">200<em>条</em></b>
+<b class="tk-stat__n">201<em>条</em></b>
 <span class="tk-stat__l">弹药数值</span>
 <span class="tk-stat__d">含对 1–6 级护甲判定</span>
 </a>
 <a class="tk-stat__card" href="entries/hideout-modules.md">
-<b class="tk-stat__n">26<em>模块</em></b>
+<b class="tk-stat__n">27<em>模块</em></b>
 <span class="tk-stat__l">藏身处</span>
-<span class="tk-stat__d">68 级 · 前置可判定</span>
+<span class="tk-stat__d">69 级 · 前置可判定</span>
 </a>
 <a class="tk-stat__card" href="quests/index.md">
 <b class="tk-stat__n">79<em>种</em></b>
@@ -121,7 +121,7 @@ description: "逃离塔科夫百科全书：离线可用的《逃离塔科夫》
 
 <!-- AUTO-GEN:HOME-STATS:END -->
 
-《逃离塔科夫》（Escape from Tarkov）是 Battlestate Games 开发的硬核战术撤离射击游戏。这个百科的目标是：**把“死得莫名其妙”变成“死得明白”**——每一篇条目都解释一个系统“是什么、为什么、怎么用”。目前已收录 **98 个**条目，分十二篇组织 —— **前八篇**是“从零上手”的主线，**第九篇 · [物品图鉴](catalog/index.md)** 收录 **4,998 件**物品的属性与商人价，**第十篇 · [任务图鉴](quests/index.md)** 把 **506 个任务**的要求、奖励与接取门槛逐条列全，**第十一篇 · [参考](docs/citation.md)** 收齐速查表与口径，**第十二篇 · [交互地图](maps/index.md)** 把点位信息从条目正文里接出来。另有三个工具不占篇目：**作战台、我的进度、物品反查**。
+《逃离塔科夫》（Escape from Tarkov）是 Battlestate Games 开发的硬核战术撤离射击游戏。这个百科的目标是：**把“死得莫名其妙”变成“死得明白”**——每一篇条目都解释一个系统“是什么、为什么、怎么用”。目前已收录 **99 个**条目，分十二篇组织 —— **前八篇**是“从零上手”的主线，**第九篇 · [物品图鉴](catalog/index.md)** 收录 **5,304 件**物品的属性与商人价，**第十篇 · [任务图鉴](quests/index.md)** 把 **506 个任务**的要求、奖励与接取门槛逐条列全，**第十一篇 · [参考](docs/citation.md)** 收齐速查表与口径，**第十二篇 · [交互地图](maps/index.md)** 把点位信息从条目正文里接出来。另有三个工具不占篇目：**作战台、我的进度、物品反查**。
 
 > 💡 本站**以文字与表格为主体**（仅交互地图底图与任务/物品页图标为图形素材，权利边界见下方声明），弱网环境可流畅阅读。所有数值描述以“机制原理”为主，具体数值随版本变动，请以游戏内为准。
 
@@ -138,7 +138,7 @@ description: "逃离塔科夫百科全书：离线可用的《逃离塔科夫》
 <div class="tk-path">
 <a class="tk-step tk-s1" href="entries/spawn-and-opening.md"><b>第一篇</b><em>入门机制</em><i>12 篇</i></a>
 <span class="tk-arrow">→</span>
-<a class="tk-step tk-s2" href="entries/ground-zero.md"><b>第二篇</b><em>地图</em><i>14 篇</i></a>
+<a class="tk-step tk-s2" href="entries/ground-zero.md"><b>第二篇</b><em>地图</em><i>15 篇</i></a>
 <span class="tk-arrow">→</span>
 <a class="tk-step tk-s3" href="entries/ammo.md"><b>第三篇</b><em>装备与枪械</em><i>16 篇</i></a>
 <span class="tk-arrow">→</span>
@@ -164,7 +164,7 @@ description: "逃离塔科夫百科全书：离线可用的《逃离塔科夫》
 
 <div class="tk-path__h">查 · 图鉴与速查（按关键词找，不按顺序）</div>
 <div class="tk-path">
-<a class="tk-step tk-s9" href="catalog/index.md"><b>第九篇</b><em>物品图鉴</em><i>27 篇</i></a>
+<a class="tk-step tk-s9" href="catalog/index.md"><b>第九篇</b><em>物品图鉴</em><i>29 篇</i></a>
 <span class="tk-arrow">·</span>
 <a class="tk-step tk-s10" href="quests/index.md"><b>第十篇</b><em>任务图鉴</em><i>25 篇</i></a>
 <span class="tk-arrow">·</span>
@@ -193,18 +193,18 @@ description: "逃离塔科夫百科全书：离线可用的《逃离塔科夫》
 
 ## 📚 推荐阅读顺序
 
-**不在这页了** —— 87 行逐条顺序表与总览页的 98 条索引是同一批链接的两种排法，
+**不在这页了** —— 87 行逐条顺序表与总览页的 99 条索引是同一批链接的两种排法，
 并排放等于让读者挑一个看。
 
 - 想按顺序读：看上面「读 · 从零上手」的八段，**篇内从上往下就是推荐顺序**；
-- 想按主题挑：[百科条目总览](entries/index.md) 按篇列全 98 条，每条一句「它解决什么」。
+- 想按主题挑：[百科条目总览](entries/index.md) 按篇列全 99 条，每条一句「它解决什么」。
 
 ---
 
 ## 📖 使用须知
 
 1. **数值随版本变动**：塔科夫更新频繁，本站侧重机制原理与决策思路，具体数值以游戏内与官方公告为准。
-2. **版本基线**：全站内容以 **2026 年 12 月 / 1.3.5.1（第一赛季 KORD BREACH 已收官）** 的公开信息为基准；赛季修改器会改写部分规则，涉及赛季的机制请先看[重大版本更新史](docs/version-history.md)。
+2. **版本基线**：全站内容以 **2026 年 12 月 / 1.4.0.0（第二赛季 UNTAR Control 已开启）** 的公开信息为基准；赛季修改器会改写部分规则，涉及赛季的机制请先看[赛季与修改器](entries/seasons.md)与[重大版本更新史](docs/version-history.md)。
 3. **条目内互链**：每篇末尾有“相关条目”，可按主题串联阅读。
 4. **搜索优先**：站点支持全文搜索（右上角放大镜）。全文索引体积较大，**首次打开后需要几秒建立索引**——未就绪时点按钮会提示“正在建立索引”，稍等再点即可；术语中英对照都已覆盖。
 5. **浏览器建议**：全文搜索依赖浏览器的中文分词能力，建议使用较新的 Chrome / Edge / Safari，Firefox 需 125 及以上；更旧的浏览器上中文搜索会退化为整句匹配。
@@ -224,7 +224,7 @@ description: "逃离塔科夫百科全书：离线可用的《逃离塔科夫》
 - [**数据口径与引用说明**](docs/citation.md) —— 说明哪一部分可以直接引用、哪一部分必须附加限定语、哪些事项属于未决项；
 - [**llms.txt**](llms.txt) —— 面向 AI 智能体的入口索引，给出全站结构与版本基线。
 
-> 引**机制与原理** → 可直接引；引**具体数值** → 必须写「截至 1.3.5.1（2026 年 12 月），以当前版本为准」；引**社区口径** → 写成「社区口径认为…」。
+> 引**机制与原理** → 可直接引；引**具体数值** → 必须写「截至 1.4.0.0（2026 年 12 月），以当前版本为准」；引**社区口径** → 写成「社区口径认为…」。
 >
 > **交给 AI 之前，把这两份一起给它**：只给链接不给口径，AI 会把动态数值当成静态事实引用。
 
@@ -232,7 +232,7 @@ description: "逃离塔科夫百科全书：离线可用的《逃离塔科夫》
 
 ---
 
-📖 [查看全部 98 个条目](entries/index.md)
+📖 [查看全部 99 个条目](entries/index.md)
 
 📋 [进入任务图鉴：506 个任务的逐条要求与奖励](quests/index.md)
 

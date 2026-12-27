@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-15",
+ "fetched": "2026-12-27",
  "source": "items_full.json（tarkov.dev 快照）",
  "baseline": "1.2.0.0",
  "note": "裸枪属性；人机/后坐不含任何配件。同名跨口径按 id 区分，不合并。",
@@ -417,7 +417,8 @@
     "5cc80f67e4a949035e43bbba",
     "5cc80f38e4a949001152b560",
     "5cc80f8fe4a949033b0224a2",
-    "5cc80f79e4a949033c7343b2"
+    "5cc80f79e4a949033c7343b2",
+    "6b1fb529d53f2e7531055d06"
    ],
    "supply": {
     "buy": [],
@@ -455,7 +456,8 @@
     "5cc80f67e4a949035e43bbba",
     "5cc80f38e4a949001152b560",
     "5cc80f8fe4a949033b0224a2",
-    "5cc80f79e4a949033c7343b2"
+    "5cc80f79e4a949033c7343b2",
+    "6b1fb529d53f2e7531055d06"
    ],
    "supply": {
     "buy": [],
@@ -1416,7 +1418,8 @@
     "5cc80f67e4a949035e43bbba",
     "5cc80f38e4a949001152b560",
     "5cc80f8fe4a949033b0224a2",
-    "5cc80f79e4a949033c7343b2"
+    "5cc80f79e4a949033c7343b2",
+    "6b1fb529d53f2e7531055d06"
    ],
    "supply": {
     "buy": [],
@@ -1453,7 +1456,8 @@
     "5cc80f67e4a949035e43bbba",
     "5cc80f38e4a949001152b560",
     "5cc80f8fe4a949033b0224a2",
-    "5cc80f79e4a949033c7343b2"
+    "5cc80f79e4a949033c7343b2",
+    "6b1fb529d53f2e7531055d06"
    ],
    "supply": {
     "buy": [],
@@ -1844,18 +1848,11 @@
     "64b7bbb74b75259c590fa897"
    ],
    "supply": {
-    "buy": [
-     {
-      "t": "Mechanic",
-      "lv": 1,
-      "p": 8260,
-      "task": false
-     }
-    ],
+    "buy": [],
     "barter": [],
     "craft": []
    },
-   "tier": "buy"
+   "tier": "scav"
   },
   {
    "id": "63088377b5cd696784087147",
@@ -2007,18 +2004,11 @@
     "64b7bbb74b75259c590fa897"
    ],
    "supply": {
-    "buy": [
-     {
-      "t": "Mechanic",
-      "lv": 1,
-      "p": 7798,
-      "task": false
-     }
-    ],
+    "buy": [],
     "barter": [],
     "craft": []
    },
-   "tier": "buy"
+   "tier": "scav"
   },
   {
    "id": "602a9740da11d6478d5a06dc",
@@ -2488,9 +2478,14 @@
    "supply": {
     "buy": [],
     "barter": [],
-    "craft": []
+    "craft": [
+     {
+      "st": "圣诞树",
+      "lv": 1
+     }
+    ]
    },
-   "tier": "scav"
+   "tier": "craft"
   },
   {
    "id": "62178be9d0050232da3485d9",
@@ -4333,6 +4328,49 @@
    "tier": "scav"
   },
   {
+   "id": "6ae9b09047721861e7031565",
+   "name": "FAMAS G2",
+   "full": "GIAT FAMAS G2 5.56x45 assault rifle",
+   "slug": "giat-famas-g2-556x45-assault-rifle",
+   "cls": "突击步枪",
+   "clsEn": "assault-rifle",
+   "cal": "Caliber556x45NATO",
+   "calZh": "5.56x45",
+   "weight": 2.15,
+   "ergo": 48,
+   "rv": 103,
+   "rh": 285,
+   "rate": 1050,
+   "modes": [
+    "单发",
+    "点射",
+    "全自动"
+   ],
+   "dist": 500,
+   "dur": 100,
+   "sight": 100,
+   "coi": 0.01,
+   "ammo": [
+    "59e6920f86f77411d82aa167",
+    "59e6927d86f77411da468256",
+    "54527a984bdc2d4e668b4567",
+    "54527ac44bdc2d36668b4567",
+    "59e68f6f86f7746c9f75e846",
+    "59e6906286f7746c9f75e847",
+    "59e690b686f7746c9f75e848",
+    "59e6918f86f7746c9f75e849",
+    "60194943740c5d77f6705eea",
+    "601949593ae8f707c4608daa",
+    "5c0d5ae286f7741e46554302"
+   ],
+   "supply": {
+    "buy": [],
+    "barter": [],
+    "craft": []
+   },
+   "tier": "scav"
+  },
+  {
    "id": "5bb2475ed4351e00853264e3",
    "name": "HK 416A5",
    "full": "HK 416A5 5.56x45 突击步枪",
@@ -4368,18 +4406,11 @@
     "5c0d5ae286f7741e46554302"
    ],
    "supply": {
-    "buy": [
-     {
-      "t": "Mechanic",
-      "lv": 4,
-      "p": 27250,
-      "task": false
-     }
-    ],
+    "buy": [],
     "barter": [],
     "craft": []
    },
-   "tier": "buy"
+   "tier": "scav"
   },
   {
    "id": "6a15ae2ae5267ba21c07f98f",
@@ -4543,18 +4574,11 @@
     "5c0d5ae286f7741e46554302"
    ],
    "supply": {
-    "buy": [
-     {
-      "t": "Mechanic",
-      "lv": 3,
-      "p": 22997,
-      "task": false
-     }
-    ],
+    "buy": [],
     "barter": [],
     "craft": []
    },
-   "tier": "buy"
+   "tier": "scav"
   },
   {
    "id": "6895bb82c4519957df062f82",
@@ -4971,18 +4995,11 @@
     "5c0d5ae286f7741e46554302"
    ],
    "supply": {
-    "buy": [
-     {
-      "t": "Mechanic",
-      "lv": 2,
-      "p": 22500,
-      "task": false
-     }
-    ],
+    "buy": [],
     "barter": [],
     "craft": []
    },
-   "tier": "buy"
+   "tier": "scav"
   },
   {
    "id": "5ac66d015acfc400180ae6e4",
@@ -5493,18 +5510,11 @@
     "6768c25aa7b238f14a08d3f6"
    ],
    "supply": {
-    "buy": [
-     {
-      "t": "Mechanic",
-      "lv": 4,
-      "p": 38867,
-      "task": false
-     }
-    ],
+    "buy": [],
     "barter": [],
     "craft": []
    },
-   "tier": "buy"
+   "tier": "scav"
   },
   {
    "id": "5dcbd56fdbd3d91b3e5468d5",
@@ -5528,6 +5538,84 @@
    "dur": 100,
    "sight": 100,
    "coi": 0.01,
+   "ammo": [
+    "5a6086ea4f39f99cd479502f",
+    "5a608bf24f39f98ffc77720e",
+    "58dd3ad986f77403051cba8f",
+    "5e023e53d4353e3302577c4c",
+    "5efb0c1bd79ff02a1f5e68d9",
+    "5e023e6e34d52a55c3304f71",
+    "5e023e88277cce2b522ff2b1",
+    "6768c25aa7b238f14a08d3f6"
+   ],
+   "supply": {
+    "buy": [],
+    "barter": [],
+    "craft": []
+   },
+   "tier": "scav"
+  },
+  {
+   "id": "6ad60d6077a60172bf07a135",
+   "name": "G3",
+   "full": "HK G3 SEF 7.62x51 battle rifle",
+   "slug": "hk-g3-sef-762x51-battle-rifle",
+   "cls": "突击步枪",
+   "clsEn": "assault-rifle",
+   "cal": "Caliber762x51",
+   "calZh": "7.62x51",
+   "weight": 1.2,
+   "ergo": 39,
+   "rv": 199,
+   "rh": 295,
+   "rate": 600,
+   "modes": [
+    "单发",
+    "全自动"
+   ],
+   "dist": 900,
+   "dur": 100,
+   "sight": 100,
+   "coi": 0.01,
+   "ammo": [
+    "5e023e88277cce2b522ff2b1",
+    "5e023e6e34d52a55c3304f71",
+    "5efb0c1bd79ff02a1f5e68d9",
+    "6768c25aa7b238f14a08d3f6",
+    "5e023e53d4353e3302577c4c",
+    "58dd3ad986f77403051cba8f",
+    "5a608bf24f39f98ffc77720e",
+    "5a6086ea4f39f99cd479502f"
+   ],
+   "supply": {
+    "buy": [],
+    "barter": [],
+    "craft": []
+   },
+   "tier": "scav"
+  },
+  {
+   "id": "6b168ecf4880df7c7107d56e",
+   "name": "HK 417A2",
+   "full": "HK 417A2 7.62x51 battle rifle",
+   "slug": "hk-417a2-762x51-battle-rifle",
+   "cls": "突击步枪",
+   "clsEn": "assault-rifle",
+   "cal": "Caliber762x51",
+   "calZh": "7.62x51",
+   "weight": 0.51,
+   "ergo": 53,
+   "rv": 141,
+   "rh": 395,
+   "rate": 600,
+   "modes": [
+    "单发",
+    "全自动"
+   ],
+   "dist": 900,
+   "dur": 100,
+   "sight": 100,
+   "coi": 0,
    "ammo": [
     "5a6086ea4f39f99cd479502f",
     "5a608bf24f39f98ffc77720e",
@@ -6004,7 +6092,7 @@
      {
       "t": "Mechanic",
       "lv": 3,
-      "p": 37830,
+      "p": 54620,
       "task": false
      }
     ],

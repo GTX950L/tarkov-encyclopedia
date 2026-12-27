@@ -54,6 +54,12 @@ def fetch() -> dict:
     zh = get("maps_zh")["data"]
     mobs = maps["mobs"]
 
+    # 上游 mob 键名与站内通行名不一致的修正（2026-12 新增 Povodyr）
+    BOSS_NAME_FIX = {"bossPovadyr": "Povodyr"}
+
+    def fixname(name: str) -> str:
+        return BOSS_NAME_FIX.get(name, name)
+
     # ① 血量：只列真 boss（mob 键以 boss 开头），护卫另见刷新率表
     hp = []
     for key, m in mobs.items():
@@ -65,7 +71,7 @@ def fetch() -> dict:
             parts[h.get("id")] = h.get("max")
             total += h.get("max") or 0
         hp.append({
-            "name": zh.get(key, m.get("name") or key),
+            "name": fixname(zh.get(key, m.get("name") or key)),
             "parts": parts,
             "total": total,
         })
@@ -73,7 +79,7 @@ def fetch() -> dict:
 
     # ② 刷新率：按图列出每个 boss 的 spawnChance 与护卫
     def mobname(ref):
-        return zh.get(ref, mobs.get(ref, {}).get("name") or ref)
+        return fixname(zh.get(ref, mobs.get(ref, {}).get("name") or ref))
 
     spawns = []
     maps_list = maps["maps"]

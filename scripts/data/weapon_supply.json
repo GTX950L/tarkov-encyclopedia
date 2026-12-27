@@ -1,6 +1,6 @@
 {
- "fetched": "2026-12-15",
- "recipesFetched": "2026-12-16",
+ "fetched": "2026-12-27",
+ "recipesFetched": "2026-12-27",
  "source": "items_full.json 的 buyFromTrader ＋ recipes.json 的 barters / crafts",
  "note": "scav = 站内未收录任何固定渠道（商人出售 / 以物换物 / 制作），通常是任务解锁后商人才有报价、或只能靠跳蚤与搜刮；不是「拿不到」。不含跳蚤价。",
  "weapons": {
@@ -237,14 +237,7 @@
    "craft": []
   },
   "5a7ae0c351dfba0017554310": {
-   "buy": [
-    {
-     "t": "Mechanic",
-     "lv": 1,
-     "p": 8260,
-     "task": false
-    }
-   ],
+   "buy": [],
    "barter": [],
    "craft": []
   },
@@ -264,14 +257,7 @@
    "craft": []
   },
   "56d59856d2720bd8418b456a": {
-   "buy": [
-    {
-     "t": "Mechanic",
-     "lv": 1,
-     "p": 7798,
-     "task": false
-    }
-   ],
+   "buy": [],
    "barter": [],
    "craft": []
   },
@@ -344,7 +330,12 @@
   "675ea3d6312c0a5c4e04e317": {
    "buy": [],
    "barter": [],
-   "craft": []
+   "craft": [
+    {
+     "st": "圣诞树",
+     "lv": 1
+    }
+   ]
   },
   "62178be9d0050232da3485d9": {
    "buy": [],
@@ -638,15 +629,13 @@
    "barter": [],
    "craft": []
   },
+  "6ae9b09047721861e7031565": {
+   "buy": [],
+   "barter": [],
+   "craft": []
+  },
   "5bb2475ed4351e00853264e3": {
-   "buy": [
-    {
-     "t": "Mechanic",
-     "lv": 4,
-     "p": 27250,
-     "task": false
-    }
-   ],
+   "buy": [],
    "barter": [],
    "craft": []
   },
@@ -666,14 +655,7 @@
    "craft": []
   },
   "5447a9cd4bdc2dbd208b4567": {
-   "buy": [
-    {
-     "t": "Mechanic",
-     "lv": 3,
-     "p": 22997,
-     "task": false
-    }
-   ],
+   "buy": [],
    "barter": [],
    "craft": []
   },
@@ -723,14 +705,7 @@
    "craft": []
   },
   "618428466ef05c2ce828f218": {
-   "buy": [
-    {
-     "t": "Mechanic",
-     "lv": 2,
-     "p": 22500,
-     "task": false
-    }
-   ],
+   "buy": [],
    "barter": [],
    "craft": []
   },
@@ -802,18 +777,21 @@
    "craft": []
   },
   "5b0bbe4e5acfc40dc528a72d": {
-   "buy": [
-    {
-     "t": "Mechanic",
-     "lv": 4,
-     "p": 38867,
-     "task": false
-    }
-   ],
+   "buy": [],
    "barter": [],
    "craft": []
   },
   "5dcbd56fdbd3d91b3e5468d5": {
+   "buy": [],
+   "barter": [],
+   "craft": []
+  },
+  "6ad60d6077a60172bf07a135": {
+   "buy": [],
+   "barter": [],
+   "craft": []
+  },
+  "6b168ecf4880df7c7107d56e": {
    "buy": [],
    "barter": [],
    "craft": []
@@ -890,7 +868,7 @@
     {
      "t": "Mechanic",
      "lv": 3,
-     "p": 37830,
+     "p": 54620,
      "task": false
     }
    ],
